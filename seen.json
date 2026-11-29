@@ -2446,6 +2446,26 @@
 ],
 [
 "__universal__",
+"Sjshb57",
+"Inline pairip call wrappers"
+],
+[
+"__universal__",
+"Sjshb57",
+"Remove pairip protection"
+],
+[
+"__universal__",
+"Sjshb57",
+"Restore extracted methods"
+],
+[
+"__universal__",
+"Sjshb57",
+"Strip debug info"
+],
+[
+"__universal__",
 "Sqzass",
 "Bypass screen recording detection"
 ],
@@ -2765,6 +2785,11 @@
 "Enable non-ColorOS ROM support"
 ],
 [
+"andes.oplus.documentsreader",
+"Bearinmind",
+"Remove telemetry"
+],
+[
 "app.alextran.immich",
 "Titandrive",
 "Immich Catppuccin"
@@ -2778,6 +2803,11 @@
 "app.contentcam.android",
 "Mwbra130",
 "Bypass PairIP license check"
+],
+[
+"app.contentcam.android",
+"Mwbra130",
+"Disable PairIP license check"
 ],
 [
 "app.contentcam.android",
@@ -5185,6 +5215,11 @@
 "Unlock AdGuard Premium"
 ],
 [
+"com.adguard.android",
+"Heval",
+"Enable Premium"
+],
+[
 "com.adithya.memoneet",
 "Hxreborn",
 "GmsCore support"
@@ -6720,6 +6755,11 @@
 "Enable non-ColorOS ROM support"
 ],
 [
+"com.android.contacts",
+"Bearinmind",
+"Remove telemetry"
+],
+[
 "com.android.gallery3d",
 "Bearinmind",
 "Enable non-LG ROM support"
@@ -6728,6 +6768,11 @@
 "com.android.launcher",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
+],
+[
+"com.android.launcher",
+"Bearinmind",
+"Remove telemetry"
 ],
 [
 "com.android.soundrecorder",
@@ -7207,6 +7252,11 @@
 [
 "com.app.mlounge",
 "AbShaheen184",
+"Neutralize EarnFM bandwidth sharing"
+],
+[
+"com.app.mlounge",
+"AbShaheen184",
 "Neutralize Hopmn bandwidth sharing"
 ],
 [
@@ -7502,6 +7552,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Classic playlist collage artwork"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Custom font"
 ],
 [
@@ -7537,7 +7592,17 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Playback quality switch"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Repair Japanese library metadata"
+],
+[
+"com.apple.android.music",
+"Nich87",
+"Repair unavailable library tracks"
 ],
 [
 "com.apple.android.music",
@@ -12036,8 +12101,103 @@
 ],
 [
 "com.chollometro",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.chollometro",
+"HagiaHaya",
+"Unlock custom app icons"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.chollometro",
 "Hxreborn",
 "Remove ads"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Remove deal link identifiers"
 ],
 [
 "com.citynav.jakdojade.pl.android",
@@ -12403,6 +12563,11 @@
 "com.coloros.compass2",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
+],
+[
+"com.coloros.compass2",
+"Bearinmind",
+"Remove telemetry"
 ],
 [
 "com.columnapp.column",
@@ -13235,6 +13400,81 @@
 "\uc791\uc131\uc790 \uc544\uc774\ub514\u00b7IP \uc815\ubcf4"
 ],
 [
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.dealabs.apps.android",
+"HagiaHaya",
+"Unlock custom app icons"
+],
+[
 "com.dealnews.android.ui",
 "Semicoloncolonel",
 "Block Bluetooth scanning"
@@ -13578,6 +13818,11 @@
 "com.dev47apps.obsdroidcam",
 "Heval",
 "Disable ads"
+],
+[
+"com.dev47apps.obsdroidcam",
+"Mwbra130",
+"Disable PairIP license check"
 ],
 [
 "com.dev47apps.obsdroidcam",
@@ -18032,6 +18277,11 @@
 [
 "com.facebook.katana",
 "Hushfacebook",
+"Search inside profiles"
+],
+[
+"com.facebook.katana",
+"Hushfacebook",
 "Search posts tab"
 ],
 [
@@ -18472,12 +18722,22 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Hide Add friend"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Hide Chat Moments"
 ],
 [
 "com.facebook.orca",
 "HushMessenger",
 "Hide Create story"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Hide Customize"
 ],
 [
 "com.facebook.orca",
@@ -18883,6 +19143,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Show Instants tab"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Show Menu tab"
 ],
 [
 "com.facebook.orca",
@@ -22408,6 +22673,11 @@
 "com.google.android.apps.messaging",
 "Mwbra130",
 "OLED black mode"
+],
+[
+"com.google.android.apps.nexuslauncher",
+"Bearinmind",
+"Icon pack"
 ],
 [
 "com.google.android.apps.photos",
@@ -26360,6 +26630,26 @@
 "Unlock Waypoint Pro"
 ],
 [
+"com.grinch.rivo4",
+"MobilKincst\u00e1r",
+"Bypass PairIP"
+],
+[
+"com.grinch.rivo4",
+"MobilKincst\u00e1r",
+"Remove ads"
+],
+[
+"com.grinch.rivo4",
+"MobilKincst\u00e1r",
+"Remove analytics"
+],
+[
+"com.grinch.rivo4",
+"MobilKincst\u00e1r",
+"Unlock Pro"
+],
+[
 "com.groundspeak.geocaching.intro",
 "Aidan",
 "Enable Developer Tools and Feature Flags"
@@ -30216,6 +30506,31 @@
 ],
 [
 "com.intsig.camscanner",
+"Heval",
+"Disable ads"
+],
+[
+"com.intsig.camscanner",
+"Heval",
+"Disable telemetry"
+],
+[
+"com.intsig.camscanner",
+"Heval",
+"Enable Premium"
+],
+[
+"com.intsig.camscanner",
+"Heval",
+"Hide piracy warning"
+],
+[
+"com.intsig.camscanner",
+"Heval",
+"Remove PDF watermark"
+],
+[
+"com.intsig.camscanner",
 "Pigfoot",
 "CamScanner disable ads"
 ],
@@ -30313,6 +30628,11 @@
 "com.jamworks.alwaysondisplay",
 "Mwbra130",
 "Bypass PairIP license check"
+],
+[
+"com.jamworks.alwaysondisplay",
+"Mwbra130",
+"Disable PairIP license check"
 ],
 [
 "com.jamworks.alwaysondisplay",
@@ -32562,6 +32882,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Show polls"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Show the feed while a post is swiped away"
 ],
 [
@@ -32583,6 +32908,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Stop the toolbar menus closing the app"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Tidy interactive posts"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -34758,6 +35088,11 @@
 "com.meetup",
 "Kirby1997",
 "Unblur profile content"
+],
+[
+"com.meitu.wink",
+"Heval",
+"Disable ads"
 ],
 [
 "com.melodis.midomiMusicIdentifier.freemium",
@@ -37042,6 +37377,11 @@
 [
 "com.nianticlabs.campfire",
 "DanielTheManiel",
+"Account switcher"
+],
+[
+"com.nianticlabs.campfire",
+"DanielTheManiel",
 "Live chat reconnect"
 ],
 [
@@ -38175,6 +38515,11 @@
 "Enable non-ColorOS ROM support"
 ],
 [
+"com.oneplus.calculator",
+"Bearinmind",
+"Remove telemetry"
+],
+[
 "com.oneplus.deskclock",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
@@ -38190,9 +38535,19 @@
 "Enable non-ColorOS ROM support"
 ],
 [
+"com.oneplus.filemanager",
+"Bearinmind",
+"Remove telemetry"
+],
+[
 "com.oneplus.gallery",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
+],
+[
+"com.oneplus.gallery",
+"Bearinmind",
+"Remove telemetry"
 ],
 [
 "com.oneplus.note",
@@ -38208,6 +38563,11 @@
 "com.oneplus.soundrecorder",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
+],
+[
+"com.oneplus.soundrecorder",
+"Bearinmind",
+"Remove telemetry"
 ],
 [
 "com.onesports.score",
@@ -38268,6 +38628,11 @@
 "com.openbubbles.messaging",
 "MrCool-888",
 "Ready for messages notification control"
+],
+[
+"com.openbubbles.messaging",
+"MrCool-888",
+"Retry iMessage send timeouts"
 ],
 [
 "com.openbubbles.messaging",
@@ -39181,8 +39546,108 @@
 ],
 [
 "com.pepperdeals",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.pepperdeals",
+"HagiaHaya",
+"Unlock custom app icons"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.pepperdeals",
 "Hxreborn",
 "Remove ads"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Remove deal link identifiers"
 ],
 [
 "com.peptalk.app",
@@ -40143,6 +40608,81 @@
 "com.poncle.vampiresurvivors",
 "Foxxo",
 "Unlock all DLC"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.preisjaeger",
+"HagiaHaya",
+"Unlock custom app icons"
 ],
 [
 "com.pro.cricztv",
@@ -41752,6 +42292,11 @@
 [
 "com.rockstargames.gtasa.de",
 "RAZORRZR0",
+"Add quality-of-life tools"
+],
+[
+"com.rockstargames.gtasa.de",
+"RAZORRZR0",
 "CLEO"
 ],
 [
@@ -42910,6 +43455,11 @@
 "Unlock Premium"
 ],
 [
+"com.rumble.battles",
+"JordanWoodson",
+"Video info while paused"
+],
+[
 "com.runbuddy.prod",
 "CallMeBeyonder",
 "Unlock Premium"
@@ -43007,7 +43557,17 @@
 [
 "com.samsung.android.app.contacts",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.samsung.android.app.contacts",
+"Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.samsung.android.app.galaxyfinder",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.samsung.android.app.galaxyfinder",
@@ -43023,6 +43583,11 @@
 "com.samsung.android.app.galaxyraw",
 "ShortEnigma0",
 "Samsung signature compatibility"
+],
+[
+"com.samsung.android.app.homestar",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.samsung.android.app.homestar",
@@ -43147,7 +43712,17 @@
 [
 "com.samsung.android.app.reminder",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.samsung.android.app.reminder",
+"Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.samsung.android.app.routines",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.samsung.android.app.routines",
@@ -43173,6 +43748,11 @@
 "com.samsung.android.calendar",
 "Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.samsung.android.dialer",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.samsung.android.dialer",
@@ -43542,6 +44122,11 @@
 [
 "com.samsung.android.shealthmonitor",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.samsung.android.shealthmonitor",
+"Bearinmind",
 "Enable non-One UI ROM support"
 ],
 [
@@ -43557,6 +44142,11 @@
 [
 "com.samsung.android.soundassistant",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.samsung.android.soundassistant",
+"Bearinmind",
 "Disable telemetry"
 ],
 [
@@ -43567,7 +44157,17 @@
 [
 "com.samsung.android.video",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.samsung.android.video",
+"Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.samsung.android.videolist",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.samsung.android.videolist",
@@ -43587,7 +44187,17 @@
 [
 "com.samsung.android.wonderland.wallpaper",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.samsung.android.wonderland.wallpaper",
+"Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.samsung.app.newtrim",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.samsung.app.newtrim",
@@ -43613,6 +44223,16 @@
 "com.sankakucomplex.channel.black",
 "HellveticaStandard",
 "Hide Trending Tags Section"
+],
+[
+"com.sankakucomplex.channel.black",
+"Sabopura",
+"Disable Infinite Upgrade Popup"
+],
+[
+"com.sankakucomplex.channel.black",
+"Sabopura",
+"Disable OTA bundle updates"
 ],
 [
 "com.sauzask.nicoid",
@@ -44147,7 +44767,17 @@
 [
 "com.sec.android.daemonapp",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.sec.android.daemonapp",
+"Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.sec.android.gallery3d",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.sec.android.gallery3d",
@@ -44167,6 +44797,11 @@
 [
 "com.sec.android.gallery3d",
 "Bearinmind",
+"Navigation bar tabs"
+],
+[
+"com.sec.android.gallery3d",
+"Bearinmind",
 "Remove Google services"
 ],
 [
@@ -44182,7 +44817,17 @@
 [
 "com.sec.android.mimage.photoretouching",
 "Bearinmind",
+"Change package name"
+],
+[
+"com.sec.android.mimage.photoretouching",
+"Bearinmind",
 "Enable non-One UI ROM support"
+],
+[
+"com.sec.app.screenrecorder",
+"Bearinmind",
+"Change package name"
 ],
 [
 "com.sec.app.screenrecorder",
@@ -44702,6 +45347,11 @@
 [
 "com.skylum.luminar",
 "Mwbra130",
+"Disable PairIP license check"
+],
+[
+"com.skylum.luminar",
+"Mwbra130",
 "Enable Lifetime"
 ],
 [
@@ -45188,6 +45838,21 @@
 "com.sparkine.widgets",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.spocky.projengmenu",
+"Gogamid",
+"Fix icon pack for renamed apps"
+],
+[
+"com.spocky.projengmenu",
+"Gogamid",
+"Fix theme preset import"
+],
+[
+"com.spocky.projengmenu",
+"Gogamid",
+"Unlock Premium"
 ],
 [
 "com.spocky.projengmenu",
@@ -49030,6 +49695,156 @@
 "Skip local quest waits"
 ],
 [
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.tippingcanoe.hukd",
+"HagiaHaya",
+"Unlock custom app icons"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.tippingcanoe.mydealz",
+"HagiaHaya",
+"Unlock custom app icons"
+],
+[
 "com.tippingcanoe.mydealz",
 "Henr1klmb",
 "Disable tracking"
@@ -49083,6 +49898,81 @@
 "com.tippingcanoe.peppernl",
 "Daqot-The-real-one",
 "Sanitize sharing links"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.tippingcanoe.peppernl",
+"HagiaHaya",
+"Unlock custom app icons"
 ],
 [
 "com.tippingcanoe.pepperpl",
@@ -49161,6 +50051,81 @@
 ],
 [
 "com.tippingcanoe.pepperpl",
+"HagiaHaya",
+"Unlock custom app icons"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Search comments"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"com.tippingcanoe.promodescuentos",
 "HagiaHaya",
 "Unlock custom app icons"
 ],
@@ -53360,6 +54325,11 @@
 "Parked app for Android Auto"
 ],
 [
+"com.vialsoft.radarbot_free",
+"Parideboy",
+"Unlock Premium"
+],
+[
 "com.viaplay.android",
 "Heval",
 "Disable telemetry"
@@ -57173,6 +58143,51 @@
 "com.zerch.widget",
 "GitGitro",
 "Unlock pro"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"Analog imperfections"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"Camera hardware info"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"Custom export filenames"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"Customize camera feedback"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"FilmCraft Color Lab"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"FilmCraft settings"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"Free-only mode"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"Remember camera preferences"
+],
+[
+"com.zerodev.neofilm",
+"FilmCraft",
+"[REQUIRED] Disable PairIP license check"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -61700,6 +62715,11 @@
 "Fix Galaxy Buds3 Pro widget"
 ],
 [
+"ginlemon.flowerfree",
+"MrCool-888",
+"True app hiding"
+],
+[
 "ginlemon.iconpackstudio",
 "MrCool-888",
 "Unlock Pro"
@@ -63203,6 +64223,11 @@
 "jp.co.sony.ips.portalapp",
 "Franticg33k",
 "ZV-E10 debug trace"
+],
+[
+"jp.co.sony.playmemoriesmobile.proremote",
+"Franticg33k",
+"Unlock Premium"
 ],
 [
 "jp.co.yahoo.android.apps.transit",
@@ -65538,6 +66563,11 @@
 "net.oneplus.launcher",
 "Bearinmind",
 "Enable non-OxygenOS ROM support"
+],
+[
+"net.oneplus.launcher",
+"Bearinmind",
+"Remove telemetry"
 ],
 [
 "net.oneplus.weather",
@@ -71390,6 +72420,76 @@
 "Disable ads"
 ],
 [
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u0411\u0440\u0435\u043d\u0434\u0438\u043d\u0433 Nyandex"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u0434\u0435\u043b\u044c\u043d\u044b\u0439 \u0430\u043a\u043a\u0430\u0443\u043d\u0442 Passport"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c push-\u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0410\u043b\u0438\u0441\u0443"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u0438 \u0441\u0438\u043d\u0445\u0440\u043e\u043d\u0438\u0437\u0430\u0446\u0438\u044e"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0433\u043e\u043b\u043e\u0441\u043e\u0432\u043e\u0439 \u0432\u0432\u043e\u0434"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u043d\u0435\u0439\u0440\u043e-\u0444\u0443\u043d\u043a\u0446\u0438\u0438"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0447\u0438\u043a"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u043f\u043e\u0438\u0441\u043a GIF \u0438 \u043a\u0430\u0440\u0442\u0438\u043d\u043e\u043a"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0442\u0435\u043b\u0435\u043c\u0435\u0442\u0440\u0438\u044e"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u041f\u043e\u0434\u043c\u0435\u043d\u0438\u0442\u044c \u043f\u043e\u0434\u043f\u0438\u0441\u044c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u0421\u043a\u0440\u044b\u0442\u044c \u043f\u0440\u043e\u043c\u043e"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u0423\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u0442\u0435\u043c"
+],
+[
 "ru.yandex.mail",
 "Basil-AS",
 "Disable AppsFlyer"
@@ -71447,7 +72547,17 @@
 [
 "ru.yandex.music",
 "Ser1-1y",
+"F_ckCensor"
+],
+[
+"ru.yandex.music",
+"Ser1-1y",
 "\u0411\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0430\u043d\u0430\u043b\u0438\u0442\u0438\u043a\u0443 \u041f\u043b\u044e\u0441\u0430"
+],
+[
+"ru.yandex.music",
+"Ser1-1y",
+"\u0411\u0440\u0435\u043d\u0434\u0438\u043d\u0433 Nyandex"
 ],
 [
 "ru.yandex.music",
@@ -71688,6 +72798,81 @@
 "se.hedekonsult.sparkle",
 "Hyzor",
 "Enable Plus"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Add deals to calendar"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Block tracking"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Catch Flamedeer"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Enable debug menu"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Filter comments"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Filter deals"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"GmsCore support"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Price error alerts"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Sanitize deal links"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Sanitize sharing links"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Search comments"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Show price with shipping"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Spoof contributor level"
+],
+[
+"se.pepperdeals",
+"HagiaHaya",
+"Unlock custom app icons"
 ],
 [
 "se.scmv.morocco",
@@ -72207,6 +73392,11 @@
 [
 "tv.twitch.android.app",
 "JordanWoodson",
+"Compact stream info"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
 "Default startup tab"
 ],
 [
@@ -72282,6 +73472,11 @@
 [
 "tv.twitch.android.app",
 "JordanWoodson",
+"Hide chat header and input"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
 "Hide chat highlights"
 ],
 [
@@ -72308,6 +73503,11 @@
 "tv.twitch.android.app",
 "JordanWoodson",
 "Highlight first-time chatters"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
+"Hold to delete in emote picker"
 ],
 [
 "tv.twitch.android.app",
