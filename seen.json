@@ -21,6 +21,31 @@
 ],
 [
 "__universal__",
+"AWTMODS",
+"Change installer source"
+],
+[
+"__universal__",
+"AWTMODS",
+"Clone app"
+],
+[
+"__universal__",
+"AWTMODS",
+"Disable Play Store updates"
+],
+[
+"__universal__",
+"AWTMODS",
+"Override certificate pinning"
+],
+[
+"__universal__",
+"AWTMODS",
+"Spoof signature"
+],
+[
+"__universal__",
 "Alcostrider",
 "Android Auto audio sync"
 ],
@@ -251,6 +276,21 @@
 ],
 [
 "__universal__",
+"Madushas",
+"Disable root checks (RootBeer)"
+],
+[
+"__universal__",
+"Madushas",
+"Override certificate pinning"
+],
+[
+"__universal__",
+"Madushas",
+"Remove privacy-sensitive permissions"
+],
+[
+"__universal__",
 "Mben25",
 "Change package name"
 ],
@@ -307,7 +347,17 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Add Queries Package"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Allow Background Activity"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Allow Backup"
 ],
 [
 "__universal__",
@@ -372,7 +422,27 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Block AdMob Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block Analytics Long Tail"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block App Open Ads"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block AppLovin Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block AppLovin Mediation Debugger"
 ],
 [
 "__universal__",
@@ -383,6 +453,16 @@
 "__universal__",
 "Nai64 Extra",
 "Block BLE Scan"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Banner Ads"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Chartboost Init"
 ],
 [
 "__universal__",
@@ -402,12 +482,27 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Block Huawei Ads Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block Huawei Analytics"
 ],
 [
 "__universal__",
 "Nai64 Extra",
+"Block InMobi Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block Install Referrer"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Interstitial Ads"
 ],
 [
 "__universal__",
@@ -422,7 +517,47 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Block MAX Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block MREC Ads"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Meta Ads Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Mintegral Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block MoEngage"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Moloco Ad Loading"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Moloco SDK Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block MyTarget Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Pangle Init"
 ],
 [
 "__universal__",
@@ -447,6 +582,11 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Block Rewarded Ads"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block Screenshot Detection"
 ],
 [
@@ -462,12 +602,187 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Block StartApp Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block TikTok Events"
 ],
 [
 "__universal__",
 "Nai64 Extra",
+"Block TikTok IAP Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Ads Gateway"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Ads Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Ads Load"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Ads Show"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Ads Token Request"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Ads Viewer"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Analytics"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Banner Cache"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Clipboard Write"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Interstitial Load"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Interstitial Show"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Logger Disable"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Monetization Events"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Native Library Load"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity OMID Measurement"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Player Destroy"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Player Pause"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Player Quit"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Player Resume"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Player Shutdown"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Rewarded Ad Load"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Rewarded Ad Show"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Screen Brightness Set"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Send Message"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Services Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Soft Input"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Store Billing"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Unity Store Monitor"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block UserCentrics Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Vungle Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Vungle Legacy Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block Yandex Ads Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Block Yandex Metrica"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Block ironSource Init"
 ],
 [
 "__universal__",
@@ -682,12 +997,52 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Accessibility Event Send"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Account Addition"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Account Removal"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Account Sync"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Activity Finish"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Activity Start"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Activity Transitions"
 ],
 [
 "__universal__",
 "Nai64 Extra",
 "Disable Ad SDK Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Alarm Cancellation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Alarm Scheduling"
 ],
 [
 "__universal__",
@@ -717,7 +1072,32 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Audio Focus Request"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Audio Mode Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Audio Record Release"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Audio Recording"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Audio Routing Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Auth Token Change"
 ],
 [
 "__universal__",
@@ -742,7 +1122,32 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Biometric Authentication"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Bluetooth A2DP"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth A2DP Connect"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth Bond Cancel"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth Bond Removal"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth Bonding"
 ],
 [
 "__universal__",
@@ -752,7 +1157,27 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Bluetooth Discovery Cancel"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth Headset Connect"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth Name Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Bluetooth SCO"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Bluetooth Toggle"
 ],
 [
 "__universal__",
@@ -762,7 +1187,62 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Broadcast Send"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Call Answer"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Auto Focus"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Face Detection"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Flash"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Focus Mode"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Parameter Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Picture Format"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Preview"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Camera Release"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Camera Shutter Sound"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Clipboard Read"
 ],
 [
 "__universal__",
@@ -787,6 +1267,36 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Device Lock"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Device Wipe"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Dialog Dismiss"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Dialog Show"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Download Enqueue"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Download Manager Remove"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Edge-To-Edge Enforcement"
 ],
 [
@@ -798,6 +1308,11 @@
 "__universal__",
 "Nai64 Extra",
 "Disable Facebook SDK Auto-Init"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Fingerprint Authentication"
 ],
 [
 "__universal__",
@@ -822,7 +1337,22 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Foreground Service Start"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Game Sounds"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Geofencing"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Global Settings Write"
 ],
 [
 "__universal__",
@@ -872,7 +1402,27 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Input Method Show"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Job Cancellation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Job Scheduling"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Keyboard Sound"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Keyguard Dismiss"
 ],
 [
 "__universal__",
@@ -882,7 +1432,72 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Location Single Update"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Location Updates"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Logcat Logging"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Playback"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Player Release"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Player Seek"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Player Volume"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Recorder Release"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Recording"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Scanner Disconnect"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Scanner Scan"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Session Callback"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Media Session Updates"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Microphone Mute"
 ],
 [
 "__universal__",
@@ -892,7 +1507,37 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Network Callback Registration"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Network Callback Unregister"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Notification Badges"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Notification Cancellation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Notification Channel Creation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Notification Channel Delete"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Notification Policy Change"
 ],
 [
 "__universal__",
@@ -922,12 +1567,67 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Package Install Abort"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Package Installation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Package Uninstall"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Permission Auto-Revoke"
 ],
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Permission Request"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Phone Calls"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Picture Taking"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Popup Keyboard"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Popup Window Dismiss"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Popup Window Show"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Power Reboot"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Process Kill"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Process Network Bind"
 ],
 [
 "__universal__",
@@ -947,6 +1647,16 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Ringer Mode Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Ringer Silence"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Ringtone Playback"
 ],
 [
@@ -957,7 +1667,27 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable SMS Sending"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Screen Sleep"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Scroll View Smooth Scroll"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Scrollbars"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Secure Settings Write"
 ],
 [
 "__universal__",
@@ -967,7 +1697,27 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Sensor Registration"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Sensor Unregistration"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Sensors"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Service Start"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Settings Write"
 ],
 [
 "__universal__",
@@ -987,6 +1737,11 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Task Background"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Telemetry"
 ],
 [
@@ -997,7 +1752,17 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Toast Cancel"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Toasts"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable URI Permission Revoke"
 ],
 [
 "__universal__",
@@ -1007,7 +1772,107 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable Video Playback"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable View Animation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable View Visibility Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Volume Change"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Wake Lock Release"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Wake Locks"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView App Cache"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Cache Clear"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Content Access"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Cookie Write"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView DOM Storage"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Geolocation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView History Clear"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Image Loading"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Initial Focus"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView JavaScript"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Load"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Navigation"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Offscreen Pre-Raster"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Popups"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Reload"
 ],
 [
 "__universal__",
@@ -1017,7 +1882,87 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Disable WebView Save Form Data"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Save Password"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Wide Viewport"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Zoom"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WebView Zoom Support"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Disconnect"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Network Add"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Network Enable"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Network Remove"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi P2P Connect"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Reconnect"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Scanning"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable WiFi Toggle"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Window Add View"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Disable Window Blur"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Window Remove View"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Disable Window Update View"
 ],
 [
 "__universal__",
@@ -1122,12 +2067,62 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Ensure Activity Recognition Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Bluetooth Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Body Sensors Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Calendar Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Camera Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Contacts Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Ensure Exact Alarm Availability"
 ],
 [
 "__universal__",
 "Nai64 Extra",
+"Ensure Foreground Service Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Install Packages Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Ensure Internet Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Location Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Microphone Permission"
 ],
 [
 "__universal__",
@@ -1142,7 +2137,72 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Ensure Phone Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Post Notifications Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Query All Packages Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Read Call Log Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Read Phone State Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Read SMS Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Read Storage Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Receive SMS Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure SMS Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Ensure Storage Permissions"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Vibrate Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Wake Lock Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Write Calendar Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Ensure Write Storage Permission"
 ],
 [
 "__universal__",
@@ -1452,6 +2512,11 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Force Location Enabled"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Force Max Brightness"
 ],
 [
@@ -1463,6 +2528,16 @@
 "__universal__",
 "Nai64 Extra",
 "Force Multi-SIM"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Network Connected"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Non-Resizable Activity"
 ],
 [
 "__universal__",
@@ -1523,6 +2598,61 @@
 "__universal__",
 "Nai64 Extra",
 "Force Storage Non-Removable"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity ARCore Enabled"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Ads Debug Mode"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Ads Initialized"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Ads Normal Mode"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Ads Not Initialized"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Ads Supported"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Auto Report Fully Drawn"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Back Button Leaves App"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Fullscreen Launch"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Services Initialized"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Force Unity Services Supported"
 ],
 [
 "__universal__",
@@ -1762,6 +2892,11 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Hide Unity Splash"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Hide Usage Events"
 ],
 [
@@ -1887,6 +3022,16 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Remove AD_ID Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Activity Recognition Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Remove Ad Services Entries"
 ],
 [
@@ -1902,7 +3047,37 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Remove Bluetooth Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Body Sensors Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Calendar Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Camera Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Remove Compatible Screens"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Contacts Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Foreground Service Permission"
 ],
 [
 "__universal__",
@@ -1912,7 +3087,22 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Remove Install Packages Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Remove Internet Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Location Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Microphone Permission"
 ],
 [
 "__universal__",
@@ -1923,6 +3113,71 @@
 "__universal__",
 "Nai64 Extra",
 "Remove Permissions"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Phone Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Post Notifications Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Query All Packages Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Read Call Log Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Read Phone State Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Read SMS Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Read Storage Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Receive SMS Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove SMS Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Vibrate Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Wake Lock Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Write Calendar Permission"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Remove Write Storage Permission"
 ],
 [
 "__universal__",
@@ -1957,6 +3212,16 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Set Max SDK Version"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Set Min SDK Version"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Set Profileable"
 ],
 [
@@ -1968,6 +3233,11 @@
 "__universal__",
 "Nai64 Extra",
 "Show Status Bar"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Show Unity Splash"
 ],
 [
 "__universal__",
@@ -2067,7 +3337,42 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Spoof Build Brand"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build Device"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build Display"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Spoof Build Fingerprint"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build Host"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build ID"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build Manufacturer"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build Product"
 ],
 [
 "__universal__",
@@ -2078,6 +3383,11 @@
 "__universal__",
 "Nai64 Extra",
 "Spoof Build Type and Tags"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Build User"
 ],
 [
 "__universal__",
@@ -2217,6 +3527,11 @@
 [
 "__universal__",
 "Nai64 Extra",
+"Spoof Radio Version"
+],
+[
+"__universal__",
+"Nai64 Extra",
 "Spoof Ringer Mode"
 ],
 [
@@ -2288,6 +3603,16 @@
 "__universal__",
 "Nai64 Extra",
 "Spoof UiMode Night State"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Unity Ads Version"
+],
+[
+"__universal__",
+"Nai64 Extra",
+"Spoof Unity Services Version"
 ],
 [
 "__universal__",
@@ -3228,6 +4553,21 @@
 "audioeditor.musiceditor.soundeditor.songeditor",
 "MightyMich",
 "Unlock Premium Features"
+],
+[
+"bbc.mobile.news.ww",
+"Dballagi",
+"Dark live reporting"
+],
+[
+"bbc.mobile.news.ww",
+"Dballagi",
+"Hide subscription prompts"
+],
+[
+"bbc.mobile.news.ww",
+"Dballagi",
+"Remove ads"
 ],
 [
 "bbc.mobile.news.ww",
@@ -4473,6 +5813,21 @@
 "cn.wps.moffice_eng",
 "GinDoki19",
 "Unlock premium features"
+],
+[
+"cn.wps.moffice_eng",
+"HaiGH-Space",
+"MicroG Auth & Play Services Bypass"
+],
+[
+"cn.wps.moffice_eng",
+"HaiGH-Space",
+"MicroG Support (Manifest)"
+],
+[
+"cn.wps.moffice_eng",
+"HaiGH-Space",
+"Unlock Premium & VIP"
 ],
 [
 "co.beeline",
@@ -8537,6 +9892,11 @@
 [
 "com.bambuna.podcastaddict",
 "Way-Lo",
+"New episodes notification opens recent episodes"
+],
+[
+"com.bambuna.podcastaddict",
+"Way-Lo",
 "Playlist swipe to remove"
 ],
 [
@@ -10815,6 +12175,16 @@
 "Block analytics & tracking"
 ],
 [
+"com.buuuk.st",
+"Semicoloncolonel Mobile",
+"Route traffic through a proxy"
+],
+[
+"com.buuuk.st",
+"Semicoloncolonel Mobile",
+"Skip ads"
+],
+[
 "com.byairapp.android",
 "Franticg33k",
 "Remove Update Prompt"
@@ -11535,6 +12905,11 @@
 "Route traffic through a proxy"
 ],
 [
+"com.channelnewsasia",
+"Semicoloncolonel Mobile",
+"Skip ads"
+],
+[
 "com.checkitt",
 "Hxreborn",
 "Disable tracking"
@@ -12207,7 +13582,22 @@
 [
 "com.citynav.jakdojade.pl.android",
 "HagiaHaya",
+"Block tracking"
+],
+[
+"com.citynav.jakdojade.pl.android",
+"HagiaHaya",
 "GmsCore support"
+],
+[
+"com.citynav.jakdojade.pl.android",
+"HagiaHaya",
+"Location from Google Play services"
+],
+[
+"com.citynav.jakdojade.pl.android",
+"HagiaHaya",
+"Skip consent form"
 ],
 [
 "com.citynav.jakdojade.pl.android",
@@ -13911,6 +15301,776 @@
 ],
 [
 "com.discord",
+"Bettercord",
+"Account & server creation dates"
+],
+[
+"com.discord",
+"Bettercord",
+"Account switcher"
+],
+[
+"com.discord",
+"Bettercord",
+"Alert when you're removed"
+],
+[
+"com.discord",
+"Bettercord",
+"Always expand profile bios"
+],
+[
+"com.discord",
+"Bettercord",
+"Always open links externally"
+],
+[
+"com.discord",
+"Bettercord",
+"Always trust links and files"
+],
+[
+"com.discord",
+"Bettercord",
+"Anonymous file names"
+],
+[
+"com.discord",
+"Bettercord",
+"Auto-mute / deafen on voice join"
+],
+[
+"com.discord",
+"Bettercord",
+"Auto-mute new servers"
+],
+[
+"com.discord",
+"Bettercord",
+"Auto-spoiler media uploads"
+],
+[
+"com.discord",
+"Bettercord",
+"Banners in Do Not Disturb"
+],
+[
+"com.discord",
+"Bettercord",
+"Bettercord button on profile bar"
+],
+[
+"com.discord",
+"Bettercord",
+"Bettercord settings"
+],
+[
+"com.discord",
+"Bettercord",
+"Bring back Tenor GIFs"
+],
+[
+"com.discord",
+"Bettercord",
+"Browse & save server emojis"
+],
+[
+"com.discord",
+"Bettercord",
+"Bulk delete messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Bypass NSFW and spoiler gates"
+],
+[
+"com.discord",
+"Bettercord",
+"Bypass client slowmode lock"
+],
+[
+"com.discord",
+"Bettercord",
+"Call connect & join vibration"
+],
+[
+"com.discord",
+"Bettercord",
+"Clean channel names"
+],
+[
+"com.discord",
+"Bettercord",
+"Clean chat input buttons"
+],
+[
+"com.discord",
+"Bettercord",
+"Clean tracking links"
+],
+[
+"com.discord",
+"Bettercord",
+"Clone emojis and stickers"
+],
+[
+"com.discord",
+"Bettercord",
+"Complete Quests automatically"
+],
+[
+"com.discord",
+"Bettercord",
+"Complete badges automatically"
+],
+[
+"com.discord",
+"Bettercord",
+"Compress big files"
+],
+[
+"com.discord",
+"Bettercord",
+"Confirm before calling"
+],
+[
+"com.discord",
+"Bettercord",
+"Confirm before reacting"
+],
+[
+"com.discord",
+"Bettercord",
+"Copy Spotify track & cover art"
+],
+[
+"com.discord",
+"Bettercord",
+"Copy bot & webhook embeds"
+],
+[
+"com.discord",
+"Bettercord",
+"Copy code blocks"
+],
+[
+"com.discord",
+"Bettercord",
+"Copy profile bios"
+],
+[
+"com.discord",
+"Bettercord",
+"Copy profile info & connections"
+],
+[
+"com.discord",
+"Bettercord",
+"Custom Rich Presence"
+],
+[
+"com.discord",
+"Bettercord",
+"Custom branding"
+],
+[
+"com.discord",
+"Bettercord",
+"Custom idle time"
+],
+[
+"com.discord",
+"Bettercord",
+"Custom in-app branding"
+],
+[
+"com.discord",
+"Bettercord",
+"Custom status presets"
+],
+[
+"com.discord",
+"Bettercord",
+"Custom themes"
+],
+[
+"com.discord",
+"Bettercord",
+"Delete without a trace"
+],
+[
+"com.discord",
+"Bettercord",
+"Detailed message reactors"
+],
+[
+"com.discord",
+"Bettercord",
+"Direct friend invite links"
+],
+[
+"com.discord",
+"Bettercord",
+"Disable advertising identifiers"
+],
+[
+"com.discord",
+"Bettercord",
+"Disable analytics"
+],
+[
+"com.discord",
+"Bettercord",
+"Disable crash reporting"
+],
+[
+"com.discord",
+"Bettercord",
+"Disable install attribution"
+],
+[
+"com.discord",
+"Bettercord",
+"Disable telemetry and touch logging"
+],
+[
+"com.discord",
+"Bettercord",
+"Double-tap to reply"
+],
+[
+"com.discord",
+"Bettercord",
+"Download voice messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Edit messages on this phone"
+],
+[
+"com.discord",
+"Bettercord",
+"Edit servers locally"
+],
+[
+"com.discord",
+"Bettercord",
+"Edit without \"(edited)\""
+],
+[
+"com.discord",
+"Bettercord",
+"Enhanced Developer Mode"
+],
+[
+"com.discord",
+"Bettercord",
+"Exact message timestamps"
+],
+[
+"com.discord",
+"Bettercord",
+"Expand the message bar"
+],
+[
+"com.discord",
+"Bettercord",
+"Fake deafen"
+],
+[
+"com.discord",
+"Bettercord",
+"Fast delete channels"
+],
+[
+"com.discord",
+"Bettercord",
+"Favourite any image or video"
+],
+[
+"com.discord",
+"Bettercord",
+"Fix link previews"
+],
+[
+"com.discord",
+"Bettercord",
+"Fix unknown mentions"
+],
+[
+"com.discord",
+"Bettercord",
+"Force Krisp fullband noise cancellation"
+],
+[
+"com.discord",
+"Bettercord",
+"Freeze animated stickers"
+],
+[
+"com.discord",
+"Bettercord",
+"Full typing usernames"
+],
+[
+"com.discord",
+"Bettercord",
+"Full-screen chat in landscape"
+],
+[
+"com.discord",
+"Bettercord",
+"Hide Nitro and Shop upsells"
+],
+[
+"com.discord",
+"Bettercord",
+"Hide blocked or ignored messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Hide profile cosmetics"
+],
+[
+"com.discord",
+"Bettercord",
+"Hide system messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Hide typing indicator"
+],
+[
+"com.discord",
+"Bettercord",
+"HypeSquad house"
+],
+[
+"com.discord",
+"Bettercord",
+"Icon packs"
+],
+[
+"com.discord",
+"Bettercord",
+"Jump to first message"
+],
+[
+"com.discord",
+"Bettercord",
+"Keep Bluetooth audio clear in calls"
+],
+[
+"com.discord",
+"Bettercord",
+"Keep deleted messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Keep media playing"
+],
+[
+"com.discord",
+"Bettercord",
+"Keep screen awake in calls"
+],
+[
+"com.discord",
+"Bettercord",
+"Leave group DMs silently"
+],
+[
+"com.discord",
+"Bettercord",
+"Listen along"
+],
+[
+"com.discord",
+"Bettercord",
+"Live character counter"
+],
+[
+"com.discord",
+"Bettercord",
+"Live voice call timer"
+],
+[
+"com.discord",
+"Bettercord",
+"Load full-quality images"
+],
+[
+"com.discord",
+"Bettercord",
+"Local keyword highlights"
+],
+[
+"com.discord",
+"Bettercord",
+"Local message bookmarks"
+],
+[
+"com.discord",
+"Bettercord",
+"Material You colors"
+],
+[
+"com.discord",
+"Bettercord",
+"Message highlights"
+],
+[
+"com.discord",
+"Bettercord",
+"Mutual group DMs"
+],
+[
+"com.discord",
+"Bettercord",
+"Open Spotify links in app"
+],
+[
+"com.discord",
+"Bettercord",
+"Pastel name colors"
+],
+[
+"com.discord",
+"Bettercord",
+"Pause invites"
+],
+[
+"com.discord",
+"Bettercord",
+"Performance & Speed Booster"
+],
+[
+"com.discord",
+"Bettercord",
+"Permissions viewer"
+],
+[
+"com.discord",
+"Bettercord",
+"Persistent message drafts"
+],
+[
+"com.discord",
+"Bettercord",
+"Personal note badges"
+],
+[
+"com.discord",
+"Bettercord",
+"Pin DMs to top"
+],
+[
+"com.discord",
+"Bettercord",
+"Pinned favorite channels"
+],
+[
+"com.discord",
+"Bettercord",
+"Pitch-black AMOLED theme"
+],
+[
+"com.discord",
+"Bettercord",
+"Platform spoof"
+],
+[
+"com.discord",
+"Bettercord",
+"Prevent voice note cancel"
+],
+[
+"com.discord",
+"Bettercord",
+"Preview Discord message links"
+],
+[
+"com.discord",
+"Bettercord",
+"Preview servers without joining"
+],
+[
+"com.discord",
+"Bettercord",
+"Quick privacy toggles"
+],
+[
+"com.discord",
+"Bettercord",
+"Quick text macros & timestamps"
+],
+[
+"com.discord",
+"Bettercord",
+"Quick text transforms"
+],
+[
+"com.discord",
+"Bettercord",
+"Quote & forward anywhere"
+],
+[
+"com.discord",
+"Bettercord",
+"Read all button"
+],
+[
+"com.discord",
+"Bettercord",
+"Recent channels & DMs switcher"
+],
+[
+"com.discord",
+"Bettercord",
+"Reduce chat animations"
+],
+[
+"com.discord",
+"Bettercord",
+"Remove anything"
+],
+[
+"com.discord",
+"Bettercord",
+"Reply without pinging"
+],
+[
+"com.discord",
+"Bettercord",
+"Reveal masked links"
+],
+[
+"com.discord",
+"Bettercord",
+"Reverse image search"
+],
+[
+"com.discord",
+"Bettercord",
+"Role info and member viewer"
+],
+[
+"com.discord",
+"Bettercord",
+"Save avatars and server icons"
+],
+[
+"com.discord",
+"Bettercord",
+"Save emojis & stickers"
+],
+[
+"com.discord",
+"Bettercord",
+"Scheduled quiet hours"
+],
+[
+"com.discord",
+"Bettercord",
+"Selective copy and quote"
+],
+[
+"com.discord",
+"Bettercord",
+"Send Nitro stickers and emojis as links"
+],
+[
+"com.discord",
+"Bettercord",
+"Send audio as voice messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Send long messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Send silent messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Server info"
+],
+[
+"com.discord",
+"Bettercord",
+"Server member & online count"
+],
+[
+"com.discord",
+"Bettercord",
+"Share message as quote"
+],
+[
+"com.discord",
+"Bettercord",
+"Show device indicators"
+],
+[
+"com.discord",
+"Bettercord",
+"Show file sizes when attaching"
+],
+[
+"com.discord",
+"Bettercord",
+"Show hidden channels"
+],
+[
+"com.discord",
+"Bettercord",
+"Show me your name"
+],
+[
+"com.discord",
+"Bettercord",
+"Show owner and mod tags"
+],
+[
+"com.discord",
+"Bettercord",
+"Show timeout duration"
+],
+[
+"com.discord",
+"Bettercord",
+"Skip block/ignore confirmation"
+],
+[
+"com.discord",
+"Bettercord",
+"Skip delete confirmation"
+],
+[
+"com.discord",
+"Bettercord",
+"Skip pin confirmation"
+],
+[
+"com.discord",
+"Bettercord",
+"Skip server onboarding"
+],
+[
+"com.discord",
+"Bettercord",
+"Startup & memory profiler"
+],
+[
+"com.discord",
+"Bettercord",
+"Tap mentions to open profiles"
+],
+[
+"com.discord",
+"Bettercord",
+"Translate messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Translate outgoing messages"
+],
+[
+"com.discord",
+"Bettercord",
+"Unfriend & request guard"
+],
+[
+"com.discord",
+"Bettercord",
+"Unlock 1080p/60fps streaming"
+],
+[
+"com.discord",
+"Bettercord",
+"Unlock Discord experiments"
+],
+[
+"com.discord",
+"Bettercord",
+"Unlock Nitro themes"
+],
+[
+"com.discord",
+"Bettercord",
+"Unlock Spotify free features"
+],
+[
+"com.discord",
+"Bettercord",
+"Unlock app icons"
+],
+[
+"com.discord",
+"Bettercord",
+"Unlock soundboard sounds"
+],
+[
+"com.discord",
+"Bettercord",
+"Use your phone's emojis"
+],
+[
+"com.discord",
+"Bettercord",
+"Use your phone's font"
+],
+[
+"com.discord",
+"Bettercord",
+"User activity notifications"
+],
+[
+"com.discord",
+"Bettercord",
+"User and server reviews"
+],
+[
+"com.discord",
+"Bettercord",
+"View raw data"
+],
+[
+"com.discord",
+"Bettercord",
+"Voice call sleep timer"
+],
+[
+"com.discord",
+"Bettercord",
+"Voice channel join & leave alerts"
+],
+[
+"com.discord",
+"Bettercord",
+"Voice channel options"
+],
+[
+"com.discord",
+"Bettercord",
+"Voice channel status editor"
+],
+[
+"com.discord",
+"Bettercord",
+"Voice volume boost (up to 400%)"
+],
+[
+"com.discord",
 "ClmentCch",
 "Richyss Bridge"
 ],
@@ -13938,6 +16098,21 @@
 "com.discord",
 "JaPatch",
 "Banners in Do Not Disturb"
+],
+[
+"com.discord",
+"JaPatch",
+"Better You bar"
+],
+[
+"com.discord",
+"JaPatch",
+"Better folder"
+],
+[
+"com.discord",
+"JaPatch",
+"Better friend list"
 ],
 [
 "com.discord",
@@ -14142,6 +16317,11 @@
 [
 "com.discord",
 "JaPatch",
+"Junk cleanup"
+],
+[
+"com.discord",
+"JaPatch",
 "Keep Bluetooth audio clear in calls"
 ],
 [
@@ -14158,6 +16338,11 @@
 "com.discord",
 "JaPatch",
 "Keep message edit history"
+],
+[
+"com.discord",
+"JaPatch",
+"Last online"
 ],
 [
 "com.discord",
@@ -14237,6 +16422,11 @@
 [
 "com.discord",
 "JaPatch",
+"Role options"
+],
+[
+"com.discord",
+"JaPatch",
 "Save profile pictures and banners"
 ],
 [
@@ -14307,6 +16497,11 @@
 [
 "com.discord",
 "JaPatch",
+"Smoother animations"
+],
+[
+"com.discord",
+"JaPatch",
 "Stay in calls when you are alone"
 ],
 [
@@ -14368,6 +16563,11 @@
 "com.discord",
 "JaPatch",
 "Voice channel options"
+],
+[
+"com.discord",
+"JaPatch",
+"Your own wave message"
 ],
 [
 "com.discord",
@@ -16163,6 +18363,26 @@
 "com.douglas.upflix",
 "JohnInNL",
 "Disable ads and tracking"
+],
+[
+"com.drama.free",
+"Semicoloncolonel Mobile",
+"Block analytics & tracking"
+],
+[
+"com.drama.free",
+"Semicoloncolonel Mobile",
+"Disable Pairip VM protection"
+],
+[
+"com.drama.free",
+"Semicoloncolonel Mobile",
+"Disable Pairip license check"
+],
+[
+"com.drama.free",
+"Semicoloncolonel Mobile",
+"Skip ads"
 ],
 [
 "com.dramafever.docclub",
@@ -18842,6 +21062,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Hide games in calls"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Hide growth prompts"
 ],
 [
@@ -18913,6 +21138,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Hide the Instants button"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Hide the new message button"
 ],
 [
 "com.facebook.orca",
@@ -19127,6 +21357,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Select all chats"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Send Instants from your gallery"
 ],
 [
@@ -19283,6 +21518,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Unlock app themes"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Unsend several messages"
 ],
 [
 "com.facebook.orca",
@@ -20507,6 +22747,16 @@
 [
 "com.gameduell.mobile.belote",
 "Smtgpm",
+"Claim missions automatically"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Fast game end"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
 "Fast pack opening"
 ],
 [
@@ -20523,6 +22773,11 @@
 "com.gameduell.mobile.belote",
 "Smtgpm",
 "Remove ads"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Remove full-screen ads"
 ],
 [
 "com.gameduell.mobile.belote",
@@ -20928,6 +23183,11 @@
 "com.github.android",
 "Amfakh",
 "Repository age"
+],
+[
+"com.github.android",
+"Amfakh",
+"Return to repository from links"
 ],
 [
 "com.github.android",
@@ -21927,7 +24187,17 @@
 [
 "com.google.android.apps.maps",
 "DanielTheManiel",
+"Native navigation for Android Auto"
+],
+[
+"com.google.android.apps.maps",
+"DanielTheManiel",
 "Navigation vehicle in all travel modes"
+],
+[
+"com.google.android.apps.maps",
+"DanielTheManiel",
+"Pok\u00e9mon GO auto-catcher stats"
 ],
 [
 "com.google.android.apps.maps",
@@ -21992,7 +24262,17 @@
 [
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
+"BYD motion sensors"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
 "BYD navigation volume"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Battery icon"
 ],
 [
 "com.google.android.apps.maps",
@@ -22013,6 +24293,11 @@
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
 "Navigation speech"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Search card starts collapsed"
 ],
 [
 "com.google.android.apps.maps",
@@ -23263,6 +25548,21 @@
 "com.google.android.apps.youtube.music",
 "Mwbra130",
 "Spoof app version"
+],
+[
+"com.google.android.apps.youtube.music",
+"RoToR003",
+"Disable dynamic player color"
+],
+[
+"com.google.android.apps.youtube.music",
+"RoToR003",
+"Hide Ask Music button"
+],
+[
+"com.google.android.apps.youtube.music",
+"RoToR003",
+"Liquid Glass navigation bar"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -26560,6 +28860,11 @@
 "Skip ads"
 ],
 [
+"com.gowish.app",
+"Semicoloncolonel Mobile",
+"Block analytics & tracking"
+],
+[
 "com.gpsmapcamera.geotagginglocationonphoto",
 "Rudrakshrajpurohit417",
 "Premium Unlocked"
@@ -28141,6 +30446,11 @@
 ],
 [
 "com.instagram.android",
+"Brandonp2412",
+"Hide reel author comments"
+],
+[
+"com.instagram.android",
 "DanielTheManiel",
 "Apple emojis everywhere"
 ],
@@ -28317,6 +30627,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"Back closes the comment photo"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Back leaves Home"
 ],
 [
@@ -28413,6 +30728,11 @@
 "com.instagram.android",
 "HushGram",
 "Disable analytics"
+],
+[
+"com.instagram.android",
+"HushGram",
+"Don't reply on comment tap"
 ],
 [
 "com.instagram.android",
@@ -28907,6 +31227,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"Open comment GIFs full screen"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Open comments without the keyboard"
 ],
 [
@@ -29272,6 +31597,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"Translate comments automatically"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Turn off HDR brightness boosts"
 ],
 [
@@ -29562,6 +31892,11 @@
 [
 "com.instagram.android",
 "Piko",
+"Pause Reels watch history"
+],
+[
+"com.instagram.android",
+"Piko",
 "Resume Reels after scrolling"
 ],
 [
@@ -29603,6 +31938,46 @@
 "com.instagram.android",
 "Piko Instagram Lite",
 "Hide reels and stories ads"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Bypass signature check"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Conscious gate"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Disable Reels"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Hide ads"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Hide navigation buttons"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Liquid Glass navigation bar"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"Remove build expired popup"
+],
+[
+"com.instagram.android",
+"RoToR003",
+"View profile picture"
 ],
 [
 "com.instagram.android",
@@ -34231,6 +36606,51 @@
 ],
 [
 "com.locket.Locket",
+"RyuuseiAkira Locket",
+"Bypass forced updates"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Default back camera"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Disable tracking and analytics"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"GmsCore support"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Hide upgrade and invite prompts"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Remove ads"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Remove share watermarks"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unlock Gold"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Upload videos from camera roll"
+],
+[
+"com.locket.Locket",
 "Toidicakhia",
 "Bypass SSL Pinning"
 ],
@@ -35033,6 +37453,16 @@
 "com.meesho.supply",
 "semi-column",
 "Sort search pages by rating count"
+],
+[
+"com.meetrixonline.drawnames",
+"Semicoloncolonel Mobile",
+"Block analytics & tracking"
+],
+[
+"com.meetrixonline.drawnames",
+"Semicoloncolonel Mobile",
+"GmsCore support"
 ],
 [
 "com.meetup",
@@ -46211,6 +48641,16 @@
 ],
 [
 "com.spotify.music",
+"RoToR003",
+"Liquid Glass navigation bar"
+],
+[
+"com.spotify.music",
+"RoToR003",
+"Lyrics blur"
+],
+[
+"com.spotify.music",
 "Sircoderin",
 "Home pull to refresh"
 ],
@@ -47646,6 +50086,11 @@
 ],
 [
 "com.stremio.one",
+"OsamuDazai666",
+"Skip Intro"
+],
+[
+"com.stremio.one",
 "Tikkamasalla",
 "Auto-pick best stream"
 ],
@@ -48793,6 +51238,16 @@
 "com.teqtic.lockmeout",
 "AJcubes",
 "Unlock Premium"
+],
+[
+"com.teslacoilsw.launcher",
+"HaiGH-Space",
+"Hide Paywall"
+],
+[
+"com.teslacoilsw.launcher",
+"HaiGH-Space",
+"Unlock Nova Prime"
 ],
 [
 "com.teslacoilsw.launcher",
@@ -55195,6 +57650,41 @@
 "Unlock curriculum map"
 ],
 [
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Bypass forced updates"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Disable tracking and analytics"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Enable developer tools"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Hide upgrade prompts"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"MicroG-RE support"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Unlimited energy"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Unlock curriculum map"
+],
+[
 "com.waccliu.taiwanrail",
 "Pigfoot",
 "Change package name"
@@ -57558,6 +60048,26 @@
 "com.xiaomi.scanner",
 "Bearinmind",
 "Enable non-HyperOS ROM support"
+],
+[
+"com.xiaomo.lastextract",
+"Last-Extracted",
+"Last Extract | Fix Return-to-Base & Sweep Crash"
+],
+[
+"com.xiaomo.lastextract",
+"Last-Extracted",
+"Last Extract | No-Ads Premium & 10x EXP Rate"
+],
+[
+"com.xiaomo.lastextract",
+"Last-Extracted",
+"Last Extract | Unlock 120 FPS"
+],
+[
+"com.xiaomo.lastextract",
+"Last-Extracted",
+"Last Extract | Zero Cost Shop, Upgrades, Blueprints & Skins"
 ],
 [
 "com.xinesoft.notifications",
@@ -60307,6 +62817,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Custom app icon"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Custom font"
 ],
 [
@@ -60372,7 +62887,17 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Liquid glass navigation bar"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Mark as read from notifications"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"Mute @All notifications"
 ],
 [
 "com.zing.zalo",
@@ -63995,6 +66520,11 @@
 "Skip ads"
 ],
 [
+"it.mirko.beta",
+"Semicoloncolonel Mobile",
+"Unlock Premium"
+],
+[
 "it.octogram.android",
 "Vippium",
 "Anti-delete messages"
@@ -64228,6 +66758,11 @@
 "jp.co.sony.playmemoriesmobile.proremote",
 "Franticg33k",
 "Unlock Premium"
+],
+[
+"jp.co.sony.playmemoriesmobile.proremote",
+"Franticg33k",
+"ZV-E10 support"
 ],
 [
 "jp.co.yahoo.android.apps.transit",
@@ -68050,6 +70585,11 @@
 "Skip ads"
 ],
 [
+"org.cspan.app",
+"Semicoloncolonel Mobile",
+"Skip cookies"
+],
+[
 "org.cygnusx1.continuum",
 "Brealorg",
 "Spoof client"
@@ -68067,7 +70607,17 @@
 [
 "org.detikcom.rss",
 "Amfakh",
+"Hide related products"
+],
+[
+"org.detikcom.rss",
+"Amfakh",
 "Merge article pages"
+],
+[
+"org.detikcom.rss",
+"Amfakh",
+"Static Milidetik icon"
 ],
 [
 "org.detikcom.rss",
