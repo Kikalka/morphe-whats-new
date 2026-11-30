@@ -5085,6 +5085,21 @@
 "Skip consent screens"
 ],
 [
+"be.vmma.vtm.zenderapp",
+"Morganlte",
+"Remove ads"
+],
+[
+"be.vmma.vtm.zenderapp",
+"Morganlte",
+"Remove tracking"
+],
+[
+"be.vmma.vtm.zenderapp",
+"Morganlte",
+"Standalone base install"
+],
+[
 "bin.mt.plus",
 "MightyMich",
 "Skip MT account login (Experimental)"
@@ -8060,6 +8075,11 @@
 "Spoof client"
 ],
 [
+"com.andrewshu.android.reddit",
+"Patcheddit",
+"Universal content filtering"
+],
+[
 "com.androholic.wallpapersdepthpix",
 "Hxreborn",
 "GmsCore support"
@@ -8907,6 +8927,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Blur unfocused lyrics"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Classic playlist collage artwork"
 ],
 [
@@ -9203,6 +9228,11 @@
 "com.appmind.radios.id",
 "Amfakh",
 "Song info in media notification"
+],
+[
+"com.appmind.radios.id",
+"Amfakh",
+"Themed icon"
 ],
 [
 "com.appmind.radios.id",
@@ -10595,6 +10625,11 @@
 "Unlock premium"
 ],
 [
+"com.bioself.sensatepebble",
+"Mfietz",
+"Unlock soundscapes"
+],
+[
 "com.bitsmedia.android.muslimpro",
 "Amfakh",
 "Disable Play license check"
@@ -10633,6 +10668,11 @@
 "com.bitsmedia.android.muslimpro",
 "Amfakh",
 "Premium unlock"
+],
+[
+"com.bitsmedia.android.muslimpro",
+"Amfakh",
+"Themed icon"
 ],
 [
 "com.bittorrent.client",
@@ -13547,6 +13587,11 @@
 [
 "com.chollometro",
 "Hxreborn",
+"Compact deal cards"
+],
+[
+"com.chollometro",
+"Hxreborn",
 "Disable analytics"
 ],
 [
@@ -13557,12 +13602,32 @@
 [
 "com.chollometro",
 "Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.chollometro",
+"Hxreborn",
 "Disable tracking vendors"
 ],
 [
 "com.chollometro",
 "Hxreborn",
+"Enable debug menu"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.chollometro",
+"Hxreborn",
 "Open deal links directly"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Randomize hardware ID"
 ],
 [
 "com.chollometro",
@@ -13573,6 +13638,21 @@
 "com.chollometro",
 "Hxreborn",
 "Remove deal link identifiers"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Unlock tier icons"
 ],
 [
 "com.citynav.jakdojade.pl.android",
@@ -14865,6 +14945,76 @@
 "Unlock custom app icons"
 ],
 [
+"com.dealabs.apps.android",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Unlock tier icons"
+],
+[
 "com.dealnews.android.ui",
 "Semicoloncolonel",
 "Block Bluetooth scanning"
@@ -15288,6 +15438,11 @@
 "com.dinoster.flipside",
 "Amfakh",
 "Premium unlock"
+],
+[
+"com.dinoster.flipside",
+"Amfakh",
+"Themed icon"
 ],
 [
 "com.direlight.grimvalor",
@@ -21342,6 +21497,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Scheduled messages"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Screen refresh rate"
 ],
 [
@@ -22747,6 +22907,11 @@
 [
 "com.gameduell.mobile.belote",
 "Smtgpm",
+"Claim daily wheel automatically"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
 "Claim missions automatically"
 ],
 [
@@ -22768,6 +22933,11 @@
 "com.gameduell.mobile.belote",
 "Smtgpm",
 "MicroG-RE support"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Open packs automatically"
 ],
 [
 "com.gameduell.mobile.belote",
@@ -27871,6 +28041,11 @@
 ],
 [
 "com.google.android.inputmethod.latin",
+"Zioyre",
+"Rambler Custom Endpoint"
+],
+[
+"com.google.android.inputmethod.latin",
 "Zipzopzippy",
 "Enable feature flags"
 ],
@@ -30832,6 +31007,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"GmsCore support"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Group Instagram's notifications"
 ],
 [
@@ -31643,6 +31823,11 @@
 "com.instagram.android",
 "HushGram",
 "Watch again in the feed"
+],
+[
+"com.instagram.android",
+"HushGram",
+"Zoom comment photos"
 ],
 [
 "com.instagram.android",
@@ -32585,6 +32770,11 @@
 "Follower tracker"
 ],
 [
+"com.instagram.android",
+"iAmGodKiller",
+"Saved tab on tab bar"
+],
+[
 "com.instagram.barcelona",
 "HushThreads",
 "Block background-return feed refresh"
@@ -33188,6 +33378,11 @@
 "com.jeremysteckling.facerrel",
 "Amfakh",
 "Stop video autoplay"
+],
+[
+"com.jeremysteckling.facerrel",
+"Amfakh",
+"Themed icon"
 ],
 [
 "com.jernung.writeit.android",
@@ -34093,6 +34288,61 @@
 "com.kick.mobile",
 "SeyTheGamer Kick TV",
 "SEYTTINGS"
+],
+[
+"com.kick.mobile",
+"Simon",
+"CHAT BACKGROUND"
+],
+[
+"com.kick.mobile",
+"Simon",
+"CHAT SIZE"
+],
+[
+"com.kick.mobile",
+"Simon",
+"CHAT TEXT SIZE"
+],
+[
+"com.kick.mobile",
+"Simon",
+"DEFAULT HOME DESTINATION"
+],
+[
+"com.kick.mobile",
+"Simon",
+"DEFAULT SPLIT VIEW"
+],
+[
+"com.kick.mobile",
+"Simon",
+"EMOTES"
+],
+[
+"com.kick.mobile",
+"Simon",
+"EXPAND CHAT"
+],
+[
+"com.kick.mobile",
+"Simon",
+"HIDE PINNED"
+],
+[
+"com.kick.mobile",
+"Simon",
+"SKIP 18+ WARNING"
+],
+[
+"com.kick.mobile",
+"Simon",
+"STOP ON MINIMIZE"
+],
+[
+"com.kick.mobile",
+"Simon",
+"Simon's Patch Settings"
 ],
 [
 "com.kiloo.subwaysurf",
@@ -35096,6 +35346,11 @@
 ],
 [
 "com.laurencedawson.reddit_sync",
+"Patcheddit",
+"Universal content filtering"
+],
+[
+"com.laurencedawson.reddit_sync",
 "RashKash103",
 "Add archive links to menus"
 ],
@@ -35147,6 +35402,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Fix links broken by Reddit's escaping"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Fix loading more comments"
 ],
 [
@@ -35163,6 +35423,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Fix revealing spoilers"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Fix searching for a picture"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -35222,6 +35487,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Offer reasons when reporting"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Play a YouTube video where Sync's player cannot"
 ],
 [
@@ -35238,6 +35508,16 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Repair a gallery Reddit says has failed"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Say why a random subreddit never opens"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Send a message without a subject"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -35268,6 +35548,16 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Show videos posted in comments"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Sign in again without a duplicate account"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Sort comments the way the subreddit asks"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -35303,6 +35593,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Unlock Sync Ultra"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Upload pictures to Reddit"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -39902,6 +40197,11 @@
 [
 "com.nike.plusgps",
 "Madushas",
+"Enable app-wide dark theme"
+],
+[
+"com.nike.plusgps",
+"Madushas",
 "Enable dark mode"
 ],
 [
@@ -40665,6 +40965,31 @@
 "Remove ads"
 ],
 [
+"com.on.raft",
+"Alaeddinefaouzi",
+"On Raft Free Store"
+],
+[
+"com.on.raft",
+"Alaeddinefaouzi",
+"On Raft Instant Ad Rewards"
+],
+[
+"com.on.raft",
+"Alaeddinefaouzi",
+"On Raft Native IAP Verification Bypass"
+],
+[
+"com.on.raft",
+"Alaeddinefaouzi",
+"On Raft No Ads"
+],
+[
+"com.on.raft",
+"Alaeddinefaouzi",
+"On Raft PairIP Anti-Tamper Bypass"
+],
+[
 "com.one4studio.one4home",
 "Hxreborn",
 "Unlock premium"
@@ -40938,6 +41263,11 @@
 "com.onelouder.baconreader",
 "Patcheddit",
 "Spoof client"
+],
+[
+"com.onelouder.baconreader",
+"Patcheddit",
+"Universal content filtering"
 ],
 [
 "com.oneplus.calculator",
@@ -42052,6 +42382,11 @@
 [
 "com.pepperdeals",
 "Hxreborn",
+"Compact deal cards"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
 "Disable analytics"
 ],
 [
@@ -42062,12 +42397,32 @@
 [
 "com.pepperdeals",
 "Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
 "Disable tracking vendors"
 ],
 [
 "com.pepperdeals",
 "Hxreborn",
+"Enable debug menu"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
 "Open deal links directly"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Randomize hardware ID"
 ],
 [
 "com.pepperdeals",
@@ -42078,6 +42433,21 @@
 "com.pepperdeals",
 "Hxreborn",
 "Remove deal link identifiers"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Unlock tier icons"
 ],
 [
 "com.peptalk.app",
@@ -43113,6 +43483,76 @@
 "com.preisjaeger",
 "HagiaHaya",
 "Unlock custom app icons"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Unlock tier icons"
 ],
 [
 "com.pro.cricztv",
@@ -44252,6 +44692,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Change share domain"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Collapse all comments"
 ],
 [
@@ -44262,12 +44707,22 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Comment emoji reply"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Content-type filter"
 ],
 [
 "com.reddit.frontpage",
 "Bin0culars",
 "Create button in communities"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Customize navigation bar"
 ],
 [
 "com.reddit.frontpage",
@@ -44283,6 +44738,16 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Disable refresh on back to exit"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Disable trackers"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Double-tap to upvote"
 ],
 [
 "com.reddit.frontpage",
@@ -44312,6 +44777,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Hide suspension banner"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "High-contrast navigation buttons"
 ],
 [
@@ -44322,7 +44792,17 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Navigation bar editor"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Post side panel"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Repost button downloads"
 ],
 [
 "com.reddit.frontpage",
@@ -44342,6 +44822,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Skip mature post dialog"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Swipe up for comments"
 ],
 [
@@ -44353,6 +44838,11 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Video playback speed"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Wallpaper colors"
 ],
 [
 "com.reddit.frontpage",
@@ -45507,6 +45997,11 @@
 [
 "com.rubenmayayo.reddit",
 "Patcheddit",
+"Universal content filtering"
+],
+[
+"com.rubenmayayo.reddit",
+"Patcheddit",
 "Use Reddit for image uploads"
 ],
 [
@@ -45892,6 +46387,26 @@
 [
 "com.runbuddy.prod",
 "CallMeBeyonder",
+"Unlock Premium"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
+"Disable Expo OTA updates"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
+"Disable analytics components"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
+"Disable startup trackers"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
 "Unlock Premium"
 ],
 [
@@ -48287,6 +48802,11 @@
 [
 "com.spocky.projengmenu",
 "Hyzor",
+"Disable tracking"
+],
+[
+"com.spocky.projengmenu",
+"Hyzor",
 "Unlock Premium"
 ],
 [
@@ -49822,6 +50342,11 @@
 [
 "com.steinberg.cubasisle3",
 "Hxreborn",
+"Add project template"
+],
+[
+"com.steinberg.cubasisle3",
+"Hxreborn",
 "Disable telemetry"
 ],
 [
@@ -51252,7 +51777,17 @@
 [
 "com.teslacoilsw.launcher",
 "Hyzor",
+"Disable telemetry"
+],
+[
+"com.teslacoilsw.launcher",
+"Hyzor",
 "Enable Prime"
+],
+[
+"com.teslacoilsw.launcher",
+"Hyzor",
+"Remove internet & tracking permissions"
 ],
 [
 "com.teslacoilsw.launcher",
@@ -52225,6 +52760,76 @@
 "Unlock custom app icons"
 ],
 [
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Unlock tier icons"
+],
+[
 "com.tippingcanoe.mydealz",
 "HagiaHaya",
 "Add deals to calendar"
@@ -52315,6 +52920,76 @@
 "Hide sponsored deals"
 ],
 [
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Unlock tier icons"
+],
+[
 "com.tippingcanoe.pepper",
 "Daqot-The-real-one",
 "GmsCore support"
@@ -52428,6 +53103,76 @@
 "com.tippingcanoe.peppernl",
 "HagiaHaya",
 "Unlock custom app icons"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Unlock tier icons"
 ],
 [
 "com.tippingcanoe.pepperpl",
@@ -52510,6 +53255,76 @@
 "Unlock custom app icons"
 ],
 [
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Unlock tier icons"
+],
+[
 "com.tippingcanoe.promodescuentos",
 "HagiaHaya",
 "Add deals to calendar"
@@ -52583,6 +53398,76 @@
 "com.tippingcanoe.promodescuentos",
 "HagiaHaya",
 "Unlock custom app icons"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Remove ads"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Show event icons"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Unlock tier icons"
 ],
 [
 "com.tmobile.m1",
@@ -54327,6 +55212,11 @@
 [
 "com.tuya.smartlife",
 "Fuku856",
+"Hide navigation tabs"
+],
+[
+"com.tuya.smartlife",
+"Fuku856",
 "Hide scene recommendations"
 ],
 [
@@ -55266,6 +56156,11 @@
 ],
 [
 "com.twitter.android",
+"Richomeless",
+"Swipe to fullscreen"
+],
+[
+"com.twitter.android",
 "Rikunode",
 "Copy media URL"
 ],
@@ -55358,6 +56253,11 @@
 "com.twitter.android",
 "Sylonin",
 "Account location badges"
+],
+[
+"com.twitter.android",
+"The-Nelsonator",
+"Disable immersive video auto-zoom"
 ],
 [
 "com.twitter.android",
@@ -56765,6 +57665,16 @@
 "Local installer test"
 ],
 [
+"com.vbook.android",
+"HaoDH",
+"Native reader AI"
+],
+[
+"com.vbook.android",
+"HaoDH",
+"Native reader AI (vBook 1.3.2)"
+],
+[
 "com.vectorunit.purple.googleplay",
 "JohnInNL",
 "Disable tracking"
@@ -56838,6 +57748,11 @@
 "com.viber.voip",
 "Hxreborn",
 "Hide More screen items"
+],
+[
+"com.viber.voip",
+"Hxreborn",
+"Hide Polish message"
 ],
 [
 "com.viber.voip",
@@ -60058,6 +60973,11 @@
 "com.xiaomo.lastextract",
 "Last-Extracted",
 "Last Extract | No-Ads Premium & 10x EXP Rate"
+],
+[
+"com.xiaomo.lastextract",
+"Last-Extracted",
+"Last Extract | No-Ads Premium & 8x EXP Boost"
 ],
 [
 "com.xiaomo.lastextract",
@@ -68391,6 +69311,11 @@
 ],
 [
 "ml.docilealligator.infinityforreddit.plus",
+"Patcheddit",
+"Universal content filtering"
+],
+[
+"ml.docilealligator.infinityforreddit.plus",
 "Pengusto",
 "Configure custom OAuth for Infinity+"
 ],
@@ -68438,6 +69363,11 @@
 "ml.docilealligator.infinityforreddit.plus2",
 "Patcheddit",
 "Spoof client"
+],
+[
+"ml.docilealligator.infinityforreddit.plus2",
+"Patcheddit",
+"Universal content filtering"
 ],
 [
 "mnn.Android",
@@ -70333,6 +71263,11 @@
 "o.o.joey",
 "Patcheddit",
 "Spoof client"
+],
+[
+"o.o.joey",
+"Patcheddit",
+"Universal content filtering"
 ],
 [
 "o.o.joey",
@@ -73812,6 +74747,11 @@
 [
 "pl.solidexplorer2",
 "Hyzor",
+"Disable telemetry"
+],
+[
+"pl.solidexplorer2",
+"Hyzor",
 "Enable Pro"
 ],
 [
@@ -74218,6 +75158,11 @@
 "reddit.news",
 "Patcheddit",
 "Spoof client"
+],
+[
+"reddit.news",
+"Patcheddit",
+"Universal content filtering"
 ],
 [
 "ricardonemlopot.nemlopot",
@@ -75425,6 +76370,76 @@
 "Unlock custom app icons"
 ],
 [
+"se.pepperdeals",
+"Hxreborn",
+"Compact deal cards"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Disable browsing history"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Disable tracking vendor startup"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Disable tracking vendors"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Enable debug menu"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Keep event icon"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Open deal links directly"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Randomize hardware ID"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Remove ads"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Remove deal link identifiers"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Show event icons"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Skip consent screen"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Unlock tier icons"
+],
+[
 "se.scmv.morocco",
 "Nizarberyan",
 "Change installer source"
@@ -75843,6 +76858,11 @@
 "tv.twitch.android.app",
 "Canic",
 "Show stream latency"
+],
+[
+"tv.twitch.android.app",
+"Hamu86-416",
+"Block stream ads"
 ],
 [
 "tv.twitch.android.app",
@@ -76653,6 +77673,46 @@
 "tv.twitch.android.app",
 "SeyTheGamer Twitch",
 "SEYTTINGS"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"AD BLOCK"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"AMOLED"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"DEFAULT HOME TAB"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"EMOTES"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"EXPAND CHAT"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"HIDE PINNED"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"SKIP 18+ WARNING"
+],
+[
+"tv.twitch.android.app",
+"Simon",
+"Simon's Patch Settings"
 ],
 [
 "tv.twitch.android.app",
