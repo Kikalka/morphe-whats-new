@@ -46,6 +46,31 @@
 ],
 [
 "__universal__",
+"Abdulrahhmann",
+"Universal ad blocker"
+],
+[
+"__universal__",
+"Abdulrahhmann",
+"Universal disable boot auto-start & trackers"
+],
+[
+"__universal__",
+"Abdulrahhmann",
+"Universal frosted glass"
+],
+[
+"__universal__",
+"Abdulrahhmann",
+"Universal network inspector & domain blocker"
+],
+[
+"__universal__",
+"Abdulrahhmann",
+"Universal speed & animation booster"
+],
+[
+"__universal__",
 "Alcostrider",
 "Android Auto audio sync"
 ],
@@ -53,6 +78,81 @@
 "__universal__",
 "Birdy",
 "Clone app"
+],
+[
+"__universal__",
+"BlazeFTL",
+"APK Junk Cleanup"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Add Save Data"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Add Toast"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Change Display Size"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Png Optimizer"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Ads"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Ads Lite (Adobo)"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Ads Ultra Lite"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Analytics"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Analytics New"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Debug Info"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Duplicate Graphics"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Remove Languages"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Skip Splash Screen - Expert Only"
+],
+[
+"__universal__",
+"BlazeFTL",
+"Spoof App Signature"
 ],
 [
 "__universal__",
@@ -4081,6 +4181,11 @@
 ],
 [
 "__universal__",
+"Richomeless",
+"Maps: no Live Update request"
+],
+[
+"__universal__",
 "Rimixyz",
 "Spoof install source"
 ],
@@ -4507,6 +4612,11 @@
 [
 "app.marlboroadvance.mpvex",
 "Kyurem39",
+"Auto fill screen"
+],
+[
+"app.marlboroadvance.mpvex",
+"Kyurem39",
 "Independent audio"
 ],
 [
@@ -4605,6 +4715,11 @@
 "Unlock Premium"
 ],
 [
+"app.organicmaps",
+"ZevroGD",
+"Hide Organic Maps help button"
+],
+[
 "app.orpheon.beta",
 "JohnInNL",
 "Allow any Android Auto host"
@@ -4690,6 +4805,11 @@
 "Restore map data"
 ],
 [
+"app.revera",
+"Tomi38 Revera",
+"Spotify branding"
+],
+[
 "app.seb3thehacker.gearslip",
 "JohnInNL",
 "Control car display density"
@@ -4768,6 +4888,11 @@
 "app.threesome.dating",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"app.ttmikstories.android",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "app.unnamed.rawrecording",
@@ -4860,6 +4985,51 @@
 "Kayo Android TV 4K quality & performance"
 ],
 [
+"au.com.lehrastudio.lehrastudiopro",
+"Adish08",
+"Disable update check"
+],
+[
+"au.com.lehrastudio.lehrastudiopro",
+"Adish08",
+"GmsCore support"
+],
+[
+"au.com.lehrastudio.lehrastudiopro",
+"Adish08",
+"Unlock Premium"
+],
+[
+"au.com.lehrastudio.lehrastudiosarangi",
+"Adish08",
+"Disable update check"
+],
+[
+"au.com.lehrastudio.lehrastudiosarangi",
+"Adish08",
+"GmsCore support"
+],
+[
+"au.com.lehrastudio.lehrastudiosarangi",
+"Adish08",
+"Unlock Premium"
+],
+[
+"au.com.lehrastudio.lehrastudioultimate",
+"Adish08",
+"Disable update check"
+],
+[
+"au.com.lehrastudio.lehrastudioultimate",
+"Adish08",
+"GmsCore support"
+],
+[
+"au.com.lehrastudio.lehrastudioultimate",
+"Adish08",
+"Unlock Premium"
+],
+[
 "au.com.shiftyjelly.pocketcasts",
 "Titandrive",
 "Pocket Casts custom font"
@@ -4873,6 +5043,11 @@
 "audioeditor.musiceditor.soundeditor.songeditor",
 "MightyMich",
 "Unlock Premium Features"
+],
+[
+"bbc.iplayer.android",
+"Android TV",
+"Make iPlayer work on more TVs"
 ],
 [
 "bbc.mobile.news.ww",
@@ -5486,6 +5661,11 @@
 ],
 [
 "bitpit.launcher",
+"Hoodles",
+"Enable Niagara Pro"
+],
+[
+"bitpit.launcher",
 "Mlkem",
 "Automatic app folders"
 ],
@@ -5753,6 +5933,26 @@
 "ch.protonmail.android",
 "Hxreborn",
 "Swipe to switch accounts"
+],
+[
+"ch.protonvpn.android",
+"Hoodles",
+"Remove delay"
+],
+[
+"ch.protonvpn.android",
+"Hoodles",
+"Unlock LAN connections"
+],
+[
+"ch.protonvpn.android",
+"Hoodles",
+"Unlock custom DNS"
+],
+[
+"ch.protonvpn.android",
+"Hoodles",
+"Unlock split tunneling"
 ],
 [
 "ch.protonvpn.android",
@@ -6040,6 +6240,11 @@
 "Enable non-RedMagic ROM support"
 ],
 [
+"cn.ommiao.iconpacker",
+"Hoodles",
+"Unlock premium features"
+],
+[
 "cn.vr4p.oculus4xvrplayerov",
 "Steam Link GalaxyXR",
 "5.1-channel audio bridge (4XVR)"
@@ -6235,6 +6440,11 @@
 "Unlock Premium & VIP"
 ],
 [
+"cn.wps.moffice_eng",
+"Hoodles",
+"Enable Pro"
+],
+[
 "cn.xender",
 "BlazeFTL",
 "Clean main UI"
@@ -6373,6 +6583,16 @@
 "com.Flanne.MinutesTillDawn.roguelike.shooting.fr.gp",
 "byehi98",
 "Remove ads & grant ad rewards"
+],
+[
+"com.ForgeGames.SpecialForcesGroup2",
+"REP-Julian",
+"SFG2 | Disable Ads & CheckGG"
+],
+[
+"com.ForgeGames.SpecialForcesGroup2",
+"REP-Julian",
+"SFG2 | Unlock Skins & Custom Colors"
 ],
 [
 "com.JindoBlu.OfflineGames",
@@ -7000,6 +7220,16 @@
 "Enable Premium"
 ],
 [
+"com.adguard.android",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.adguard.android.contentblocker",
+"Brokenn",
+"Unlock lifetime premium"
+],
+[
 "com.adguard.android.contentblocker",
 "GinDoki19",
 "Disable AdGuard Mini analytics"
@@ -7023,6 +7253,11 @@
 "com.adithya.memoneet",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.adobe.lrmobile",
+"Hoodles",
+"Unlock premium features"
 ],
 [
 "com.adobe.lrmobile",
@@ -7670,6 +7905,11 @@
 "Theme"
 ],
 [
+"com.alltrails.alltrails",
+"Hoodles",
+"Enable Peak membership"
+],
+[
 "com.alokmandavgane.hinducalendar",
 "Hxreborn",
 "Disable tracking"
@@ -7788,6 +8028,26 @@
 "com.amazon.atozm",
 "XiONDiGiTaL",
 "Force dark mode"
+],
+[
+"com.amazon.avod.thirdpartyclient",
+"Etet100",
+"Language and availability badges"
+],
+[
+"com.amazon.avod.thirdpartyclient",
+"Hoodles",
+"Enable speed control"
+],
+[
+"com.amazon.avod.thirdpartyclient",
+"Hoodles",
+"Rename shared permissions"
+],
+[
+"com.amazon.avod.thirdpartyclient",
+"Hoodles",
+"Skip ads"
 ],
 [
 "com.amazon.avod.thirdpartyclient",
@@ -9392,6 +9652,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Binaural playback"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Blur unfocused lyrics"
 ],
 [
@@ -9568,6 +9833,11 @@
 "com.apple.atve.androidtv.appletv",
 "Semicoloncolonel Mobile",
 "Disable up next"
+],
+[
+"com.apple.atve.androidtv.appletv",
+"Semicoloncolonel Mobile",
+"Force highest quality"
 ],
 [
 "com.apple.atve.androidtv.appletv",
@@ -9893,6 +10163,31 @@
 "com.aspiro.tidal",
 "FinzoYFunzo",
 "Add Rate Your Music search"
+],
+[
+"com.aspiro.tidal",
+"Jkubaa",
+"App name and icon"
+],
+[
+"com.aspiro.tidal",
+"Jkubaa",
+"Artist pages"
+],
+[
+"com.aspiro.tidal",
+"Jkubaa",
+"Last.fm scrobbling"
+],
+[
+"com.aspiro.tidal",
+"Jkubaa",
+"Pill navigation bar"
+],
+[
+"com.aspiro.tidal",
+"Jkubaa",
+"Rounded artwork"
 ],
 [
 "com.aspiro.tidal",
@@ -10310,6 +10605,11 @@
 "UI tweaks"
 ],
 [
+"com.avocards",
+"Hoodles",
+"Enable Premium"
+],
+[
 "com.azefsw.audioconnect",
 "Archie's",
 "Unlock Premium"
@@ -10393,6 +10693,11 @@
 "com.bah.r1smobile",
 "Semicoloncolonel Mobile",
 "Spoof carrier"
+],
+[
+"com.bambuna.podcastaddict",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.bambuna.podcastaddict",
@@ -10498,6 +10803,11 @@
 "com.bamnetworks.mobile.android.gameday.atbat",
 "Semicoloncolonel Mobile",
 "Disable auto-updates"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Semicoloncolonel Mobile",
+"Force highest quality"
 ],
 [
 "com.bamnetworks.mobile.android.gameday.atbat",
@@ -11290,6 +11600,21 @@
 "Hide betting content"
 ],
 [
+"com.blinkslabs.blinkist.android",
+"Adish08",
+"Disable update check"
+],
+[
+"com.blinkslabs.blinkist.android",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.blinkslabs.blinkist.android",
+"Adish08",
+"Unlock Premium"
+],
+[
 "com.block.juggle",
 "ImNoammm",
 "Animation theme"
@@ -11768,6 +12093,11 @@
 "com.bounce.connect",
 "RayBourn",
 "Bypass license check"
+],
+[
+"com.bowerydigital.bend",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.box.android",
@@ -12570,6 +12900,11 @@
 "Remove user content"
 ],
 [
+"com.bunpoapp",
+"Hoodles",
+"Enable Platinum"
+],
+[
 "com.burockgames.timeclocker",
 "Mben25",
 "Assume device is online"
@@ -12673,6 +13008,11 @@
 "com.burton999.notecal",
 "Hxreborn",
 "Unlock pro"
+],
+[
+"com.busuu.android.enc",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.busuu.android.enc",
@@ -13432,6 +13772,11 @@
 [
 "com.channelnewsasia",
 "Semicoloncolonel Mobile",
+"Hide games"
+],
+[
+"com.channelnewsasia",
+"Semicoloncolonel Mobile",
 "Route traffic through a proxy"
 ],
 [
@@ -13672,7 +14017,102 @@
 [
 "com.chess",
 "Prathxm",
+"AMOLED black"
+],
+[
+"com.chess",
+"Prathxm",
+"Accent color"
+],
+[
+"com.chess",
+"Prathxm",
+"Arcade animations"
+],
+[
+"com.chess",
+"Prathxm",
+"Arrows in games"
+],
+[
+"com.chess",
+"Prathxm",
+"Board colors"
+],
+[
+"com.chess",
+"Prathxm",
+"Custom titles"
+],
+[
+"com.chess",
+"Prathxm",
+"Customize Home screen"
+],
+[
+"com.chess",
+"Prathxm",
+"Customize bottom bar"
+],
+[
+"com.chess",
+"Prathxm",
+"Global crash handler"
+],
+[
+"com.chess",
+"Prathxm",
+"Hide Premium-only content"
+],
+[
+"com.chess",
+"Prathxm",
+"Limits as toasts"
+],
+[
+"com.chess",
+"Prathxm",
+"No ads"
+],
+[
+"com.chess",
+"Prathxm",
+"No rating prompts"
+],
+[
+"com.chess",
+"Prathxm",
+"Prathxm Patches Settings"
+],
+[
+"com.chess",
+"Prathxm",
+"Stockfish analysis"
+],
+[
+"com.chess",
+"Prathxm",
+"Time controls under a minute"
+],
+[
+"com.chess",
+"Prathxm",
+"Unlimited Game Review"
+],
+[
+"com.chess",
+"Prathxm",
 "Unlimited Play Coach"
+],
+[
+"com.chess",
+"Prathxm",
+"Unlock Premium content"
+],
+[
+"com.chess",
+"Prathxm",
+"Unlock all bots"
 ],
 [
 "com.chess",
@@ -13990,6 +14430,11 @@
 "Chessbook local gates"
 ],
 [
+"com.chessimprovement.chessis",
+"Brokenn",
+"Enable Pro"
+],
+[
 "com.chimbori.hermitcrab",
 "Mwbra130",
 "Enable Premium"
@@ -14077,6 +14522,11 @@
 [
 "com.chollometro",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.chollometro",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -14107,12 +14557,32 @@
 [
 "com.chollometro",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.chollometro",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.chollometro",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.chollometro",
@@ -14907,6 +15377,11 @@
 [
 "com.cricfytv.sports",
 "CallMeBeyonder",
+"Fix next/previous channel buttons"
+],
+[
+"com.cricfytv.sports",
+"CallMeBeyonder",
 "Remove ads"
 ],
 [
@@ -15542,6 +16017,11 @@
 [
 "com.dealabs.apps.android",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -15572,12 +16052,32 @@
 [
 "com.dealabs.apps.android",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.dealabs.apps.android",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.dealabs.apps.android",
@@ -19160,6 +19660,41 @@
 "Suppress WebView Exam Events"
 ],
 [
+"com.dopaminetv",
+"Amfakh",
+"Disable integrity check"
+],
+[
+"com.dopaminetv",
+"Amfakh",
+"Hide community and donation bar"
+],
+[
+"com.dopaminetv",
+"Amfakh",
+"Hide watermark"
+],
+[
+"com.dopaminetv",
+"Amfakh",
+"Hide welcome popup"
+],
+[
+"com.dopaminetv",
+"Amfakh",
+"Remove trial limit"
+],
+[
+"com.dopaminetv",
+"Amfakh",
+"Spoof device ID"
+],
+[
+"com.dotgears.flappybird",
+"Dieroboter",
+"120 Hz rendering"
+],
+[
 "com.dotgears.flappybird",
 "Dieroboter",
 "Adapt to modern displays"
@@ -19167,7 +19702,27 @@
 [
 "com.dotgears.flappybird",
 "Dieroboter",
+"Controller and keyboard support"
+],
+[
+"com.dotgears.flappybird",
+"Dieroboter",
 "Convert to 64-bit"
+],
+[
+"com.dotgears.flappybird",
+"Dieroboter",
+"Desktop windowing"
+],
+[
+"com.dotgears.flappybird",
+"Dieroboter",
+"Mark as game"
+],
+[
+"com.dotgears.flappybird",
+"Dieroboter",
+"Modern audio behavior"
 ],
 [
 "com.dotgears.flappybird",
@@ -19567,6 +20122,21 @@
 [
 "com.duolingo",
 "Hoodles",
+"Disable dynamic app icon"
+],
+[
+"com.duolingo",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.duolingo",
+"Hoodles",
+"Enable debug mode"
+],
+[
+"com.duolingo",
+"Hoodles",
 "Unlimited RampUp time"
 ],
 [
@@ -19618,6 +20188,46 @@
 "com.duolingo",
 "Iloxmn",
 "Skip Session-End Screens"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Block leagues notifications"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Constant speed lesson progress"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Disable Rive lesson progress bar"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Hide video call quests"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Linear lesson progress"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Remove leagues"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Remove video call path nodes (experimental)"
+],
+[
+"com.duolingo",
+"ZevroGD",
+"Remove video calls"
 ],
 [
 "com.duplila.screenshare",
@@ -20318,6 +20928,11 @@
 "com.ertanto.kompas.official",
 "Amfakh",
 "Disable analytics"
+],
+[
+"com.ertanto.kompas.official",
+"Amfakh",
+"Fix push notifications"
 ],
 [
 "com.ertanto.kompas.official",
@@ -23775,6 +24390,36 @@
 "Unlock premium"
 ],
 [
+"com.gamestar.pianoperfect",
+"Adish08",
+"Disable update check"
+],
+[
+"com.gamestar.pianoperfect",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.gamestar.pianoperfect",
+"Adish08",
+"Unlock Premium"
+],
+[
+"com.gamevil.punchhero.glo",
+"REP-Julian",
+"Punch Hero | Unlock All Arcade Boxers"
+],
+[
+"com.gamevil.punchhero.glo",
+"REP-Julian",
+"Punch Hero | Unlock All Costumes & Sets"
+],
+[
+"com.gamevil.punchhero.glo",
+"REP-Julian",
+"Punch Hero | Zero Cost Shop & Upgrades"
+],
+[
 "com.garnesapps.strukpom",
 "Plyrs1",
 "Disable Startup Permissions"
@@ -23888,6 +24533,11 @@
 "com.getmimo",
 "AWTMODS",
 "Signature spoof"
+],
+[
+"com.getmimo",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "com.getupnote.android",
@@ -24022,6 +24672,11 @@
 [
 "com.github.android",
 "Amfakh",
+"Disable line wrapping in the editor"
+],
+[
+"com.github.android",
+"Amfakh",
 "Download assets"
 ],
 [
@@ -24083,6 +24738,11 @@
 "com.github.android",
 "Amfakh",
 "Icon-only floating buttons"
+],
+[
+"com.github.android",
+"Amfakh",
+"Icon-only repository buttons"
 ],
 [
 "com.github.android",
@@ -24253,6 +24913,11 @@
 "com.github.android",
 "Amfakh",
 "Tab width"
+],
+[
+"com.github.android",
+"Hoodles",
+"AMOLED dark theme"
 ],
 [
 "com.github.android",
@@ -24510,6 +25175,11 @@
 "Unlock premium"
 ],
 [
+"com.goodreads",
+"Hoodles",
+"Disable ads"
+],
+[
 "com.google.android.GoogleCamera",
 "0xJohnnyboy",
 "Replace Google Photos with Immich"
@@ -24751,6 +25421,26 @@
 ],
 [
 "com.google.android.apps.bard",
+"2u1jun",
+"Automatic Clone Setup"
+],
+[
+"com.google.android.apps.bard",
+"2u1jun",
+"Compatible Play Store Update Blocking"
+],
+[
+"com.google.android.apps.bard",
+"2u1jun",
+"Gemini Redirect to Cloned Google App"
+],
+[
+"com.google.android.apps.bard",
+"2u1jun",
+"Gemini Standalone Support"
+],
+[
+"com.google.android.apps.bard",
 "Johannes7k75",
 "Open cloned Google app"
 ],
@@ -24808,6 +25498,11 @@
 "com.google.android.apps.googlevoice",
 "Abegumbo-ui",
 "Incoming call fix"
+],
+[
+"com.google.android.apps.magazines",
+"Hoodles",
+"Enable custom tabs"
 ],
 [
 "com.google.android.apps.magazines",
@@ -25946,6 +26641,11 @@
 ],
 [
 "com.google.android.apps.messaging",
+"Brokenn",
+"Enable One UI Conversation Design"
+],
+[
+"com.google.android.apps.messaging",
 "BryceKrispy9",
 "Customize quick reactions"
 ],
@@ -26571,6 +27271,11 @@
 ],
 [
 "com.google.android.apps.youtube.music",
+"Smtgpm",
+"Open Spotify links"
+],
+[
+"com.google.android.apps.youtube.music",
 "Southstar21dev",
 "Disable dynamic player color"
 ],
@@ -26946,6 +27651,76 @@
 ],
 [
 "com.google.android.googlequicksearchbox",
+"2u1jun",
+"Allow Work Profile Gemini Eligibility"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Automatic Clone Setup"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Bypass Managed Profile Check (900009)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Bypass Work Profile Gemini Restriction"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Compatible Play Store Update Blocking"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"GmsCore Bytecode Redirect (MicroG RE)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"GmsCore Signature and Availability Bypass"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Google App Manifest Tweaks"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Google App Package Clone Support"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"MicroG Account Permissions"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"MicroG Device Compliance Redirect"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Process Name Spoofing for Clone Support"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Restore Gemini UI Flags (microG)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Unlock Update-Required Chats"
+],
+[
+"com.google.android.googlequicksearchbox",
 "Johannes7k75",
 "Allow work profile"
 ],
@@ -27287,7 +28062,17 @@
 [
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
+"Smooth Suggestion Animations"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
 "Swipe Down to Dismiss Keyboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Text Shortcuts"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -27308,6 +28093,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Use Bluetooth Microphone"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"WhatsApp Enter Key"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -28977,6 +29767,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"At-Mention & Email Strip Suggestions"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "At-mention suggestions"
 ],
 [
@@ -29027,6 +29822,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Clipboard Drag-to-Reorder"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Clipboard Enhancements"
 ],
 [
@@ -29038,6 +29838,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Close Proactive Suggestions"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Crash reporter (debug)"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -29182,6 +29987,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Hidden Flags Override"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Immersive Keyboard"
 ],
 [
@@ -29272,12 +30082,32 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Rambler Bangla Lite Script Policy"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Rambler Bangla Phonetic & Multilingual Engine"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Rambler Contact Names"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Rambler Custom Endpoint"
 ],
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Rambler Productivity Tools"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Rambler Toolbar & Revert Extras"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -29393,6 +30223,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Stop Remote Updates"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"SwiftKey Mode"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -29536,6 +30371,16 @@
 ],
 [
 "com.google.android.youtube",
+"Jagjordi",
+"Home audio Cast"
+],
+[
+"com.google.android.youtube",
+"Jagjordi",
+"TubeBeam Cast"
+],
+[
+"com.google.android.youtube",
 "JohnInNL",
 "Auto-hide navigation bar on car displays"
 ],
@@ -29548,6 +30393,161 @@
 "com.google.android.youtube",
 "JohnInNL",
 "Parked app for Android Auto"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Allow screenshots and screen recording"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Alternative Hide Ads (clean-room)"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Block ad WebViews"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Block ad brand/CTA overlays"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Block ad countdown/progress text overlays"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Bypass forced app update"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Change package name"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Diagnostic logging (temporary)"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable Firebase Analytics collection"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable HATS surveys"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable app promotional popups"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable haptic feedback"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable logging sampler"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable quick-seek tap bloom animation"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable subtitle rendering"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Disable video heatmap/chapter markers"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"GmsCore support"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide Cast buttons"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide Subscribe button on Shorts"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide cinematic ambient backdrop"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide filter chip cloud"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide fullscreen engagement panel"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide in-app status bar"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide live chat components"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide navigation bar divider"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide offline download arrows"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide player overlay containers"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide promo/announcement snackbars"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide scrub preview thumbnails"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide supplemental player surfaces"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Hide tutorial clings"
 ],
 [
 "com.google.android.youtube",
@@ -30590,6 +31590,21 @@
 "Remove ads"
 ],
 [
+"com.headway.books",
+"Adish08",
+"Disable update check"
+],
+[
+"com.headway.books",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.headway.books",
+"Adish08",
+"Unlock Premium"
+],
+[
 "com.healthifyme.basic",
 "CallMeBeyonder",
 "Bypass Root Detection"
@@ -30603,6 +31618,11 @@
 "com.healthifyme.basic",
 "CallMeBeyonder",
 "Unlock Premium"
+],
+[
+"com.hellochinese",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.hevy",
@@ -34091,6 +35111,16 @@
 ],
 [
 "com.intsig.camscanner",
+"Hoodles",
+"Disable telemetry"
+],
+[
+"com.intsig.camscanner",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.intsig.camscanner",
 "Pigfoot",
 "CamScanner disable ads"
 ],
@@ -34173,6 +35203,11 @@
 "com.ivoox.app",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.jaindarshan.panchangtithi",
+"Adish08",
+"Disable update check"
 ],
 [
 "com.jaindarshan.panchangtithi",
@@ -34468,6 +35503,11 @@
 "com.jonathanpuckey.radiogarden",
 "Sqzass",
 "Unlock subscription"
+],
+[
+"com.joshua.jptt",
+"JPTT",
+"Disable Facebook tracking"
 ],
 [
 "com.joshua.jptt",
@@ -35018,6 +36058,11 @@
 "com.keepeetron.sobosuba",
 "Elouangrimm",
 "Enable debug mode (Sobosuba)"
+],
+[
+"com.kevinforeman.nzb360",
+"Hyzor",
+"Disable tracking"
 ],
 [
 "com.kevinforeman.nzb360",
@@ -35798,6 +36843,16 @@
 "com.kouponai",
 "Semicoloncolonel Mobile",
 "Strip affiliate links"
+],
+[
+"com.krepelstudio.quickrename",
+"GinDoki19",
+"Neutralize Quick Rename Pairip license check"
+],
+[
+"com.krepelstudio.quickrename",
+"GinDoki19",
+"Unlock Quick Rename Pro"
 ],
 [
 "com.krillsson.monitee",
@@ -36677,6 +37732,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Show posts hidden from a profile"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Show the feed while a post is swiped away"
 ],
 [
@@ -36981,6 +38041,11 @@
 ],
 [
 "com.lemon.lvoverseas",
+"Kveld9 Extra",
+"VPN & Proxy Compatibility"
+],
+[
+"com.lemon.lvoverseas",
 "Riky",
 "Bypass effects region restriction"
 ],
@@ -37261,6 +38326,11 @@
 ],
 [
 "com.lingodeer",
+"Hoodles",
+"Enable Premium (ROOT)"
+],
+[
+"com.lingodeer",
 "Hxreborn",
 "GmsCore support"
 ],
@@ -37273,6 +38343,21 @@
 "com.lingodeer",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.linguist",
+"Adish08",
+"Disable update check"
+],
+[
+"com.linguist",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.linguist",
+"Adish08",
+"Unlock Premium"
 ],
 [
 "com.linkedin.android",
@@ -38112,6 +39197,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Fix reactions in History"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Keep Gold badge toggle state local"
 ],
 [
@@ -38356,6 +39446,11 @@
 ],
 [
 "com.lyfta",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.lyfta",
 "Kondratjev",
 "Support patched YouTube Music"
 ],
@@ -38428,6 +39523,16 @@
 "com.martinmagni.fancade",
 "byehi98",
 "Remove ads & free rewards"
+],
+[
+"com.matteljv.uno",
+"Error404rt Uno",
+"Dark Curtains"
+],
+[
+"com.matteljv.uno",
+"Error404rt Uno",
+"Mute at sound"
 ],
 [
 "com.mautilus.servus",
@@ -39036,6 +40141,11 @@
 ],
 [
 "com.merriamwebster",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.merriamwebster",
 "Mhs11294",
 "Add to Anki"
 ],
@@ -39223,6 +40333,16 @@
 "com.mi.earphone",
 "Kveld9 Extra",
 "Update Without Account"
+],
+[
+"com.michaldrabik.showly2",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.michaldrabik.showly2",
+"Hxreborn",
+"Floating navigation bar"
 ],
 [
 "com.michaldrabik.showly2",
@@ -39460,6 +40580,11 @@
 "Plague Inc. Unlock All Scenarios"
 ],
 [
+"com.mirinae.mirinae",
+"Hoodles",
+"Enable Pro"
+],
+[
 "com.miruronative",
 "Anilili",
 "Fix Recycled Bitmap Crash"
@@ -39553,6 +40678,11 @@
 "com.mixplorer",
 "Ak800i",
 "Fix scoped-storage file sharing"
+],
+[
+"com.mixplorer",
+"BlazeFTL",
+"Disable From Download Menu Of Browsers"
 ],
 [
 "com.mixplorer",
@@ -39693,6 +40823,11 @@
 "com.mobilefootie.wc2010",
 "Heval",
 "Use system font"
+],
+[
+"com.mobilefootie.wc2010",
+"Hoodles",
+"Enable FotMob+"
 ],
 [
 "com.moh.nusukapp",
@@ -40007,6 +41142,11 @@
 [
 "com.musclewiki.macro",
 "Hxreborn",
+"Clone app"
+],
+[
+"com.musclewiki.macro",
+"Hxreborn",
 "Clone routines"
 ],
 [
@@ -40270,6 +41410,11 @@
 "Disable Datadog telemetry"
 ],
 [
+"com.myfitnesspal.android",
+"Hoodles",
+"Enable Premium+"
+],
+[
 "com.mygate.user",
 "Chaosmanage",
 "One-Tap Surprise Delivery (1 Hour)"
@@ -40503,6 +41648,11 @@
 "com.nbaimd.gametime.nba2011",
 "Semicoloncolonel Mobile",
 "Disable auto-updates"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Semicoloncolonel Mobile",
+"Force highest quality"
 ],
 [
 "com.nbaimd.gametime.nba2011",
@@ -40960,6 +42110,11 @@
 "Respect rotation lock"
 ],
 [
+"com.netflix.mediaclient",
+"Semicoloncolonel Mobile",
+"Skip ads (experimental)"
+],
+[
 "com.netflix.ninja",
 "Android TV",
 "Remove Netflix ads (legacy engine)"
@@ -41093,6 +42248,21 @@
 "com.newsbreak.crimeradar",
 "Jacobs",
 "Telemetry Kill"
+],
+[
+"com.newstargames.newstargp",
+"Rimixyz",
+"Bypass PairIP license check"
+],
+[
+"com.newstargames.newstargp",
+"Rimixyz",
+"Disable analytics and tracking"
+],
+[
+"com.newstargames.newstargp",
+"Rimixyz",
+"Disable non-rewarded ads"
 ],
 [
 "com.newstargames.newstarsoccer",
@@ -42037,6 +43207,11 @@
 [
 "com.nytimes.crossword",
 "Hyzor",
+"Disable tracking"
+],
+[
+"com.nytimes.crossword",
+"Hyzor",
 "Unlock Subscription"
 ],
 [
@@ -42158,6 +43333,26 @@
 "com.ogestudio.strukpertamini",
 "Plyrs1",
 "Remove Ads"
+],
+[
+"com.ojassoft.astrosage",
+"Adish08",
+"Disable update check"
+],
+[
+"com.ojassoft.astrosage",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.ojassoft.astrosage",
+"Adish08",
+"Spoof app identity"
+],
+[
+"com.ojassoft.astrosage",
+"Adish08",
+"Unlock Premium"
 ],
 [
 "com.okampro.oksmart",
@@ -43051,6 +44246,11 @@
 ],
 [
 "com.overdrive.mobile.android.libby",
+"Semicoloncolonel Mobile",
+"Volume buttons turn pages"
+],
+[
+"com.overdrive.mobile.android.libby",
 "Tomveloper",
 "Custom reading font"
 ],
@@ -43133,6 +44333,16 @@
 "com.panasonic.in.miraie",
 "Sarvottam99",
 "Spoof signature"
+],
+[
+"com.pandora.android",
+"Hoodles",
+"Disable ads"
+],
+[
+"com.pandora.android",
+"Hoodles",
+"Unlimited skips"
 ],
 [
 "com.paradoxplaza.kopp2",
@@ -43752,6 +44962,11 @@
 [
 "com.pepperdeals",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -43782,12 +44997,32 @@
 [
 "com.pepperdeals",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.pepperdeals",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.pepperdeals",
@@ -44681,6 +45916,16 @@
 ],
 [
 "com.piyush.music",
+"Brokenn",
+"Bypass signature check"
+],
+[
+"com.piyush.music",
+"Brokenn",
+"Unlock premium"
+],
+[
+"com.piyush.music",
 "Hxreborn",
 "Unlock premium"
 ],
@@ -44855,6 +46100,21 @@
 "YouCaster unlock Pro"
 ],
 [
+"com.pm2877.bandish",
+"Adish08",
+"Disable update check"
+],
+[
+"com.pm2877.bandish",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.pm2877.bandish",
+"Adish08",
+"Unlock Premium"
+],
+[
 "com.pocketcolorwheel.PCW",
 "Heval",
 "Disable ads"
@@ -44972,6 +46232,11 @@
 [
 "com.preisjaeger",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -45002,12 +46267,32 @@
 [
 "com.preisjaeger",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.preisjaeger",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.preisjaeger",
@@ -45225,6 +46510,21 @@
 "Unlock premium"
 ],
 [
+"com.psslabs.rhythm",
+"Adish08",
+"Disable update check"
+],
+[
+"com.psslabs.rhythm",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.psslabs.rhythm",
+"Adish08",
+"Unlock Premium"
+],
+[
 "com.punicapp.whoosh",
 "Basil-AS",
 "Disable AppsFlyer"
@@ -45253,6 +46553,11 @@
 "com.pzolee.bluetoothscanner",
 "Heval",
 "Disable ads"
+],
+[
+"com.qbis.guessthecountry",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.qbis.guessthecountry",
@@ -45383,6 +46688,11 @@
 "com.quickcursor",
 "Hxreborn",
 "Unlock pro"
+],
+[
+"com.quinn.android",
+"XBadFellaX",
+"Quinn Premium features"
 ],
 [
 "com.quora.android",
@@ -46292,6 +47602,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Custom Feeds sidebar row"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Customize navigation bar"
 ],
 [
@@ -46408,6 +47723,11 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Tablet grid feed"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Video picture-in-picture"
 ],
 [
 "com.reddit.frontpage",
@@ -47023,6 +48343,11 @@
 "com.rp.hypertrophy",
 "CallMeBeyonder",
 "Unlock Premium"
+],
+[
+"com.rp.hypertrophy",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.rp.hypertrophy",
@@ -48851,6 +50176,11 @@
 ],
 [
 "com.sbs.diet",
+"Hoodles",
+"Enable Premium (ROOT)"
+],
+[
+"com.sbs.diet",
 "Parideboy",
 "Unlock Premium (Root)"
 ],
@@ -48973,6 +50303,11 @@
 "com.sbs.train",
 "CallMeBeyonder",
 "Unlock Premium (Root)"
+],
+[
+"com.sbs.train",
+"Hoodles",
+"Enable Premium (ROOT)"
 ],
 [
 "com.sbs.train",
@@ -49288,6 +50623,11 @@
 "com.sec.android.app.sbrowser",
 "SBrowserX",
 "Change package and app name"
+],
+[
+"com.sec.android.app.sbrowser",
+"SBrowserX",
+"Dark Mode: Auto High Contrast"
 ],
 [
 "com.sec.android.app.sbrowser",
@@ -49780,6 +51120,11 @@
 "MicroG integration"
 ],
 [
+"com.simyasolutions.ling.universal",
+"Hoodles",
+"Enable Pro"
+],
+[
 "com.sina.weibo",
 "Bestweb",
 "Bypass signature check"
@@ -49863,6 +51208,16 @@
 "com.sirius",
 "Semicoloncolonel Mobile",
 "Mask live ad breaks"
+],
+[
+"com.sixtostart.zombiesrunclient",
+"CallMeBeyonder",
+"Remove pre-roll adverts"
+],
+[
+"com.sixtostart.zombiesrunclient",
+"CallMeBeyonder",
+"Unlock Membership"
 ],
 [
 "com.skgames.trafficracer",
@@ -50033,6 +51388,36 @@
 "com.snapchat.android",
 "Josselinonduty",
 "Spoof Snapchat signature"
+],
+[
+"com.snaptube.premium",
+"BlazeFTL",
+"Clean SnapTube Settings Page"
+],
+[
+"com.snaptube.premium",
+"BlazeFTL",
+"Disable Annoying Snaptube Notifications"
+],
+[
+"com.snaptube.premium",
+"BlazeFTL",
+"Remove Watch Ad To Download"
+],
+[
+"com.snaptube.premium",
+"BlazeFTL",
+"Remove from default browser list"
+],
+[
+"com.snorelab.app",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.snorelab.app",
+"Hyzor",
+"Disable tracking"
 ],
 [
 "com.snorelab.app",
@@ -50206,6 +51591,11 @@
 ],
 [
 "com.sofascore.results",
+"Hoodles",
+"Disable ads"
+],
+[
+"com.sofascore.results",
 "MightyMich",
 "Bypass Login Requirements"
 ],
@@ -50213,6 +51603,21 @@
 "com.sofascore.results",
 "MightyMich",
 "Unlock Premium & Remove Ads"
+],
+[
+"com.sofeh.android.musicstudio3",
+"Adish08",
+"Disable update check"
+],
+[
+"com.sofeh.android.musicstudio3",
+"Adish08",
+"GmsCore support"
+],
+[
+"com.sofeh.android.musicstudio3",
+"Adish08",
+"Unlock Premium"
 ],
 [
 "com.softissimo.reverso.context",
@@ -50358,6 +51763,21 @@
 "com.soundcloud.android",
 "2kshoka",
 "Sleep timer in track menu"
+],
+[
+"com.soundcloud.android",
+"Hoodles",
+"AMOLED dark theme"
+],
+[
+"com.soundcloud.android",
+"Hoodles",
+"Disable telemetry"
+],
+[
+"com.soundcloud.android",
+"Hoodles",
+"Enable SoundCloud Go"
 ],
 [
 "com.soundcloud.android",
@@ -52540,6 +53960,16 @@
 "Block launch upsell"
 ],
 [
+"com.superchinese",
+"Hoodles",
+"Disable telemetry"
+],
+[
+"com.superchinese",
+"Hoodles",
+"Unlock all lessons"
+],
+[
 "com.supportware.Buienradar",
 "JohnInNL",
 "Disable Swrve and location upload"
@@ -53501,6 +54931,11 @@
 ],
 [
 "com.teslacoilsw.launcher",
+"Hoodles",
+"Enable Prime"
+],
+[
+"com.teslacoilsw.launcher",
 "Hyzor",
 "Disable telemetry"
 ],
@@ -53913,6 +55348,11 @@
 "com.tiktok.lite.go",
 "Kveld9",
 "Block Popups & Prompts"
+],
+[
+"com.tiktok.lite.go",
+"Kveld9",
+"Block Popups & Prompts (Lite)"
 ],
 [
 "com.tiktok.lite.go",
@@ -54497,6 +55937,11 @@
 [
 "com.tippingcanoe.hukd",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -54527,12 +55972,32 @@
 [
 "com.tippingcanoe.hukd",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.tippingcanoe.hukd",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.tippingcanoe.hukd",
@@ -54742,6 +56207,11 @@
 [
 "com.tippingcanoe.mydealz",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -54772,12 +56242,32 @@
 [
 "com.tippingcanoe.mydealz",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.tippingcanoe.mydealz",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.tippingcanoe.mydealz",
@@ -55012,6 +56502,11 @@
 [
 "com.tippingcanoe.peppernl",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -55042,12 +56537,32 @@
 [
 "com.tippingcanoe.peppernl",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.tippingcanoe.peppernl",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.tippingcanoe.peppernl",
@@ -55247,6 +56762,11 @@
 [
 "com.tippingcanoe.pepperpl",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -55277,12 +56797,32 @@
 [
 "com.tippingcanoe.pepperpl",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.tippingcanoe.pepperpl",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.tippingcanoe.pepperpl",
@@ -55477,6 +57017,11 @@
 [
 "com.tippingcanoe.promodescuentos",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -55507,12 +57052,32 @@
 [
 "com.tippingcanoe.promodescuentos",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "com.tippingcanoe.promodescuentos",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "com.tippingcanoe.promodescuentos",
@@ -55805,6 +57370,11 @@
 "Todoist custom font"
 ],
 [
+"com.toleio.us",
+"Hoodles",
+"Enable Premium"
+],
+[
 "com.tomtom.gplay.navapp",
 "Georgewoodall82 TomTom",
 "My POIs"
@@ -55892,7 +57462,22 @@
 [
 "com.tradingview.tradingviewapp",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
 "GmsCore support"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
+"Hide Community tab"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
+"Hide Minds and Ideas tabs"
 ],
 [
 "com.tradingview.tradingviewapp",
@@ -55902,7 +57487,22 @@
 [
 "com.tradingview.tradingviewapp",
 "Hxreborn",
+"Hide broker UI"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
+"Hide referral and rating rows"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
 "Hide upgrade promotions"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
+"Skip chart tour"
 ],
 [
 "com.tradingview.tradingviewapp",
@@ -57227,6 +58827,11 @@
 [
 "com.tuya.smart",
 "Amfakh",
+"Hide Nearby Devices popup"
+],
+[
+"com.tuya.smart",
+"Amfakh",
 "Hide Plus button"
 ],
 [
@@ -57312,6 +58917,11 @@
 [
 "com.tuya.smartlife",
 "Amfakh",
+"Hide Nearby Devices popup"
+],
+[
+"com.tuya.smartlife",
+"Amfakh",
 "Hide Plus button"
 ],
 [
@@ -57383,6 +58993,11 @@
 "com.tuya.smartlife",
 "Fuku856",
 "Hide scene recommendations"
+],
+[
+"com.tuya.smartlife",
+"Fuku856",
+"Liquid glass navigation bar"
 ],
 [
 "com.tuya.smartlife",
@@ -58322,6 +59937,16 @@
 [
 "com.twitter.android",
 "Richomeless",
+"Ambient mode"
+],
+[
+"com.twitter.android",
+"Richomeless",
+"Follow device rotation"
+],
+[
+"com.twitter.android",
+"Richomeless",
 "Swipe to fullscreen"
 ],
 [
@@ -58428,6 +60053,11 @@
 "com.twitter.android",
 "The-Nelsonator",
 "Extended download filename tokens"
+],
+[
+"com.twitter.android",
+"Trimpsuz",
+"Furifont furigana"
 ],
 [
 "com.twitter.android",
@@ -59128,6 +60758,16 @@
 "com.urbandroid.lux",
 "Sircoderin",
 "Untint screenshots"
+],
+[
+"com.urbandroid.sleep",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.urbandroid.sleep",
+"Hyzor",
+"Disable tracking"
 ],
 [
 "com.urbandroid.sleep",
@@ -60107,6 +61747,11 @@
 [
 "com.viki.android",
 "Semicoloncolonel Mobile",
+"Force highest quality"
+],
+[
+"com.viki.android",
+"Semicoloncolonel Mobile",
 "Hide device identifiers"
 ],
 [
@@ -60193,6 +61838,51 @@
 "com.vitotechnology.SolarWalk2Free",
 "Xtra",
 "Unlock Premium"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Add DuckDuckGo No AI search"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Compact new tab button"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Disable Direct Match"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Disable default bookmarks"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Hide Vivaldia Games by default"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Hide default browser card"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Hide menu items"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Move Panels button to menu"
+],
+[
+"com.vivaldi.browser",
+"Yologurt",
+"Open in current tab stack"
 ],
 [
 "com.vivo.vivotws",
@@ -60720,6 +62410,21 @@
 "Unlock episodes"
 ],
 [
+"com.vythera.stride",
+"Kveld9 Extra",
+"Disable Telemetry"
+],
+[
+"com.vythera.stride",
+"Kveld9 Extra",
+"Offline License Validator"
+],
+[
+"com.vythera.stride",
+"Kveld9 Extra",
+"Unlock Pro"
+],
+[
 "com.vzw.hss.myverizon",
 "Semicoloncolonel",
 "Block analytics & tracking"
@@ -60893,6 +62598,11 @@
 "com.wallmaa.minimal.wallpapers",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.wallpaperscraft.wallpaper",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "com.walmart.android",
@@ -61613,6 +63323,11 @@
 "com.waze",
 "Forsigh",
 "No Android Auto telemetry"
+],
+[
+"com.waze",
+"Forsigh",
+"No duplicate car alerts"
 ],
 [
 "com.waze",
@@ -62946,6 +64661,11 @@
 ],
 [
 "com.windyty.android",
+"Hoodles",
+"Enable Premium"
+],
+[
+"com.windyty.android",
 "Mben25",
 "Unlock Premium"
 ],
@@ -63293,6 +65013,11 @@
 "com.xodo.pdf.reader",
 "GinDoki19",
 "Unlock Xodo PDF Pro"
+],
+[
+"com.xodo.pdf.reader",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "com.xodo.pdf.reader",
@@ -63788,6 +65513,91 @@
 "com.youdao.hindict",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Account suggestions and payee rules"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Budget amounts from the phone"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Dark theme and no screen-transition jump"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Do not log the Dropbox token"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Dropbox: modern TLS"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Dropbox: prefer IPv4"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Faster startup"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Install YNAB Plus"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Install on Android 14 and newer"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Keep Add transaction visible"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"New transaction widget"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Payee search: any word and no accents"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Plus settings"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Recover a device letter (advanced)"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Reports"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Sync warnings"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Sync: Koofr, WebDAV and Syncthing folder"
 ],
 [
 "com.ytheekshana.apkextractor",
@@ -64342,6 +66152,11 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"Bypass Mandatory Login"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Bypass Screen Capture Detection"
 ],
 [
@@ -64397,6 +66212,11 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"Device Privacy Guard"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Direct Message Declutter"
 ],
 [
@@ -64438,6 +66258,11 @@
 "com.zhiliaoapp.musically",
 "Kveld9",
 "Disable Profile Photo LIVE Status"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"Disable Push Notifications"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -64592,6 +66417,11 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"In-App Browser Privacy Guard"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Instant Launch"
 ],
 [
@@ -64657,12 +66487,22 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"Remove TikTok Minis"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Remove Voice Tools"
 ],
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
 "Resume Video After Scroll"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"SIM Region Selector"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -66092,6 +67932,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Fix video call volume"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Hide Business Box in Messages"
 ],
 [
@@ -66622,6 +68467,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"L\u01b0\u1edbi li\u00ean h\u1ec7 \u0111\u00e3 t\u00ecm"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "L\u1ecdc th\u00f4ng b\u00e1o khuy\u1ebfn m\u00e3i"
 ],
 [
@@ -66633,6 +68483,11 @@
 "com.zing.zalo",
 "Zensetting",
 "Menu h\u1ed9i tho\u1ea1i k\u00ednh l\u1ecfng"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"M\u00e0n chat k\u00ednh l\u1ecfng"
 ],
 [
 "com.zing.zalo",
@@ -66837,7 +68692,17 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"\u1ea8n zBusiness v\u00e0 zStyle"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "\u1ea8n zBusiness, zCloud v\u00e0 zStyle"
+],
+[
+"com.zombodroid.MemeGenerator",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "com.zong.customercare",
@@ -67328,6 +69193,11 @@
 "customstickermaker.whatsappstickers.personalstickersforwhatsapp",
 "0xBaselessProjects",
 "Remove Advertisements"
+],
+[
+"cz.ackee.ventusky",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "cz.alza.eshop",
@@ -67976,6 +69846,46 @@
 ],
 [
 "demigos.com.mobilism",
+"BlazeFTL",
+"Copy link button"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Hide discussions"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Hide premium"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Keyword filter"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Material colors"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Mod settings"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Open in latest"
+],
+[
+"demigos.com.mobilism",
+"BlazeFTL",
+"Skip splash screen"
+],
+[
+"demigos.com.mobilism",
 "FTL",
 "Copy link button"
 ],
@@ -68023,6 +69933,31 @@
 "dev.goodwy.rphone",
 "GitGitro",
 "Unlock premium"
+],
+[
+"dev.onhit.theyarecoming",
+"REP-Julian",
+"They Are Coming | Day Adder (Experimental)"
+],
+[
+"dev.onhit.theyarecoming",
+"REP-Julian",
+"They Are Coming | Force Unlock Campaign Shop (Experimental)"
+],
+[
+"dev.onhit.theyarecoming",
+"REP-Julian",
+"They Are Coming | Free Campaign Shop"
+],
+[
+"dev.onhit.theyarecoming",
+"REP-Julian",
+"They Are Coming | Free Gold Shop (Experimental)"
+],
+[
+"dev.onhit.theyarecoming",
+"REP-Julian",
+"They Are Coming | No Ads & Instant Rewards"
 ],
 [
 "dev.orca.app",
@@ -68213,6 +70148,11 @@
 "dk.pol.news",
 "Heval",
 "Disable telemetry"
+],
+[
+"dk.tacit.android.foldersync.lite",
+"Hyzor",
+"Disable tracking"
 ],
 [
 "dk.tacit.android.foldersync.lite",
@@ -68743,6 +70683,11 @@
 "ginlemon.flowerfree",
 "Heval",
 "Spoof signature"
+],
+[
+"ginlemon.flowerfree",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "ginlemon.flowerfree",
@@ -69386,6 +71331,16 @@
 ],
 [
 "in.startv.hotstar",
+"Brokenn",
+"Customize navigation bar"
+],
+[
+"in.startv.hotstar",
+"Brokenn",
+"Force Dolby Vision"
+],
+[
+"in.startv.hotstar",
 "Vippium",
 "Add Brokenn settings"
 ],
@@ -70005,6 +71960,56 @@
 "Unlock Telegraph Premium"
 ],
 [
+"ir.nasim",
+"ggYasin",
+"Allow copy, forward and save in protected chats"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Appear offline"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Do not count channel post views"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Hide my phone number"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Hide read receipts"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Hide story views"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Hide typing status"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Keep deleted messages"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Keep edit history"
+],
+[
+"ir.nasim",
+"ggYasin",
+"Remove ads"
+],
+[
 "ir.p2021.telegraph",
 "Finn013",
 "Block Graph servers"
@@ -70083,6 +72088,11 @@
 "is.shortcut",
 "Dballagi",
 "Offline mode"
+],
+[
+"is.shortcut",
+"Dballagi",
+"Optimize resources"
 ],
 [
 "is.shortcut",
@@ -71571,6 +73581,11 @@
 ],
 [
 "jp.ne.ibis.ibispaintx.app",
+"Hoodles",
+"Enable Prime membership"
+],
+[
+"jp.ne.ibis.ibispaintx.app",
 "Kveld9 Extra",
 "Enable Prime membership"
 ],
@@ -71755,6 +73770,11 @@
 "Remove Ad Balloon banner"
 ],
 [
+"kr.co.yjteam.dailypay",
+"Hoodles",
+"Enable Premium"
+],
+[
 "kr.co.yna.YonhapNewsEnglish",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
@@ -71763,6 +73783,21 @@
 "kr.co.yna.YonhapNewsEnglish",
 "Semicoloncolonel Mobile",
 "Route traffic through a proxy"
+],
+[
+"kr.co.yna.YonhapNewsEnglish",
+"Semicoloncolonel Mobile",
+"Skip cookies"
+],
+[
+"kr.eggbun.eggconvo",
+"Hoodles",
+"Enable Premium"
+],
+[
+"kr.eggbun.eggconvo",
+"Hoodles",
+"Force Native Keyboard"
 ],
 [
 "lequipe.fr",
@@ -71903,6 +73938,11 @@
 "me.jodoin.aiplantdoctor",
 "Foxxo",
 "Unlock premium"
+],
+[
+"me.mycake",
+"Hoodles",
+"Enable Plus"
 ],
 [
 "me.piebridge.brevent",
@@ -73175,6 +75215,36 @@
 "Disable ads"
 ],
 [
+"net.zedge.android",
+"Semicoloncolonel Mobile",
+"Block analytics & tracking"
+],
+[
+"net.zedge.android",
+"Semicoloncolonel Mobile",
+"Disable Pairip VM protection"
+],
+[
+"net.zedge.android",
+"Semicoloncolonel Mobile",
+"Disable Pairip license check"
+],
+[
+"net.zedge.android",
+"Semicoloncolonel Mobile",
+"Force local entitlement"
+],
+[
+"net.zedge.android",
+"Semicoloncolonel Mobile",
+"Hide device identifiers"
+],
+[
+"net.zedge.android",
+"Semicoloncolonel Mobile",
+"Skip ads"
+],
+[
 "nextapp.fx",
 "Heval",
 "Enable Premium"
@@ -73910,6 +75980,16 @@
 "Skip consent screens"
 ],
 [
+"nom.vrd",
+"Hoodles",
+"Disable telemetry"
+],
+[
+"nom.vrd",
+"Hoodles",
+"Remove trial limit"
+],
+[
 "np.com.nepalipatro",
 "Franticg33k",
 "Block Ad Server"
@@ -74017,6 +76097,11 @@
 [
 "o.o.joey",
 "ZoomSass",
+"Comment loading fixes"
+],
+[
+"o.o.joey",
+"ZoomSass",
 "Disable tooltips"
 ],
 [
@@ -74053,6 +76138,11 @@
 "o.o.joey",
 "ZoomSass",
 "Log in with your own client ID"
+],
+[
+"o.o.joey",
+"ZoomSass",
+"Media and tweaks"
 ],
 [
 "o.o.joey",
@@ -74108,6 +76198,11 @@
 "one.cricket.app",
 "Heval",
 "Disable ads"
+],
+[
+"one4studio.wallpaper.one4wall",
+"Adish08",
+"Disable update check"
 ],
 [
 "one4studio.wallpaper.one4wall",
@@ -74407,7 +76502,22 @@
 [
 "org.kustom.widget",
 "Hxreborn",
+"GmsCore support"
+],
+[
+"org.kustom.widget",
+"Hxreborn",
 "Unlock Pro"
+],
+[
+"org.languageapp.lingory",
+"Hoodles",
+"Block Permissions Request"
+],
+[
+"org.languageapp.lingory",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "org.lds.ldssa",
@@ -76942,7 +79052,17 @@
 [
 "org.thunderdog.challegram",
 "Shahriar-0",
+"Monet accent theme"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
 "Remove Telegram X sponsored messages"
+],
+[
+"org.totschnig.myexpenses",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "org.vernazza.androidfuel",
@@ -77533,6 +79653,11 @@
 "pl.orange.mojeorange",
 "RikoDEV",
 "Hide stories"
+],
+[
+"pl.solidexplorer2",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "pl.solidexplorer2",
@@ -78128,6 +80253,11 @@
 "ru.iiec.jvdroid",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"ru.iiec.pydroid3",
+"Hoodles",
+"Enable Premium"
 ],
 [
 "ru.iiec.pydroid3",
@@ -79162,6 +81292,11 @@
 [
 "se.pepperdeals",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
 "Compact deal cards"
 ],
 [
@@ -79192,12 +81327,32 @@
 [
 "se.pepperdeals",
 "Hxreborn",
+"Floating navigation bar"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
 "Keep event icon"
 ],
 [
 "se.pepperdeals",
 "Hxreborn",
 "Local keyword alerts"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Material 3 switches"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Material You accent"
 ],
 [
 "se.pepperdeals",
@@ -79557,6 +81712,11 @@
 [
 "tv.pluto.android",
 "Semicoloncolonel Mobile",
+"Force highest quality"
+],
+[
+"tv.pluto.android",
+"Semicoloncolonel Mobile",
 "Hide VPN connection"
 ],
 [
@@ -79653,6 +81813,11 @@
 "tv.pluto.android",
 "Semicoloncolonel TV",
 "Translate ad break screen"
+],
+[
+"tv.trakt.trakt",
+"Hyzor",
+"Disable tracking"
 ],
 [
 "tv.trakt.trakt",
@@ -80835,6 +83000,91 @@
 "LRB premium reading"
 ],
 [
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Bypass purchase check"
+],
+[
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Disable ads"
+],
+[
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Disable analytics and tracking"
+],
+[
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Disable rewarded ad rewards"
+],
+[
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Disable rewarded ads"
+],
+[
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Disable tracking (Flurry source)"
+],
+[
+"uk.fiveaces.baseball",
+"Rimixyz",
+"Unlock Pro features"
+],
+[
+"uk.fiveaces.newstarcricket",
+"Rimixyz",
+"Bypass purchase check"
+],
+[
+"uk.fiveaces.newstarcricket",
+"Rimixyz",
+"Disable ads"
+],
+[
+"uk.fiveaces.newstarcricket",
+"Rimixyz",
+"Disable analytics and tracking"
+],
+[
+"uk.fiveaces.newstarcricket",
+"Rimixyz",
+"Disable rewarded ads"
+],
+[
+"uk.fiveaces.newstarcricket",
+"Rimixyz",
+"Disable tracking (extra events)"
+],
+[
+"uk.fiveaces.newstarcricket",
+"Rimixyz",
+"Unlock Pro features"
+],
+[
+"uk.fiveaces.nsfc",
+"Rimixyz",
+"Bypass purchase check"
+],
+[
+"uk.fiveaces.nsfc",
+"Rimixyz",
+"Disable ads and tracking"
+],
+[
+"uk.fiveaces.nsfc",
+"Rimixyz",
+"Unlock Pro features"
+],
+[
+"uk.fiveaces.nsfc",
+"Rimixyz",
+"Unlock unlimited editor"
+],
+[
 "uk.gov.metoffice.weather.android",
 "Kirby1997",
 "Hide ad containers"
@@ -81078,6 +83328,11 @@
 "videoeditor.videomaker.videoeditorforyoutube",
 "MightyMich",
 "Unlock Pro Features"
+],
+[
+"videoeditor.videorecorder.screenrecorder",
+"Hoodles",
+"Enable Pro"
 ],
 [
 "videoeditor.videorecorder.screenrecorder",
