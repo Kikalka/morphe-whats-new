@@ -4912,6 +4912,11 @@
 [
 "app.pinya.mango",
 "Heval",
+"Disable telemetry"
+],
+[
+"app.pinya.mango",
+"Heval",
 "Enable Premium"
 ],
 [
@@ -5217,6 +5222,11 @@
 [
 "bbc.iplayer.android",
 "Android TV",
+"Make iPlayer work on more TVs"
+],
+[
+"bbc.iplayer.android",
+"Pholcroft TV",
 "Make iPlayer work on more TVs"
 ],
 [
@@ -6847,7 +6857,17 @@
 [
 "com.Nanasaki.ftutter",
 "Rikunode Futat\u01019",
+"Compress video attachments"
+],
+[
+"com.Nanasaki.ftutter",
+"Rikunode Futat\u01019",
 "Default dark mode"
+],
+[
+"com.Nanasaki.ftutter",
+"Rikunode Futat\u01019",
+"Image NG (experimental)"
 ],
 [
 "com.Nanasaki.ftutter",
@@ -6863,6 +6883,16 @@
 "com.Nanasaki.ftutter",
 "Rikunode Futat\u01019",
 "Restore launcher icon"
+],
+[
+"com.Nanasaki.ftutter",
+"Rikunode Futat\u01019",
+"Settings search"
+],
+[
+"com.Nanasaki.ftutter",
+"Rikunode Futat\u01019",
+"Thumbnail attachment picker"
 ],
 [
 "com.Nanasaki.ftutter",
@@ -7497,6 +7527,11 @@
 [
 "com.adobe.lrmobile",
 "MightyMich",
+"Bypass force update (Lightroom)"
+],
+[
+"com.adobe.lrmobile",
+"MightyMich",
 "Unlock Lightroom Premium"
 ],
 [
@@ -7508,6 +7543,11 @@
 "com.adobe.premiere",
 "MightyMich",
 "Unlock Premiere Premium"
+],
+[
+"com.adobe.psmobile",
+"MightyMich",
+"Unlock Photoshop Express Premium"
 ],
 [
 "com.adobe.reader",
@@ -7742,6 +7782,11 @@
 [
 "com.ak.ta.divya.bhaskar.activity",
 "DarkByteProjects",
+"Restore notifications"
+],
+[
+"com.ak.ta.divya.bhaskar.activity",
+"DarkByteProjects",
 "Unlock premium"
 ],
 [
@@ -7778,6 +7823,11 @@
 "com.algeria.selfcare.app.android",
 "RabehX",
 "Spoof signature"
+],
+[
+"com.alibaba.aliexpresshd",
+"Hxreborn",
+"Collect daily coins"
 ],
 [
 "com.alibaba.aliexpresshd",
@@ -7823,6 +7873,11 @@
 "com.alibaba.aliexpresshd",
 "Hxreborn",
 "Spoof signature"
+],
+[
+"com.alibaba.aliexpresshd",
+"Hxreborn",
+"Use daily spin"
 ],
 [
 "com.alibaba.aliexpresshd",
@@ -14730,6 +14785,11 @@
 "Unlock All Bots"
 ],
 [
+"com.chess.chesscoach",
+"Shahfahad19",
+"Unlock subscription"
+],
+[
 "com.chessable.chessable",
 "JCapretta",
 "Enable folder reviews"
@@ -15752,6 +15812,11 @@
 [
 "com.cricfytv.sports",
 "GinDoki19",
+"Remove ads & restrictions"
+],
+[
+"com.cricfytv.sports",
+"GinDoki19",
 "Remove ads, proxy & restrictions"
 ],
 [
@@ -16233,6 +16298,11 @@
 "com.cvs.launchers.cvs",
 "Semicoloncolonel Mobile",
 "Spoof carrier"
+],
+[
+"com.cyberlink.powerdirector.DRA140225_01",
+"AWTMODS",
+"Unlock Premium"
 ],
 [
 "com.cylonid.nativealpha",
@@ -20771,6 +20841,26 @@
 ],
 [
 "com.duolingo",
+"MightyMich",
+"Disable login integrity"
+],
+[
+"com.duolingo",
+"MightyMich",
+"MightyMich settings entry"
+],
+[
+"com.duolingo",
+"MightyMich",
+"MightyMich settings resources"
+],
+[
+"com.duolingo",
+"MightyMich",
+"Unlock Premium"
+],
+[
+"com.duolingo",
 "ZevroGD",
 "Block leagues notifications"
 ],
@@ -21883,6 +21973,11 @@
 "com.eyecon.global",
 "Heval",
 "Hide ID+ tab"
+],
+[
+"com.eyecon.global",
+"Heval",
+"Hide Premium tab"
 ],
 [
 "com.eyecon.global",
@@ -23835,6 +23930,11 @@
 "Fastmail custom font"
 ],
 [
+"com.fawazapp.blackhole",
+"Shahfahad19",
+"Unlock Premium"
+],
+[
 "com.fddb",
 "Hxreborn",
 "Unlock premium"
@@ -24842,6 +24942,21 @@
 [
 "com.frontrow.vlog",
 "FyfixCOM",
+"Hide Pro tab & upgrade prompts"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM",
+"Hide export nags"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM",
+"Hide projects ads"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM",
 "Reduce tracking (manifest opt-outs)"
 ],
 [
@@ -25007,6 +25122,11 @@
 [
 "com.gameduell.mobile.belote",
 "Smtgpm",
+"Browse the tricks of the round"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
 "Claim daily bonus automatically"
 ],
 [
@@ -25018,6 +25138,16 @@
 "com.gameduell.mobile.belote",
 "Smtgpm",
 "Claim missions automatically"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Claim rewards automatically"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Disable analytics and tracking"
 ],
 [
 "com.gameduell.mobile.belote",
@@ -25063,6 +25193,16 @@
 "com.gameduell.mobile.belote",
 "Smtgpm",
 "Rotate in both landscape directions"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Show win rates at the table"
+],
+[
+"com.gameduell.mobile.belote",
+"Smtgpm",
+"Speed up the game"
 ],
 [
 "com.gamesforkids.animals.puzzles.jigsaw",
@@ -27372,12 +27512,187 @@
 [
 "com.google.android.apps.maps",
 "v1rtu0s",
+"120 refresh rate"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Account sheet cleanup"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Add microG-RE support"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Add original microG support"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Any media app"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Avoid Flock cameras"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Better offline maps"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Black theme"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
 "BlitzerMorph"
 ],
 [
 "com.google.android.apps.maps",
 "v1rtu0s",
 "BlitzerMorphPreference"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Blue pin"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Bypass Play Services checks"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Change app name"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Change package name"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Customization screen"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Flock cameras"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Follow playing media"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Hide ads and clutter"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Legacy icon"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Light map"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Location provider toggle"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Map region"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Media panel can be closed"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Mobile speed cameras via API"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Offline saved places"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Power saving mode"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Proxy"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Rectangle shapes"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Remove permissions"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Remove sign-in prompts"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Remove telemetry"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Review counts in navigation search"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Speed cameras"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Speeding chime"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Trim account menu"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Waze alerts"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Zoom controls in navigation"
 ],
 [
 "com.google.android.apps.messaging",
@@ -28037,7 +28352,17 @@
 [
 "com.google.android.apps.youtube.music",
 "iAmGodKiller",
+"Audio stream info"
+],
+[
+"com.google.android.apps.youtube.music",
+"iAmGodKiller",
 "M3 Redesign addon"
+],
+[
+"com.google.android.apps.youtube.music",
+"iAmGodKiller",
+"Transparent status bar"
 ],
 [
 "com.google.android.apps.youtube.unplugged",
@@ -31357,7 +31682,17 @@
 [
 "com.google.android.youtube",
 "PatchLab",
+"PatchLab settings"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
 "Remove ads"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"SponsorBlock"
 ],
 [
 "com.google.android.youtube",
@@ -31858,6 +32193,16 @@
 "com.gregacucnik.fishingpoints",
 "Heval",
 "Enable Premium"
+],
+[
+"com.gregacucnik.fishingpoints",
+"Heval",
+"GmsCore support"
+],
+[
+"com.gregacucnik.fishingpoints",
+"Heval",
+"Spoof signature"
 ],
 [
 "com.greycastel.waypoint",
@@ -33328,6 +33673,11 @@
 "com.insigniadpfgmailcom.oplmonitor",
 "Bugg4",
 "Spoof app version"
+],
+[
+"com.instagram.android",
+"AAK1767",
+"Save Instants"
 ],
 [
 "com.instagram.android",
@@ -35942,6 +36292,11 @@
 [
 "com.intsig.camscanner",
 "Heval",
+"Fix cloud sync"
+],
+[
+"com.intsig.camscanner",
+"Heval",
 "GmsCore support"
 ],
 [
@@ -38402,6 +38757,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Back a see-through picture with grey"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Choose what the bottom bar shows"
 ],
 [
@@ -38433,6 +38793,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Fix Redgifs API"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Fix a superscript holding brackets"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -40022,7 +40387,32 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Disable haptic feedback"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Disable tracking and analytics"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Faster camera shutter"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Fix reactions in History"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Frosted background blur"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Ghost mode"
 ],
 [
 "com.locket.Locket",
@@ -40037,12 +40427,22 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Locket Gold ring & badge"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Remove ads"
 ],
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Remove share watermarks"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Settings menu"
 ],
 [
 "com.locket.Locket",
@@ -40057,12 +40457,42 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Avoid duplicate camera capture"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Bypass SSL Pinning"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
 "Bypass SSL pinning"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Cap camera photo resolution"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Disable History ads"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Disable all telemetry"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Faster camera shutter"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Faster photo fallback"
 ],
 [
 "com.locket.Locket",
@@ -40077,7 +40507,22 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Non-blocking camera overrides"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Record video"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Remote Config overrides"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Skip redundant video crop"
 ],
 [
 "com.locket.Locket",
@@ -41307,6 +41752,11 @@
 [
 "com.microsoft.office.outlook",
 "Hxreborn",
+"Material 3 loading indicator"
+],
+[
+"com.microsoft.office.outlook",
+"Hxreborn",
 "Open email templates"
 ],
 [
@@ -41780,9 +42230,44 @@
 "Unlock Premium"
 ],
 [
+"com.monefy.app.lite",
+"Heval",
+"Disable telemetry"
+],
+[
 "com.moodle.moodlemobile",
 "AlonResearch",
 "Add browser login option"
+],
+[
+"com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
+"Nm-nvan",
+"Clean outgoing links"
+],
+[
+"com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
+"Nm-nvan",
+"Dark mode"
+],
+[
+"com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
+"Nm-nvan",
+"Re-order collections"
+],
+[
+"com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
+"Nm-nvan",
+"Remove Feedback button"
+],
+[
+"com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
+"Nm-nvan",
+"Remove profile info"
+],
+[
+"com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
+"Nm-nvan",
+"Tile items"
 ],
 [
 "com.mordiastudio.simurelayfree",
@@ -42318,6 +42803,16 @@
 "com.myfitnesspal.android",
 "Heval",
 "Disable Datadog telemetry"
+],
+[
+"com.myfitnesspal.android",
+"Heval",
+"Disable ads"
+],
+[
+"com.myfitnesspal.android",
+"Heval",
+"Disable telemetry"
 ],
 [
 "com.myfitnesspal.android",
@@ -44038,6 +44533,11 @@
 "com.nuvio.tv",
 "Stremio",
 "Side-by-side installation"
+],
+[
+"com.nvidia.bbciplayer",
+"Pholcroft TV",
+"Make iPlayer SHIELD 1.8.0 work on more TVs"
 ],
 [
 "com.nytimes.android",
@@ -46922,6 +47422,11 @@
 [
 "com.playdigious.tmnt",
 "byehi98",
+"Bypass PairIP signature & license check"
+],
+[
+"com.playdigious.tmnt",
+"byehi98",
 "Full Game Unlock"
 ],
 [
@@ -47088,6 +47593,11 @@
 "com.pocketcolorwheel.PCW",
 "Heval",
 "Disable ads"
+],
+[
+"com.pocketcolorwheel.PCW",
+"Heval",
+"Disable telemetry"
 ],
 [
 "com.podcast.podcasts",
@@ -48552,6 +49062,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Collapsed page headers"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Colorize comment indent lines"
 ],
 [
@@ -48713,6 +49228,11 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Video playback speed"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Volume key navigation"
 ],
 [
 "com.reddit.frontpage",
@@ -48943,6 +49463,11 @@
 "com.reworewo.prayertimes",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.ristocloudgroup.mydsu",
+"AtomicDonuts",
+"QR Mensa Offline Shortcut"
 ],
 [
 "com.rkgames.basisgame",
@@ -50352,6 +50877,11 @@
 [
 "com.runbuddy.prod",
 "Madushas",
+"Custom app name"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
 "Disable Expo OTA updates"
 ],
 [
@@ -50363,6 +50893,16 @@
 "com.runbuddy.prod",
 "Madushas",
 "Disable startup trackers"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
+"Extract native libraries (emulator support)"
+],
+[
+"com.runbuddy.prod",
+"Madushas",
+"Remove Expo dev tools"
 ],
 [
 "com.runbuddy.prod",
@@ -51143,6 +51683,41 @@
 "com.sauzask.nicoid",
 "Chikuwadon",
 "nicoid Re"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"Disable Bureau SDK native Frida check"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"Disable Bureau SDK native root check"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"Disable anti-tamper reaction crash"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"Disable developer-mode/USB-debugging detection"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"Disable screenshot-blocking (FLAG_SECURE)"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"Spoof signing certificate for re-signed builds"
+],
+[
+"com.sbi.lotusintouch",
+"Wasperversa",
+"[stub] Disable debugger-check decoy-reaction gate"
 ],
 [
 "com.sbs.diet",
@@ -52310,6 +52885,11 @@
 "Remove telemetry"
 ],
 [
+"com.skytech.omnivoxmobile",
+"z0xca",
+"Dark theme"
+],
+[
 "com.slowlyapp",
 "Beetle",
 "Slowly disable device inspection checks"
@@ -52567,6 +53147,11 @@
 [
 "com.sofascore.results",
 "Heval",
+"Material You backgrounds"
+],
+[
+"com.sofascore.results",
+"Heval",
 "Open links in browser"
 ],
 [
@@ -52717,7 +53302,17 @@
 [
 "com.soosu.notialarm",
 "Heval",
+"Disable ads"
+],
+[
+"com.soosu.notialarm",
+"Heval",
 "Disable license check"
+],
+[
+"com.soosu.notialarm",
+"Heval",
+"Disable telemetry"
 ],
 [
 "com.soosu.notialarm",
@@ -53078,6 +53673,46 @@
 "com.spotify.music",
 "GiulioFreitaS",
 "AURA launch motion"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Clean sharing links"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Hide Home and Browse ads"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Hide Premium tab"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Hide player ad cards"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Local files from a server"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Pin shortcuts on Home"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Spicetify extensions"
+],
+[
+"com.spotify.music",
+"Jaydenluuuu-Sys",
+"Theme colors"
 ],
 [
 "com.spotify.music",
@@ -54623,6 +55258,11 @@
 "com.strava",
 "Madushas",
 "Extra settings screen"
+],
+[
+"com.strava",
+"Madushas",
+"Extract native libraries (emulator support)"
 ],
 [
 "com.strava",
@@ -61012,6 +61652,11 @@
 [
 "com.twitter.android",
 "Richomeless",
+"Swipe Patches settings"
+],
+[
+"com.twitter.android",
+"Richomeless",
 "Swipe to fullscreen"
 ],
 [
@@ -62550,6 +63195,11 @@
 "Native reader AI (vBook 1.3.2)"
 ],
 [
+"com.vbook.android",
+"HaoDH",
+"Native reader AI (vBook 1.3.3)"
+],
+[
 "com.vectorunit.purple.googleplay",
 "JohnInNL",
 "Disable tracking"
@@ -63592,7 +64242,17 @@
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"Akira patches menu"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "Bypass forced updates"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Disable push notification prompts"
 ],
 [
 "com.w3schools.app.prod",
@@ -63603,6 +64263,11 @@
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
 "Enable developer tools"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Fast startup"
 ],
 [
 "com.w3schools.app.prod",
@@ -65523,6 +66188,11 @@
 "com.whatsapp",
 "MightyMich",
 "App icon"
+],
+[
+"com.whatsapp",
+"MightyMich",
+"Bypass software expired / force update"
 ],
 [
 "com.whatsapp",
@@ -68827,6 +69497,11 @@
 [
 "com.zhiliaoapp.musically.go",
 "Hushfeed",
+"Keep playing in the background"
+],
+[
+"com.zhiliaoapp.musically.go",
+"Hushfeed",
 "Network request report"
 ],
 [
@@ -69023,6 +69698,11 @@
 "com.zing.zalo",
 "Nezumi-2711",
 "Custom sounds"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"Customize navigation tabs"
 ],
 [
 "com.zing.zalo",
@@ -71192,6 +71872,11 @@
 [
 "dk.dr.webplayer",
 "Heval",
+"Disable ads"
+],
+[
+"dk.dr.webplayer",
+"Heval",
 "Disable telemetry"
 ],
 [
@@ -71502,6 +72187,11 @@
 [
 "eu.livesport.FlashScore_com",
 "Heval",
+"Enable Premium"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
 "Force edge-to-edge"
 ],
 [
@@ -71613,6 +72303,11 @@
 "eu.smartpatient.mytherapy",
 "Rimixyz",
 "Unlock Plus benefits in MyTherapy"
+],
+[
+"eu.thedarken.sdm",
+"Brokenn",
+"Unlock Premium"
 ],
 [
 "fi.twomenandadog.zombiecatchers",
@@ -73038,6 +73733,11 @@
 "io.unorderly.structured",
 "Heval",
 "Disable license check"
+],
+[
+"io.unorderly.structured",
+"Heval",
+"Disable telemetry"
 ],
 [
 "io.unorderly.structured",
@@ -74952,6 +75652,16 @@
 [
 "kgs.com.addmusictovideos",
 "Heval",
+"Disable ads"
+],
+[
+"kgs.com.addmusictovideos",
+"Heval",
+"Disable telemetry"
+],
+[
+"kgs.com.addmusictovideos",
+"Heval",
 "Enable Premium"
 ],
 [
@@ -75123,6 +75833,11 @@
 "me.bluemail.mail",
 "Heval",
 "Disable ads"
+],
+[
+"me.bluemail.mail",
+"Heval",
+"Disable telemetry"
 ],
 [
 "me.edgan.redditslide",
@@ -76262,6 +76977,11 @@
 [
 "net.smartwod.timer",
 "Heval",
+"Disable telemetry"
+],
+[
+"net.smartwod.timer",
+"Heval",
 "Enable Premium"
 ],
 [
@@ -77180,6 +77900,11 @@
 "Skip consent screens"
 ],
 [
+"no.fishbuddy_playground.app",
+"Heval",
+"Disable telemetry"
+],
+[
 "nom.vrd",
 "Hoodles",
 "Disable telemetry"
@@ -77488,6 +78213,11 @@
 "org.cris.aikyam",
 "VipinVIP",
 "Monochrome icon support"
+],
+[
+"org.cryptomator.freemium",
+"Brokenn",
+"Unlock Pro"
 ],
 [
 "org.cspan.app",
@@ -79643,6 +80373,106 @@
 "org.telegram.messenger.web",
 "newuser7171",
 "Voice to music"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"0 Signature Killer"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Allow copying"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Allow screenshots"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Anti-delete"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"App name Telegram"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Clean AndroidManifest"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Compress graphics"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Disable self-destruct timer"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Force Russian language"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Hide proxy sponsor"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Hide sponsored messages"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Hide themes app prompt"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Hide video ads"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Remove Plus channel link"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Remove ads menu item"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Remove themes house ad"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Replace resources"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Support link DroidModded"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"Theme editor blue color"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"\u0423\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u043c\u0443\u0441\u043e\u0440\u043d\u044b\u0445 \u0444\u0430\u0439\u043b\u043e\u0432"
 ],
 [
 "org.telegram.plus",
