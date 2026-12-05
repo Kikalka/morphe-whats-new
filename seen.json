@@ -4361,6 +4361,11 @@
 ],
 [
 "__universal__",
+"Semicoloncolonel Mobile",
+"Spoof signature"
+],
+[
+"__universal__",
 "Sjshb57",
 "Inline pairip call wrappers"
 ],
@@ -6428,6 +6433,11 @@
 "ch.sbb.mobile.android.b2c",
 "Henr1klmb",
 "Enable screenshots"
+],
+[
+"chk.kingnet.app",
+"Pigfoot",
+"\u667a\u751f\u6d3b: Block platform message notifications (experimental)"
 ],
 [
 "chk.kingnet.app",
@@ -13025,6 +13035,11 @@
 "Brave font picker in settings"
 ],
 [
+"com.brave.browser",
+"Zimza1abim",
+"Brave search engine icons"
+],
+[
 "com.brave.browser_beta",
 "Brave",
 "Brave AMOLED theme"
@@ -13045,6 +13060,11 @@
 "Custom NTP wallpaper"
 ],
 [
+"com.brave.browser_beta",
+"Yologurt",
+"Custom new tab page"
+],
+[
 "com.brave.browser_nightly",
 "Brave",
 "Brave AMOLED theme"
@@ -13063,6 +13083,26 @@
 "com.brave.browser_nightly",
 "Brave",
 "Custom NTP wallpaper"
+],
+[
+"com.brave.browser_nightly",
+"Zimza1abim",
+"Brave auto-hide toolbar with accessibility services"
+],
+[
+"com.brave.browser_nightly",
+"Zimza1abim",
+"Brave custom webpage fonts"
+],
+[
+"com.brave.browser_nightly",
+"Zimza1abim",
+"Brave font picker in settings"
+],
+[
+"com.brave.browser_nightly",
+"Zimza1abim",
+"Brave search engine icons"
 ],
 [
 "com.brenpoly.cardboardxr",
@@ -20882,6 +20922,11 @@
 [
 "com.duolingo",
 "ZevroGD",
+"Instant lesson end buttons"
+],
+[
+"com.duolingo",
+"ZevroGD",
 "Linear lesson progress"
 ],
 [
@@ -21223,6 +21268,26 @@
 "com.ebay.mobile",
 "Semicoloncolonel Mobile",
 "Strip affiliate links"
+],
+[
+"com.ebay.mobile",
+"Yologurt",
+"Hide Home promotions"
+],
+[
+"com.ebay.mobile",
+"Yologurt",
+"Hide Selling tab promotions"
+],
+[
+"com.ebay.mobile",
+"Yologurt",
+"Hide eBay Live on Home"
+],
+[
+"com.ebay.mobile",
+"Yologurt",
+"Open to Selling tab"
 ],
 [
 "com.eclipse.android",
@@ -23932,6 +23997,11 @@
 [
 "com.fawazapp.blackhole",
 "Shahfahad19",
+"Remove ads"
+],
+[
+"com.fawazapp.blackhole",
+"Shahfahad19",
 "Unlock Premium"
 ],
 [
@@ -26213,6 +26283,11 @@
 "com.google.android.GoogleCamera",
 "Pixel Camera",
 "Pixel 10 Photo Saving Fix"
+],
+[
+"com.google.android.GoogleCamera",
+"Pixel Camera",
+"Pixel Camera 1.1.5"
 ],
 [
 "com.google.android.GoogleCamera",
@@ -30877,6 +30952,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Bigger Toolbar"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Block App Hijacking"
 ],
 [
@@ -30952,6 +31032,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Custom Key Sounds"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Custom Symbols"
 ],
 [
@@ -31023,6 +31108,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Enter Key Tasker Event"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Expressive Keyboard (Beta)"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -31112,6 +31202,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Key Press Visual Effects"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Key Shape Selection"
 ],
 [
@@ -31133,6 +31228,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Latin Globe Key Ignore Interval"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Learn typed words"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -31302,6 +31402,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Smooth Suggestion Animations"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Snippets & Scripts"
 ],
 [
@@ -31328,6 +31433,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Stop Remote Updates"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Suggested Settings"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -31372,7 +31482,32 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Toolbar Hotkeys"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Toolbar Hotkeys Resources"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Toolbar ID Admission"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Toolbar Round Chips"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Toolbar Text Action Buttons"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Toolbar Text Action Service Capture"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -31393,6 +31528,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Use Bluetooth Microphone"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Vietnamese Tone Style"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -31547,6 +31687,11 @@
 [
 "com.google.android.youtube",
 "PatchLab",
+"Customize navigation bar"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
 "Diagnostic logging (temporary)"
 ],
 [
@@ -31683,6 +31828,16 @@
 "com.google.android.youtube",
 "PatchLab",
 "PatchLab settings"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Player enhancements"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Premium header logo"
 ],
 [
 "com.google.android.youtube",
@@ -35316,6 +35471,16 @@
 ],
 [
 "com.instagram.android",
+"Prophet1218",
+"Glass over videos"
+],
+[
+"com.instagram.android",
+"Prophet1218",
+"Liquid glass tab bar"
+],
+[
+"com.instagram.android",
 "RoToR003",
 "Bypass signature check"
 ],
@@ -35358,6 +35523,11 @@
 "com.instagram.android",
 "Southstar21dev",
 "Bypass signature check"
+],
+[
+"com.instagram.android",
+"Southstar21dev",
+"Community themes"
 ],
 [
 "com.instagram.android",
@@ -37377,6 +37547,11 @@
 [
 "com.kick.mobile",
 "JordanWoodson",
+"Fix chat replay"
+],
+[
+"com.kick.mobile",
+"JordanWoodson",
 "Guest chat"
 ],
 [
@@ -37513,6 +37688,16 @@
 "com.kick.mobile",
 "JordanWoodson",
 "Stop host redirects"
+],
+[
+"com.kick.mobile",
+"JordanWoodson",
+"System navigation bar"
+],
+[
+"com.kick.mobile",
+"JordanWoodson",
+"Tabletop mode"
 ],
 [
 "com.kick.mobile",
@@ -38058,6 +38243,21 @@
 "com.krillsson.monitee",
 "GitGitro",
 "Unlock pro"
+],
+[
+"com.krischase.peptiq",
+"Mmenzyns",
+"PeptIQ Bypass Paywall"
+],
+[
+"com.krischase.peptiq",
+"Mmenzyns",
+"PeptIQ Bypass Play License Check"
+],
+[
+"com.krischase.peptiq",
+"Mmenzyns",
+"PeptIQ Disable OTA Updates"
 ],
 [
 "com.ktwapps.soundmeter",
@@ -40377,7 +40577,22 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Account export & copy link"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Bypass forced updates"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Chat ghost mode"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Custom quick reactions"
 ],
 [
 "com.locket.Locket",
@@ -40427,7 +40642,22 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"High-quality media"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Locket Gold ring & badge"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Lossless square video passthrough"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Prevent double shutter firing"
 ],
 [
 "com.locket.Locket",
@@ -40442,12 +40672,57 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Save & share any moment"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Screenshot & recording privacy"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Settings menu"
 ],
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Smooth camera UI render"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unlimited captions"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unlock Catch Up deck"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Unlock Gold"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unlock QR code & scanner"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unlock all caption overlays"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unmirror front camera"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unsend & delete"
 ],
 [
 "com.locket.Locket",
@@ -40477,12 +40752,22 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Default to back camera"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Disable History ads"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
 "Disable all telemetry"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Enable unsend message"
 ],
 [
 "com.locket.Locket",
@@ -40538,6 +40823,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Unlock Locket Gold"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Unsend any message"
 ],
 [
 "com.lonelycatgames.Xplore",
@@ -41873,6 +42163,11 @@
 "com.mightygamesgroup.shootyskies",
 "byehi98",
 "Shooty Skies Free store"
+],
+[
+"com.min.car",
+"Viktormax3",
+"Carmin: All-in-One Patch"
 ],
 [
 "com.miniclip.plagueinc",
@@ -43313,6 +43608,31 @@
 "com.nekki.shadowfight",
 "Legendsciber",
 "Shadow Fight 2 Show Cheats UI"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Remove Ads"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Shadow Fight 2 Anti-Tamper"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Unlimited Coins"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Unlimited Energy"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Unlimited Gems"
 ],
 [
 "com.neonbhoot.behisabi",
@@ -45323,6 +45643,11 @@
 "com.onesports.score",
 "Heval",
 "Spoof signature"
+],
+[
+"com.onlyoffice.documents",
+"d0nj",
+"Custom AI provider"
 ],
 [
 "com.openai.chatgpt",
@@ -49092,6 +49417,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Custom settings name"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Customize navigation bar"
 ],
 [
@@ -49148,6 +49478,11 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Global content filter"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Hide exit hint"
 ],
 [
 "com.reddit.frontpage",
@@ -49887,6 +50222,61 @@
 [
 "com.rs.explorer.filemanager",
 "BlazeFTL",
+"Skip splash screen"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Custom app name"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Custom icon"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Disable analytics"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Disable rate us dialog"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Hide file actions"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Hide premium buttons"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Hide premium page"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Hide sidebar items"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Remove RS Downloader from Open with"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
+"Remove ads"
+],
+[
+"com.rs.explorer.filemanager",
+"Yologurt",
 "Skip splash screen"
 ],
 [
@@ -50862,6 +51252,11 @@
 [
 "com.rumble.battles",
 "JordanWoodson",
+"Tabletop mode"
+],
+[
+"com.rumble.battles",
+"JordanWoodson",
 "Unlock Premium"
 ],
 [
@@ -51113,6 +51508,11 @@
 "com.samsung.android.app.notes",
 "Jibon-K",
 "Manifest compatibility"
+],
+[
+"com.samsung.android.app.notes",
+"Jibon-K",
+"Note fonts"
 ],
 [
 "com.samsung.android.app.notes",
@@ -53363,6 +53763,11 @@
 "com.soundcloud.android",
 "2kshoka",
 "Home in Android Auto"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
+"Liquid glass tab bar"
 ],
 [
 "com.soundcloud.android",
@@ -64242,12 +64647,27 @@
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"AMOLED dark theme"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "Akira patches menu"
 ],
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
 "Bypass forced updates"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Copy code button"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Customize navigation bar"
 ],
 [
 "com.w3schools.app.prod",
@@ -64267,6 +64687,11 @@
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"Enable pinch-to-zoom"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "Fast startup"
 ],
 [
@@ -64277,12 +64702,37 @@
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"Instant dialogue"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "MicroG-RE support"
 ],
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"Mute Code Duel music"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Quiz study helper"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Skip onboarding tours"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "Unlimited energy"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Unlock Lynx Advent calendar"
 ],
 [
 "com.w3schools.app.prod",
@@ -67185,6 +67635,21 @@
 "Disable analytics manifest components"
 ],
 [
+"com.yarakids.game_learning_kids",
+"Heval",
+"Disable ads"
+],
+[
+"com.yarakids.game_learning_kids",
+"Heval",
+"Disable telemetry"
+],
+[
+"com.yarakids.game_learning_kids",
+"Heval",
+"Enable Premium"
+],
+[
 "com.yatrirailways.yatri",
 "Ineednotitle",
 "Unlock VIP"
@@ -69782,6 +70247,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Message input lines"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Mute @All notifications"
 ],
 [
@@ -69873,6 +70343,11 @@
 "com.zing.zalo",
 "RustyBrozen",
 "Clean chat list"
+],
+[
+"com.zing.zalo",
+"RustyBrozen",
+"Fix notification sound reset"
 ],
 [
 "com.zing.zalo",
@@ -72400,6 +72875,36 @@
 "Offline Validation Fix"
 ],
 [
+"fr.doctolib.www",
+"Smtgpm",
+"Availability service"
+],
+[
+"fr.doctolib.www",
+"Smtgpm",
+"Disable AI features"
+],
+[
+"fr.doctolib.www",
+"Smtgpm",
+"Disable analytics and tracking"
+],
+[
+"fr.doctolib.www",
+"Smtgpm",
+"Disable over-the-air updates"
+],
+[
+"fr.doctolib.www",
+"Smtgpm",
+"Log network requests"
+],
+[
+"fr.doctolib.www",
+"Smtgpm",
+"Refuse cookies and consent"
+],
+[
 "fr.keepcool.memberapp",
 "Yann-Soliman",
 "Keep Cool : afficher les disponibilit\u00e9s"
@@ -74305,6 +74810,21 @@
 "Hide Yahoo Transit Search Result Detail Ad"
 ],
 [
+"jp.co.yamahamotor.yamahamotorcycleconnect.sccu",
+"Plyrs1",
+"Enable Debuggable"
+],
+[
+"jp.co.yamahamotor.yamahamotorcycleconnect.sccu",
+"Plyrs1",
+"Inject Frida Gadget"
+],
+[
+"jp.co.yamahamotor.yamahamotorcycleconnect.sccu",
+"Plyrs1",
+"Optional Permissions"
+],
+[
 "jp.futabanet.gaugau.app",
 "Kdroidwin",
 "GauGau privacy controls and favorites transfer"
@@ -75353,6 +75873,11 @@
 "jp.naver.line.android",
 "Uta-a Linimal",
 "Linimal patch status"
+],
+[
+"jp.naver.line.android",
+"Uta-a Linimal",
+"Linimal resource catalog"
 ],
 [
 "jp.naver.line.android",
@@ -80382,6 +80907,11 @@
 [
 "org.telegram.plus",
 "Gomelbelarus",
+"APK cleanup"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
 "Allow copying"
 ],
 [
@@ -80438,6 +80968,11 @@
 "org.telegram.plus",
 "Gomelbelarus",
 "Hide video ads"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus",
+"PlusSettings"
 ],
 [
 "org.telegram.plus",
@@ -81667,6 +82202,16 @@
 [
 "pl.neptis.yanosik.mobi.android",
 "RikoDEV",
+"Remove map settings button"
+],
+[
+"pl.neptis.yanosik.mobi.android",
+"RikoDEV",
+"Tiny map shelf"
+],
+[
+"pl.neptis.yanosik.mobi.android",
+"RikoDEV",
 "Unlock Yanosik PRO"
 ],
 [
@@ -82887,12 +83432,37 @@
 [
 "ru.vk.store",
 "RuStore privacy",
+"Disable advertisements and promotions"
+],
+[
+"ru.vk.store",
+"RuStore privacy",
+"Disable gaming features"
+],
+[
+"ru.vk.store",
+"RuStore privacy",
+"Disable invasive permissions and device access"
+],
+[
+"ru.vk.store",
+"RuStore privacy",
+"Disable prompts and nags"
+],
+[
+"ru.vk.store",
+"RuStore privacy",
 "Disable review prompts"
 ],
 [
 "ru.vk.store",
 "RuStore privacy",
 "Disable web games"
+],
+[
+"ru.vk.store",
+"RuStore privacy",
+"Restrict background work and services"
 ],
 [
 "ru.vtb24.mobilebanking.android",
@@ -84002,6 +84572,11 @@
 [
 "tv.twitch.android.app",
 "JordanWoodson",
+"Audio button in picture-in-picture"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
 "Auto-claim Drops"
 ],
 [
@@ -84217,6 +84792,11 @@
 [
 "tv.twitch.android.app",
 "JordanWoodson",
+"Hide follow and notification buttons"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
 "Hide mature content warning"
 ],
 [
@@ -84238,6 +84818,11 @@
 "tv.twitch.android.app",
 "JordanWoodson",
 "Hold backspace"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
+"Hold for 2x speed"
 ],
 [
 "tv.twitch.android.app",
@@ -84338,6 +84923,11 @@
 "tv.twitch.android.app",
 "JordanWoodson",
 "Tablet layout"
+],
+[
+"tv.twitch.android.app",
+"JordanWoodson",
+"Tabletop mode"
 ],
 [
 "tv.twitch.android.app",
@@ -85528,6 +86118,16 @@
 "vn.com.misa.sothuchi",
 "Tkiethuynh",
 "Unlock premium"
+],
+[
+"vn.vietmap.live",
+"ShindouAris",
+"VIETMAP LIVE Cache Floating Alert Icons"
+],
+[
+"vn.vietmap.live",
+"ShindouAris",
+"VIETMAP LIVE Share Alerts"
 ],
 [
 "vn.vtv.vtvgo",
