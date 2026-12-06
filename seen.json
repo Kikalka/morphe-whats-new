@@ -5955,6 +5955,11 @@
 "Disable video ads"
 ],
 [
+"ca.dstudio.atvlauncher.pro",
+"Hxreborn",
+"Unlock Pro"
+],
+[
 "ca.walmart.ecommerceapp",
 "Mlkem",
 "Aeroplan shopping for Walmart Canada"
@@ -7147,6 +7152,11 @@
 [
 "com.Splitwise.SplitwiseMobile",
 "Loki",
+"Material You (Splitwise)"
+],
+[
+"com.Splitwise.SplitwiseMobile",
+"Loki",
 "Remove analytics and crash reporting"
 ],
 [
@@ -7448,6 +7458,11 @@
 "com.adamrocker.android.input.simeji",
 "Ayufa",
 "\u30ec\u30d3\u30e5\u30fc\u4f9d\u983c\u3092\u7121\u52b9\u5316"
+],
+[
+"com.adamrocker.android.input.simeji",
+"Ayufa",
+"\u5909\u63db\u30a8\u30f3\u30b8\u30f3\u306e\u7f72\u540d\u691c\u8a3c\u3092\u56de\u907f"
 ],
 [
 "com.adamrocker.android.input.simeji",
@@ -10077,6 +10092,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Custom launcher icon"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Discord Rich Presence"
 ],
 [
@@ -10097,7 +10117,17 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Local LRC lyrics"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Lyrics editor"
+],
+[
+"com.apple.android.music",
+"Nich87",
+"Material You accent"
 ],
 [
 "com.apple.android.music",
@@ -11492,6 +11522,11 @@
 [
 "com.bardi.smart.home",
 "Amfakh",
+"Hide Nearby Devices popup"
+],
+[
+"com.bardi.smart.home",
+"Amfakh",
 "Spoof signature"
 ],
 [
@@ -12588,6 +12623,16 @@
 "com.bpmhealth.boostcamp",
 "CallMeBeyonder",
 "Unlock Premium"
+],
+[
+"com.brainrot.android",
+"AWTMODS",
+"Bypass Play license check"
+],
+[
+"com.brainrot.android",
+"AWTMODS",
+"Unlock Pro"
 ],
 [
 "com.brakefield.painter",
@@ -13960,6 +14005,26 @@
 "Disable telemetry"
 ],
 [
+"com.candywriter.bitlife",
+"FyfixCOM FYFIX",
+"BitLife Disable Ads"
+],
+[
+"com.candywriter.bitlife",
+"FyfixCOM FYFIX",
+"BitLife Disable Tracking"
+],
+[
+"com.candywriter.bitlife",
+"FyfixCOM FYFIX",
+"BitLife License Check"
+],
+[
+"com.candywriter.bitlife",
+"FyfixCOM FYFIX",
+"BitLife Reduce Tracking (manifest opt-outs)"
+],
+[
 "com.caracol.streaming",
 "PatchLab",
 "Block app Firebase custom events"
@@ -14998,6 +15063,16 @@
 "com.chimbori.hermitcrab",
 "Mwbra130",
 "Enable Premium"
+],
+[
+"com.chineseskill",
+"HaiGH-Space",
+"Remove PairIP Protection"
+],
+[
+"com.chineseskill",
+"HaiGH-Space",
+"Unlock Premium"
 ],
 [
 "com.chisadin.wazemod",
@@ -20516,6 +20591,11 @@
 ],
 [
 "com.discord",
+"Nich87",
+"Message translation"
+],
+[
+"com.discord",
 "VenusIsJaded",
 "Account switcher"
 ],
@@ -23362,6 +23442,11 @@
 [
 "com.facebook.aura",
 "Luvztroy",
+"Copy crash log"
+],
+[
+"com.facebook.aura",
+"Luvztroy",
 "Debug settings long-press"
 ],
 [
@@ -25246,6 +25331,811 @@
 ],
 [
 "com.facebook.orca",
+"KazeXor",
+"AMOLED pure black theme"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Allow landscape"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Allow screenshots & screen recording"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Android Auto messages"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Appear offline"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Ask before a call"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Ask before messaging strangers"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Auto reply to messages"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Bigger chat preview"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Block Meta AI chats"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Block screenshot & recording alerts"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Blur behind menus (Android 12+)"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Bold and italic text"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Change Photos picker package"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Chat bar buttons in + menu"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Clone install"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Custom & outlined tab icons"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Custom home header"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Custom launcher icon"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Custom new-message notification sound"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Customize message actions"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Disable disappearing messages swipe-up"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Enable chat heads & split screen"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Fix Photos picker button not opening"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Fix videos in chat heads"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Fix videos that won't send (xHE-AAC)"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"GmsCore support"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide AI sticker tools"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide AI unread summaries"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Add friend button"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Chat Moments"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Create story tile"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Customize button"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Facebook buttons & shortcuts"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Friend Requests"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Instants + button"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Mark as read action"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Notifications tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide People You May Know"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide People tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Recent Reels in Search"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Reels badge"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Stories tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Suggested in Search"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide View profile in empty chat"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide Your story when sharing"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide ad context banner"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide avatar stickers tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide business suggested replies"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide business typing suggestions"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide call buttons"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide chat menu items"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide chat promotions"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide chosen chats from list"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide delivery receipts"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide event promotions"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide games in calls"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide growth & notes upsell prompts"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide inbox ads"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide inbox promotions"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide inbox subtabs"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide joined community chats"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide messages with chosen words"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide new message button"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide pictures on Blocked list"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide profile menu items"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide read receipts"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide recent photo card"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide stories and notes tray"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide strangers in Search"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide tab badges"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide tab bar while scrolling"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide tab labels"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hide typing indicator"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Hold stories at the end"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Install beside Meta apps"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Invisible / dimmed buttons"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Jump to first message or date"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep & replay Quicksnap & View Once"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep a renamed copy working"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep chat pop-ups"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep emoji search on emoji"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep screen awake"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep taps in chat preview"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep the search bar"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Keep unsent messages"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Liquid glass floating tab bar"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Live captions on calls"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Mark as read button in chat"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Mark as read stays on this phone"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Mark chats read locally when opened"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Material You dynamic theme"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Message log"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Native floating tab bar"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Notify for restricted chats"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Offer View once in every chat"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Open links externally"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Open settings from logo & menu"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Open your gallery app"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Paste photo into composer"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Pin more chats locally"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Play sound in open chat"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Play video links in chat"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Preview chats on long press"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Put gallery picks in chat"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Put words above photo"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Quicksnap Select All recipients"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Quiet incoming calls"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Quiet mode"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Record calls"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Remove Meta AI"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Restore old emoji drawer"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Restore screens on re-signed builds"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Save Quicksnap & View Once media"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Save any story"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Save button for voice messages"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Save voice messages you play"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Scheduled messages"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Screen refresh rate"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Search saved messages offline"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Secure chat & hide in Recents"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"See-through floating tab bar"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Seen & deleted message markers"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Select all chats in multi-select"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Send Instants from gallery"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Send photos at original quality"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Send videos without re-encoding"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show 40-character recovery code"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show Instants tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show Menu tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show People tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show Remove contact"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show Settings tab"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Show pinned messages bar"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Skip passkey sign-in"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Slide chats in and out"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Smaller Stories & Notes row"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Special contacts tracker"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Spoof install source"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Spoof package version"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Square profile pictures"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop MQTT telemetry"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop Meta PhoneID sync"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop ad attribution uploads"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop ad impression & click events"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop analytics uploads"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop attention dwell tracking"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Stop nearby Wi-Fi & Bluetooth scans"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Swipe between bottom tabs"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Thin story rings"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Translucent blurred chat bars"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Typing indicator in chat list"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Unsend several messages"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Use phone camera app"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Use system emoji"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Use system or custom font"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Use your own chat sounds"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"View stories anonymously"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Write longer notes"
+],
+[
+"com.facebook.orca",
 "Mnhqngl",
 "Change Photos picker package"
 ],
@@ -25793,6 +26683,21 @@
 "com.flipkart.android",
 "Debakar",
 "Sort by number of ratings"
+],
+[
+"com.flipkart.android",
+"Saurabh825",
+"Block home page ads"
+],
+[
+"com.flipkart.android",
+"Saurabh825",
+"Block product page ads"
+],
+[
+"com.flipkart.android",
+"Saurabh825",
+"Block search result ads"
 ],
 [
 "com.floatcontrol",
@@ -26907,6 +27812,11 @@
 [
 "com.github.android",
 "Amfakh",
+"Add Find on page menu"
+],
+[
+"com.github.android",
+"Amfakh",
 "Add Preview menu to HTML files"
 ],
 [
@@ -26988,6 +27898,16 @@
 "com.github.android",
 "Amfakh",
 "Fold long code blocks"
+],
+[
+"com.github.android",
+"Amfakh",
+"Font size"
+],
+[
+"com.github.android",
+"Amfakh",
+"Font style"
 ],
 [
 "com.github.android",
@@ -28566,6 +29486,466 @@
 ],
 [
 "com.google.android.apps.maps",
+"KazeXor",
+"120 refresh rate"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Account sheet cleanup"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Add microG-RE support"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Add original microG support"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Allow Morphe YouTube Music mini player"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Allow offline maps over mobile data"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Always show map scale bar"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Android Auto options"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Android Auto template-only app"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Android Auto travel modes & crash guard"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Any media app"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Avoid Flock cameras"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"BYD EV battery & range on navigation card"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"BYD dead-reckoning motion sensors"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Better offline maps"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Biometric & PIN app lock"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Black theme"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Blue pin"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Brightness boost & night dimmer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Bypass Play Services checks"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Bypass in-app update prompts"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Change app name"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Change package name"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Change version code"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Clean shared Maps links"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Custom UI display density (DPI)"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Custom UI font scale"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Customization screen"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Device certification fix"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Disable Live Update notification"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Disable UI haptics toggle"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Disable surveys & shake feedback"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Disable video autoplay in places"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Ditto 3D navigation vehicle"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Double-back to exit"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"EV arrival battery icon"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Elevate right navigation buttons"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"ElevenLabs voice for navigation"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Expand short Maps links"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Find Hub people on Android Auto"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Flock cameras"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Follow playing media"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"GPX trip recorder & coordinate toolkit"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Hide Ask Maps & Gemini search promos"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Hide Live View AR button"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Hide ads and clutter"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Hide map watermark"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Hide screenshot share sheet"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Home and Work shortcuts"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Keep screen awake"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Label search suggestions"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Legacy icon"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Light map"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Live GPS speed & compass HUD"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Live mobile speed cameras (Blitzer.de)"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Location provider toggle"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Map region"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Media panel can be closed"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Native navigation for any Android Auto host"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Navigation TTS warmup & synthesized speech"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Navigation audio channel & BYD routing"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Navigation vehicle in all travel modes"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Offline saved places"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Open external map links"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Orientation lock & immersive mode"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Parking spot saver & timer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Picture-in-picture toggle"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Pok\u00e9mon GO auto-catcher stats"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Power saving mode"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Proxy"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Receive alerts from a third-party application"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Recents & screenshot privacy shield"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Rectangle shapes"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Remove permissions"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Remove sign-in prompts"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Remove telemetry"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Review counts in navigation search"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Scheduled auto night dimmer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Show all map icons while navigating"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Speed cameras"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Speeding chime"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Spoof Play Store installer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Trim account menu"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Trip computer & fuel/EV cost estimator"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Trust user certificates"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Unlock 3D buildings in navigation"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Unlock speed limits setting"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Unlock speed-cam full audio & alert options"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Use the system voice for navigation"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"VietMap Live, WYN & Waze Mod companion setup"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Virtual GPS & location privacy"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Zoom controls in navigation"
+],
+[
+"com.google.android.apps.maps",
 "Kennyric",
 "120 refresh rate"
 ],
@@ -29222,6 +30602,11 @@
 [
 "com.google.android.apps.photos",
 "Akash Sriram",
+"Auto-download AI models"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
 "Change to official package name"
 ],
 [
@@ -29238,6 +30623,11 @@
 "com.google.android.apps.photos",
 "Akash Sriram",
 "DCIM & backup control"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"DCIM & backup folder control"
 ],
 [
 "com.google.android.apps.photos",
@@ -29272,12 +30662,22 @@
 [
 "com.google.android.apps.photos",
 "Akash Sriram",
+"Floating tab bar"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
 "GmsCore support"
 ],
 [
 "com.google.android.apps.photos",
 "Akash Sriram",
 "Google One Bento Badge"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"Google Photos toolkit"
 ],
 [
 "com.google.android.apps.photos",
@@ -29302,12 +30702,37 @@
 [
 "com.google.android.apps.photos",
 "Akash Sriram",
+"Morphe settings"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
 "Official package name"
 ],
 [
 "com.google.android.apps.photos",
 "Akash Sriram",
+"Phenotype flag manager"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"Restore Made for You & creation downloads"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
 "Spoof features"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"Story fonts & Memory carousel"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"Timeline folder filter"
 ],
 [
 "com.google.android.apps.photos",
@@ -29852,7 +31277,22 @@
 [
 "com.google.android.apps.youtube.music",
 "Southstar21dev",
+"Hide Home shelves"
+],
+[
+"com.google.android.apps.youtube.music",
+"Southstar21dev",
+"Library tweaks"
+],
+[
+"com.google.android.apps.youtube.music",
+"Southstar21dev",
 "Liquid Glass navigation bar"
+],
+[
+"com.google.android.apps.youtube.music",
+"Southstar21dev",
+"List cover size"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -30362,6 +31802,26 @@
 [
 "com.google.android.googlequicksearchbox",
 "Ryuya0124 Gemini",
+"Gemini location fallback"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Resolve Gemini managed-profile error 900009"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Restore Gemini controls and media UI"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Restore Task conversations in Gemini history"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
 "Show Chat / Task switch"
 ],
 [
@@ -30463,6 +31923,11 @@
 "com.google.android.inputmethod.latin",
 "Gboard",
 "Dictionaries & Predictions"
+],
+[
+"com.google.android.inputmethod.latin",
+"Gboard",
+"Emoji Kitchen Browse"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -32682,6 +34147,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Install a Copy"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Key Mapper Watchdog"
 ],
 [
@@ -33397,6 +34867,11 @@
 [
 "com.google.android.youtube",
 "iAmGodKiller",
+"Sleep timer player button"
+],
+[
+"com.google.android.youtube",
+"iAmGodKiller",
 "Swap profile photo with Library icon"
 ],
 [
@@ -33821,6 +35296,56 @@
 ],
 [
 "com.graymatrix.did",
+"Brokenn",
+"Allow Screenshots"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Bypass Root Detection"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Disable Analytics"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Disable Forced Update"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Enable Background Play"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Enable HEVC & 4K"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Extend Free Preview"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Force HDR10"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Remove Ads"
+],
+[
+"com.graymatrix.did",
+"Brokenn",
+"Remove Player Logo"
+],
+[
+"com.graymatrix.did",
 "Sudeepcapri",
 "Disable CleverTap"
 ],
@@ -33898,6 +35423,26 @@
 "com.grinch.rivo4",
 "MobilKincst\u00e1r",
 "Unlock Pro"
+],
+[
+"com.grindrapp.android",
+"FyfixCOM FYFIX",
+"Grindr Disable Ads"
+],
+[
+"com.grindrapp.android",
+"FyfixCOM FYFIX",
+"Grindr Disable Tracking"
+],
+[
+"com.grindrapp.android",
+"FyfixCOM FYFIX",
+"Grindr License Check"
+],
+[
+"com.grindrapp.android",
+"FyfixCOM FYFIX",
+"Grindr Reduce Tracking (manifest opt-outs)"
 ],
 [
 "com.groundspeak.geocaching.intro",
@@ -34552,6 +36097,21 @@
 [
 "com.hidive.android",
 "FyfixCOM HIDIVE",
+"Auto-skip intro & credits"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Block trackers in the app bundle"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Custom seek interval"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
 "Disable Braze marketing"
 ],
 [
@@ -34577,7 +36137,27 @@
 [
 "com.hidive.android",
 "FyfixCOM HIDIVE",
+"Disable rate app dialog"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
 "Disable video ads"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Enable nerd stats"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"More playback speeds"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Remove 'Watch from start' prompt"
 ],
 [
 "com.hihonor.android.launcher",
@@ -37147,6 +38727,11 @@
 [
 "com.instagram.android",
 "Southstar21dev",
+"Community"
+],
+[
+"com.instagram.android",
+"Southstar21dev",
 "Community themes"
 ],
 [
@@ -37173,6 +38758,11 @@
 "com.instagram.android",
 "Southstar21dev",
 "Liquid Glass navigation bar"
+],
+[
+"com.instagram.android",
+"Southstar21dev",
+"Mascot"
 ],
 [
 "com.instagram.android",
@@ -37812,6 +39402,11 @@
 [
 "com.instagram.barcelona",
 "HushThreads",
+"Floating tab bar"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
 "Full size profile pictures"
 ],
 [
@@ -37827,12 +39422,27 @@
 [
 "com.instagram.barcelona",
 "HushThreads",
+"Hide interest prompts"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
 "Hide post buttons"
 ],
 [
 "com.instagram.barcelona",
 "HushThreads",
 "Hide suggested users"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Hide the Activity badge"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Hide the Create group button"
 ],
 [
 "com.instagram.barcelona",
@@ -39002,6 +40612,11 @@
 [
 "com.kawanlama.smartklic",
 "Amfakh",
+"Hide Nearby Devices popup"
+],
+[
+"com.kawanlama.smartklic",
+"Amfakh",
 "Hide background image"
 ],
 [
@@ -39528,6 +41143,16 @@
 "com.kick.mobile",
 "Simon (Android TV)",
 "Simon's Patch Settings"
+],
+[
+"com.killapps.closeapps.closerunningapps",
+"Delroy09",
+"Dark mode & Material You"
+],
+[
+"com.killapps.closeapps.closerunningapps",
+"Delroy09",
+"Strip all ads"
 ],
 [
 "com.kiloo.subwaysurf",
@@ -42231,6 +43856,576 @@
 ],
 [
 "com.locket.Locket",
+"KazeXor",
+"3D LUT (.cube) cinema color grading"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"AMOLED black & custom backdrop theme"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Account export & copy link"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Always show camera zoom button"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Always show email sign-in"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Always-on flash (hold icon)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Anti-unsend (keep retracted messages)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"App & chat biometric lock"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"App icon studio (35 icons)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Auto-save sent moments"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Bluetooth headset shutter & shake gestures"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Bulk save moments"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Bypass Play Integrity for username search"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Bypass SSL pinning"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Bypass forced updates"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Bypass remaining reCAPTCHA gates"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Camera brightness boost"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Camera grid overlay"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Camera orientation rotation"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Camera roll home preview"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Camera zoom quick picker bar"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Cap camera photo resolution"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Chat conversation export"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Chat ghost mode"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Custom Gold theme & accent color"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Custom quick reactions"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Default back camera"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Default start tab"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Disable Play Store auto-updates"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Disable haptic feedback"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Disable tracking and analytics"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Doodle & privacy mosaic blur studio"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Dual-Camera PiP mode (BeReal style)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Exact timestamps"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Extended zoom tap stops"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Extra caption presets"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Faster camera shutter"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Faster photo fallback"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Fix Weather & Location overlays"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Fix reactions in History"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"FlashList fast gallery"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Force crisp JPEG uploads"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Force-silent shutter"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Frosted background blur"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Full-res avatar viewer & save"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Ghost mode"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Global custom app font"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Granular caption overlay filters"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Hide History friend suggestions"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Hide Locket in Recents"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Hide Rollcall banners"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Hide upgrade and invite prompts"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"High refresh rate (120Hz)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"High-quality media"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Instagram & TikTok Story Card Studio"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Interactive Poll, Streak & Zodiac captions"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Keep deleted Lockets"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Keep screen awake"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Live camera filters (iOS & Film)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Local drafts vault"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Local friend feed mute"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Locket Gold ring & badge"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Locket Wrapped & activity analytics"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Long-press copy captions"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Lossless square video passthrough"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Memories calendar, Favorites & Streak Guard"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Microphone toggle"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Minimalist home-screen widget"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Monthly Rewind 24/7"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Night Low-Light Boost & optical pro controls"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"No-Crop gallery blur fit & Polaroid"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Notification privacy shield"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Per-friend notification mute"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Prevent double shutter firing"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Privacy EXIF & GPS scrubber"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Pro exposure (EV), focus ring & dual-lens filters"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Pro-Mist glow, Leica frames & Photobooth studio"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Quick Settings tile & launcher shortcuts"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Quick caption templates & snippets studio"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Real EXIF camera metadata & signature"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Remote Config explorer"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Remove ads"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Remove share watermarks"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Retro film date stamp"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Save & share any moment"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Screenshot & recording privacy"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Selfie screen-flash boost"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Show usernames in friend lists"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Smooth camera UI render"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Spoof Firebase signing certificate"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Streak & nudge silencer"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unlimited captions"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unlock Catch Up deck"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unlock Gold"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unlock Groups chat, creation & Rollcall"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unlock QR code & scanner"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unlock all caption overlays"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unmirror front camera"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Unsend & delete"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Upload size debug"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Upload videos from camera roll"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"VIP friends incoming auto-save"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"VIP home widget, slideshow & frames"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Video GPU filters, date stamp & no-crop"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Video autoplay & data saver"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Vietnamese viral caption pack"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Virtual horizon level & live sensor HUD"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Volume zoom & self-timer"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Weather & location overlay spoofer"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Widget refresh control"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"iOS-smooth History & archive boost"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"AMOLED black & custom backdrop theme"
+],
+[
+"com.locket.Locket",
 "RyuuseiAkira Locket",
 "Account export & copy link"
 ],
@@ -42252,6 +44447,11 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Auto-save sent moments"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Bulk save moments"
 ],
 [
@@ -42262,7 +44462,32 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Bypass remaining reCAPTCHA gates"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Camera brightness boost"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Camera grid overlay"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Camera orientation rotation"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Camera roll home preview"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Cap camera photo resolution"
 ],
 [
 "com.locket.Locket",
@@ -42273,6 +44498,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Chat ghost mode"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Custom font"
 ],
 [
 "com.locket.Locket",
@@ -42317,7 +44547,27 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Faster photo fallback"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Fix Weather & Location overlays"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Fix reactions in History"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"FlashList fast gallery"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Force crisp JPEG uploads"
 ],
 [
 "com.locket.Locket",
@@ -42347,12 +44597,52 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Gold colour"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Hide History friend suggestions"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Hide Locket in Recents"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Hide Rollcall banners"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Hide upgrade and invite prompts"
 ],
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"High refresh rate (120Hz)"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "High-quality media"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Keep deleted Lockets"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Keep holiday captions"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Keep screen awake"
 ],
 [
 "com.locket.Locket",
@@ -42367,6 +44657,11 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Locket Wrapped & activity analytics"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Long-press copy captions"
 ],
 [
@@ -42377,12 +44672,47 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Microphone toggle"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Minimalist home-screen widget"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Monthly Rewind 24/7"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Music caption"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"No-Crop photos & videos"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Notification privacy shield"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Per-friend notification mute"
 ],
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Prevent double shutter firing"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Pro exposure (EV) & focus ring"
 ],
 [
 "com.locket.Locket",
@@ -42418,6 +44748,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Settings menu"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Show usernames in friend lists"
 ],
 [
 "com.locket.Locket",
@@ -42482,12 +44817,22 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Weather & location overlay spoofer"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Widget refresh control"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
 "Avoid duplicate camera capture"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Bypass Play Integrity for username search"
 ],
 [
 "com.locket.Locket",
@@ -42502,7 +44847,22 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Camera zoom picker"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Cap camera photo resolution"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Custom font"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Default quick reaction"
 ],
 [
 "com.locket.Locket",
@@ -42547,6 +44907,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Force-silent shutter"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Ghost mode for Lockets"
 ],
 [
@@ -42557,12 +44922,42 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Gold colour"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Keep Gold badge toggle state local"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Keep deleted Lockets"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Keep holiday captions"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Keep unsent messages"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Microphone toggle"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Mirror front camera"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Music caption"
 ],
 [
 "com.locket.Locket",
@@ -42588,6 +44983,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Screenshot privacy"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Show email login"
 ],
 [
 "com.locket.Locket",
@@ -42622,6 +45022,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Unmute video playback"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Unsend any message"
 ],
 [
@@ -42633,6 +45038,26 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Upload videos from camera roll"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Widget refresh interval"
+],
+[
+"com.lonelycatgames.Xplore",
+"FyfixCOM FYFIX",
+"GmsCore support"
+],
+[
+"com.lonelycatgames.Xplore",
+"FyfixCOM FYFIX",
+"Unlock premium"
+],
+[
+"com.lonelycatgames.Xplore",
+"FyfixCOM FYFIX",
+"X-plore Reduce Tracking (manifest opt-outs)"
 ],
 [
 "com.lonelycatgames.Xplore",
@@ -44008,6 +46433,21 @@
 "com.min.car",
 "Viktormax3",
 "Carmin: All-in-One Patch"
+],
+[
+"com.miniclip.eightballpool",
+"FyfixCOM FYFIX",
+"8 Ball Pool Disable Ads"
+],
+[
+"com.miniclip.eightballpool",
+"FyfixCOM FYFIX",
+"8 Ball Pool Disable Attribution"
+],
+[
+"com.miniclip.eightballpool",
+"FyfixCOM FYFIX",
+"8 Ball Pool Reduce Tracking (manifest opt-outs)"
 ],
 [
 "com.miniclip.plagueinc",
@@ -45542,6 +47982,11 @@
 [
 "com.nekki.shadowfight",
 "byehi98",
+"Skip Google Play sign-in"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
 "Unlimited Coins"
 ],
 [
@@ -45678,6 +48123,286 @@
 "com.netease.cloudmusic",
 "Sas-News",
 "\u65e5\u672c\u8a9e\u5316 (Japanese UI)"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"AMOLED dark theme"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Allow UI screenshots"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"App refresh rate (60Hz / 90Hz / 120Hz)"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Audio volume boost (Loudness Enhancer)"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Auto-select profile"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Auto-skip intros & recaps"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Block UMA promo & upsell popups"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Block promo notifications & permission nags"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Block telemetry & analytics"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Bypass SSL pinning"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Bypass forced update"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Bypass tamper protection"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Cinema night filter, Extra-Dim & OLED Blackout"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Custom double-tap seek step"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Custom hold-to-speedup rate"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Custom player controls auto-hide timeout"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Custom player orientation lock"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Custom subtitle styling"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Declutter Home feed rows"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Default audio & subtitle language"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Default fill-screen video zoom"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Disable Play Store auto-updates"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Disable Post-Play credit shrink"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Disable Smart Downloads & Downloads For You"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Disable autoplay"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Disable haptic feedback"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Disable pause timeout"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Enable split-screen multi-window"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Expanded & persistent playback speed"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hidden categories & Surprise Me"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hide Play Store rating prompts"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hide content advisory & rating badge"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hide device identifiers & VPN"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hide games rows"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hide pause ads"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Hide player overlay buttons"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Keep playing in background"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Keep screen awake & Sleep timer"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Keep screen brightness"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Mute browse & feed trailers"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Offline download & surround tweaks"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Per-app SOCKS5 / HTTP proxy"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Picture-in-Picture always on"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Player A-B Loop & Quick Toolbox"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Remove bottom navigation tabs"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Remove cellular bitrate cap"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Respect rotation lock"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Sanitize sharing links"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Skip \"Are you still watching?\" prompt"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Skip startup splash & Tudum sound"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Skip video ads"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Swipe brightness & volume gestures"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Unlock AV1 / HDR10 / Dolby Vision"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Unlock catalog languages"
 ],
 [
 "com.netflix.mediaclient",
@@ -48626,6 +51351,21 @@
 ],
 [
 "com.pengyou.cloneapp",
+"FyfixCOM FYFIX",
+"Disable tracking"
+],
+[
+"com.pengyou.cloneapp",
+"FyfixCOM FYFIX",
+"Fix Manage Google account"
+],
+[
+"com.pengyou.cloneapp",
+"FyfixCOM FYFIX",
+"Unlock premium"
+],
+[
+"com.pengyou.cloneapp",
 "Hxreborn",
 "Disable tracking"
 ],
@@ -49748,6 +52488,11 @@
 "com.piyush.pie",
 "AsrOfficialDev",
 "Sensu Pro"
+],
+[
+"com.playakor.clashofcolor",
+"AJcubes",
+"Unlimited Buying in Color Clash"
 ],
 [
 "com.playdigious.slimerancher",
@@ -52002,6 +54747,11 @@
 [
 "com.rockstargames.gtasa",
 "RAZORRZR0",
+"Add CLEO script support"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
 "Add PS2 graphics"
 ],
 [
@@ -53586,8 +56336,18 @@
 ],
 [
 "com.samsung.android.app.galaxyraw",
+"Foxxo",
+"Unlock 200 MP and high resolution"
+],
+[
+"com.samsung.android.app.galaxyraw",
 "ShortEnigma0",
 "Disable post-processing"
+],
+[
+"com.samsung.android.app.galaxyraw",
+"ShortEnigma0",
+"Enable Astro portrait"
 ],
 [
 "com.samsung.android.app.galaxyraw",
@@ -56013,6 +58773,291 @@
 "com.soundcloud.android",
 "JohnInNL",
 "Ignore device limit"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"120Hz Smooth UI & Top Fans"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"A-B Loop"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"AMOLED true black dark theme"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Auto-pause on headset disconnect"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Auto-skip 30s preview tracks"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Battery optimization (polling & Wi-Fi lock)"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Block MoEngage promos & upsell banners"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Change package name"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Clean shared tracking URLs"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Compact 2\u00d72 square player widget"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Curated dark theme palettes"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Custom waveform accent color"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Customize bottom bar & start tab"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Disable OneTrust consent popup"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Disable screenshot share sheet"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Dynamic cover-tinted widget heart"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Fix 'Play next' queue order"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Fix 'Your likes' widget covers"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Fix Android 14+ background playback"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Fix Android 8\u201310 edge-to-edge overlap"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Fix notification cover artwork"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide Cast button"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide Message / Inbox icon"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide Play Services missing dialog"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide duplicate recommendations"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide library import banner"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide pop-up player comments"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide promoted items in Feed"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide reposts in Feed"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Home & Up Next in Android Auto"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Keep screen awake & Night dimmer"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Liquid Glass tab bar & mini-player"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Local listening statistics"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Lower minimum Android version"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Material You dynamic theme"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Multi-account switcher & sign-in fix"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Notification pacing & Play Mode control"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Play along with other apps"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Playback speed & pitch"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Remove Phone State permission"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Search Liked Tracks by Lyrics"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Shake to skip / play-pause"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Skip extended silence"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Sleep timer in track menu"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Smart telemetry blocker"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Smooth track crossfade"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Software EQ & Audio Studio"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"SoundCloud Go+ & Ad/Upsell Controls"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Stop idle Discover animations"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Stream cache control"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Streaming quality & Go+ info badge"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Swipe left in Up Next to Play Next"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Synced Lyrics (LRCLIB) & real track metadata"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Vietnamese language & UI labels"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Whole square cover in player"
 ],
 [
 "com.soundcloud.android",
@@ -61907,6 +64952,11 @@
 [
 "com.tradingview.tradingviewapp",
 "Hxreborn",
+"Hide watchlist bar"
+],
+[
+"com.tradingview.tradingviewapp",
+"Hxreborn",
 "Skip chart tour"
 ],
 [
@@ -63917,6 +66967,11 @@
 [
 "com.twitter.android",
 "Piko",
+"NewX: Client-side bookmark folders"
+],
+[
+"com.twitter.android",
+"Piko",
 "NewX: Clone"
 ],
 [
@@ -64023,6 +67078,11 @@
 "com.twitter.android",
 "Piko",
 "NewX: Hide Spaces bar"
+],
+[
+"com.twitter.android",
+"Piko",
+"NewX: Hide Videos for you"
 ],
 [
 "com.twitter.android",
@@ -69560,6 +72620,31 @@
 "Unlock premium"
 ],
 [
+"com.wynauto.wyn",
+"ShindouAris",
+"Add microG-RE support for WYN"
+],
+[
+"com.wynauto.wyn",
+"ShindouAris",
+"Add original microG support for WYN"
+],
+[
+"com.wynauto.wyn",
+"ShindouAris",
+"WYN Allow Mock GPS"
+],
+[
+"com.wynauto.wyn",
+"ShindouAris",
+"WYN No Ads"
+],
+[
+"com.wynauto.wyn",
+"ShindouAris",
+"WYN Share Alerts"
+],
+[
 "com.x8bit.bitwarden",
 "Aayy-Dev",
 "No screen lock passkey"
@@ -70387,6 +73472,11 @@
 [
 "com.youneedabudget.ynab.app.market",
 "Ysosrsss",
+"Notification profiles"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
 "Payee search: any word and no accents"
 ],
 [
@@ -70413,6 +73503,21 @@
 "com.youneedabudget.ynab.app.market",
 "Ysosrsss",
 "Sync: Koofr, WebDAV and Syncthing folder"
+],
+[
+"com.yoyo.snake.rush",
+"FyfixCOM FYFIX",
+"Unlock VPhoneOS VIP"
+],
+[
+"com.yoyo.snake.rush",
+"FyfixCOM FYFIX",
+"VPhoneOS Disable Ads"
+],
+[
+"com.yoyo.snake.rush",
+"FyfixCOM FYFIX",
+"VPhoneOS Reduce Tracking (manifest opt-outs)"
 ],
 [
 "com.ytheekshana.apkextractor",
@@ -72763,6 +75868,586 @@
 "com.zing.zalo",
 "ElectroHeavenVN",
 "Integrate ZaloXposed"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"AMOLED dark theme"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Auto-hide keyboard on scroll"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Biometric app lock"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Block Zalo tracking endpoints"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Block background trackers"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Block rating prompts"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Boost call volume"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Bug log"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Bypass Drive Contacts permission"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Bypass conversation protection"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Call recording"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Change Photos picker package"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Change app name"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Chat File Keeper"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Chat avatar comet"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Chat heads instead of Android bubbles"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Chat reaction picker"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Chat screen glass"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Clean Global Search"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Clean chat list"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Clone package"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Configurable backup interval"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Confirm before call"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Confirm before sending stickers"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Conversation glass menu"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom accent color"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom app font scale"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom app icon"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom chat text color"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom chat wallpaper"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom disappearing TTL"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom font"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Custom sounds"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Customize navigation tabs"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable Timeline precache and reload"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable Timeline video autoplay"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable animated sticker autoplay"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable auto-share profile updates"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable built-in DoH"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable chat effects"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable sponsored and offline ads"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Disable telemetry & Ad ID"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Drive backup via microG"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Enable E2EE everywhere"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Enable group nicknames"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Enable stranger notifications"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Enhance video calls"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Exact message timestamps"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Expand multi-select limit"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Filter promo notifications"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Fix video call volume"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Force high refresh rate"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Force highest video quality"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Birthday hub"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Business Box in Messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Discovery red dots"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Media Box in Messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide OA accounts in Messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Stories bar"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Timeline ZVideo tab"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Zalo Video ads"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide Zalo update prompts"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide ads in Messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide call ended toast"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide chat list call button"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide chat tooltips"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide delivery receipts"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide feed ads"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide friend suggestions in Messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide preview in Recents"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide read receipts"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide sticker suggestions"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide story views"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide text typing"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide video section in Timeline"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide zCloud prompts"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hide zStyle and zBusiness"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"High-quality voice messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Hold stories at end"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Inbox filter chips"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Instant delete effect"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Keep disappearing messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Keep expired media accessible"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Keep recalled messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Keep screen on in chat"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Liquid glass navigation bar"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Mark as read from notifications"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Message input lines"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Message shield"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Minimal top bar"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Mute @All notifications"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Native signature fix"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Notification burst cooldown"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Notification history"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Notification privacy shield"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Notification rules"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"One-tap Ghost Mode"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Open links in external browser"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Passcode relock grace"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Quick rename in chat header"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Reaction controls"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Read-only chats"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Remove media backup age limit"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Restore Dev Tools menu"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Restore Google Drive backup"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Restore profile music"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Rich text formatting"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Save media"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Search recent contacts grid"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Selectable partial text copy"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Send photos in original quality"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Share hidden sticker packs"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Unlimited quick messages"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Unlock My Cloud hide and pinning"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Unlock chat labels"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"View online status privately"
 ],
 [
 "com.zing.zalo",
@@ -78810,6 +82495,11 @@
 "True black dark theme"
 ],
 [
+"jp.nicovideo.android",
+"AioiLight",
+"Use dynamic color accent"
+],
+[
 "jp.or.nhk.nhkworld.tv",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
@@ -78828,6 +82518,71 @@
 "jp.or.nhk.nhkworld.tv",
 "Semicoloncolonel Mobile",
 "Skip cookie settings"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Allow dGuide cooperation"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Allow screenshots"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Block PIXELA transmissions"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Clarify setting descriptions"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Disable reservation background services"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Disable web browser"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Enable debug displays"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Enable file logging"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Ignore external display"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Relax shutdown limits"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Relax while-watching restrictions"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Retain original signature"
+],
+[
+"jp.pixela.px02.stationtv.localtuner.full.app",
+"SyameimaruKoa",
+"Shorten reception refresh"
 ],
 [
 "jp.pxv.android",
@@ -79103,6 +82858,301 @@
 "mark.via.gp",
 "Heval",
 "Disable telemetry"
+],
+[
+"md.obsidian",
+"AWTMODS",
+"Disable mobile feedback banner"
+],
+[
+"md.obsidian",
+"AWTMODS",
+"Unlock Catalyst tier"
+],
+[
+"md.obsidian",
+"AWTMODS",
+"Unlock commercial license"
+],
+[
+"md.obsidian",
+"PatchLab",
+"AI assistant panel"
+],
+[
+"md.obsidian",
+"PatchLab",
+"AI auto-linking"
+],
+[
+"md.obsidian",
+"PatchLab",
+"AI document extraction"
+],
+[
+"md.obsidian",
+"PatchLab",
+"AI voice transcription"
+],
+[
+"md.obsidian",
+"PatchLab",
+"AI workflow builder"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Advanced OCR"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Advanced WebView controls"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Advanced backup manager"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Advanced mobile layout"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Advanced plugin manager"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Advanced plugin permissions"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Android intent automation"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Background sync engine"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Biometric vault lock"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Custom AI endpoint \u2014 PatchLab AI Gateway"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Custom AMOLED theme"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Custom navigation bar"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Custom sync provider"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Custom vault location"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Encrypted cloud backup"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Encrypted local vault"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Enhanced share menu"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Extended quick settings"
+],
+[
+"md.obsidian",
+"PatchLab",
+"External display mode"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Floating quick note"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Floating vault windows"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Force tablet layout"
+],
+[
+"md.obsidian",
+"PatchLab",
+"GitHub vault sync"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Google Drive sync"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Hide commercial promotions"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Live activities"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Local AI support"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Local REST API"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Local version history"
+],
+[
+"md.obsidian",
+"PatchLab",
+"MCP client integration"
+],
+[
+"md.obsidian",
+"PatchLab",
+"MCP vault server"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Multi-instance support"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Obsidian agent"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Offline web clipper"
+],
+[
+"md.obsidian",
+"PatchLab",
+"OneDrive sync"
+],
+[
+"md.obsidian",
+"PatchLab",
+"PatchLab Obsidian core"
+],
+[
+"md.obsidian",
+"PatchLab",
+"PatchLab settings"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Peer-to-peer sync"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Plugin performance monitor"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Private vault mode"
+],
+[
+"md.obsidian",
+"PatchLab",
+"S3 storage sync"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Self-hosted publish"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Self-hosted sync"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Semantic vault search"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Smart attachment manager"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Smart conflict resolution"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Startup optimizer"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Universal capture"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Vault RAG engine"
+],
+[
+"md.obsidian",
+"PatchLab",
+"Vault health monitor"
+],
+[
+"md.obsidian",
+"PatchLab",
+"WebDAV sync"
 ],
 [
 "me.aap.fermatamod.dear.google.why.bingo2.rec",
@@ -80436,6 +84486,21 @@
 ],
 [
 "net.zedge.android",
+"FyfixCOM FYFIX",
+"Zedge Disable Ads"
+],
+[
+"net.zedge.android",
+"FyfixCOM FYFIX",
+"Zedge License Check"
+],
+[
+"net.zedge.android",
+"FyfixCOM FYFIX",
+"Zedge Reduce Tracking (manifest opt-outs)"
+],
+[
+"net.zedge.android",
 "Heval",
 "Disable ads"
 ],
@@ -81757,6 +85822,21 @@
 [
 "org.kustom.widget",
 "FyfixCOM FYFIX",
+"KWGT Disable Ads"
+],
+[
+"org.kustom.widget",
+"FyfixCOM FYFIX",
+"KWGT License Check"
+],
+[
+"org.kustom.widget",
+"FyfixCOM FYFIX",
+"KWGT Reduce Tracking (manifest opt-outs)"
+],
+[
+"org.kustom.widget",
+"FyfixCOM FYFIX",
 "Unlock Pro"
 ],
 [
@@ -82383,6 +86463,11 @@
 "org.swiftapps.swiftbackup",
 "byehi98",
 "Swift Backup Tamper Protection"
+],
+[
+"org.swiftapps.swiftbackup",
+"byehi98",
+"Swift Backup Unencrypted Backups"
 ],
 [
 "org.swiftapps.swiftbackup",
@@ -83962,6 +88047,156 @@
 [
 "org.telegram.plus",
 "Gomelbelarus",
+"\u0423\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u043c\u0443\u0441\u043e\u0440\u043d\u044b\u0445 \u0444\u0430\u0439\u043b\u043e\u0432"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"01 Signature Killer"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"02 Anti-delete"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"03 Anti-disappearing media"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"04 Anti-screenshot"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"05 App name Telegram"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"06 Bypass channel restrictions"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"07 Bypass content restrictions"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"08 Clean AndroidManifest"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"09 Clean resources"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"1 Signature Killer"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"10 Compress graphics"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"11 Remove VideoAds"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"12 Remove ads"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"13 Replace resources"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"14 Ukrainian to Russian language"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"15 Premium (local)"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Anti-delete"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Anti-disappearing media"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Anti-screenshot notification"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"App name Telegram"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Bypass channel restrictions"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Bypass content restrictions"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Clean AndroidManifest"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Compress graphics"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Download speed boost"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Premium (local)"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Remove ads"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Replace resources"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"Ukrainian to Russian language"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "\u0423\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u043c\u0443\u0441\u043e\u0440\u043d\u044b\u0445 \u0444\u0430\u0439\u043b\u043e\u0432"
 ],
 [
@@ -86785,6 +91020,51 @@
 "Unlock Premium Features"
 ],
 [
+"ru.zen.android",
+"Gomelbelarus Zen",
+"AntiSplash"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Clean"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Disable analytics"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Draeable clean"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Hide paid subscriptions"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Remove VideoADS"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Remove ads"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Remove advertising ID permission"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"Ultra zip"
+],
+[
 "run.openbot.mobile",
 "Zimza1abim",
 "OpenBot custom font"
@@ -88657,6 +92937,11 @@
 [
 "tv.twitch.android.app",
 "ViolaTV",
+"Appearance"
+],
+[
+"tv.twitch.android.app",
+"ViolaTV",
 "Block ads"
 ],
 [
@@ -89313,6 +93598,21 @@
 "works.jubilee.timetree",
 "Rico957",
 "Remove splash/open ads"
+],
+[
+"wp.wattpad",
+"FyfixCOM FYFIX",
+"GmsCore support"
+],
+[
+"wp.wattpad",
+"FyfixCOM FYFIX",
+"Hide ads"
+],
+[
+"wp.wattpad",
+"FyfixCOM FYFIX",
+"Unlock premium"
 ],
 [
 "wp.wattpad",
