@@ -5105,6 +5105,11 @@
 "Receive alerts from a third-party application"
 ],
 [
+"app.vinztech.trackit",
+"FyfixCOM FYFIX",
+"TrackIt Premium"
+],
+[
 "app.wuplay.android",
 "JohnInNL",
 "Add Gearslip car interface"
@@ -5223,6 +5228,16 @@
 "audioeditor.musiceditor.soundeditor.songeditor",
 "MightyMich",
 "Unlock Premium Features"
+],
+[
+"autoclicker.clicker.autoclickerapp.autoclickerforgames",
+"Rimixyz",
+"Disable integrity check"
+],
+[
+"autoclicker.clicker.autoclickerapp.autoclickerforgames",
+"Rimixyz",
+"Remove Ads"
 ],
 [
 "bbc.iplayer.android",
@@ -6141,6 +6156,16 @@
 ],
 [
 "ch.protonvpn.android",
+"FyfixCOM FYFIX",
+"Disable telemetry"
+],
+[
+"ch.protonvpn.android",
+"FyfixCOM FYFIX",
+"Proton VPN Premium"
+],
+[
+"ch.protonvpn.android",
 "Hoodles",
 "Remove delay"
 ],
@@ -6282,6 +6307,11 @@
 [
 "ch.protonvpn.android",
 "Sqzass",
+"Enable guest mode"
+],
+[
+"ch.protonvpn.android",
+"Sqzass",
 "Hide Upgrade Promotions"
 ],
 [
@@ -6398,6 +6428,11 @@
 "ch.protonvpn.android.reproducible",
 "Sqzass",
 "Disable Telemetry"
+],
+[
+"ch.protonvpn.android.reproducible",
+"Sqzass",
+"Enable guest mode"
 ],
 [
 "ch.protonvpn.android.reproducible",
@@ -6673,6 +6708,11 @@
 "co.beeline",
 "Spooky",
 "Disable Beeline telemetry"
+],
+[
+"co.bizom.apps",
+"Universal Custom",
+"Bizom Next: bypass device checks"
 ],
 [
 "co.feeld",
@@ -7078,6 +7118,11 @@
 "com.Slack",
 "HagiaHaya",
 "Standard Markdown"
+],
+[
+"com.Slack",
+"HuddleFM",
+"HuddleFM"
 ],
 [
 "com.Splitwise.SplitwiseMobile",
@@ -8213,6 +8258,16 @@
 "com.alltrails.alltrails",
 "Hoodles",
 "Enable Peak membership"
+],
+[
+"com.aloha.browser",
+"FyfixCOM FYFIX",
+"Aloha Disable Tracking"
+],
+[
+"com.aloha.browser",
+"FyfixCOM FYFIX",
+"Aloha Reduce Tracking (manifest opt-outs)"
 ],
 [
 "com.alokmandavgane.hinducalendar",
@@ -9825,6 +9880,11 @@
 "NoBrokerHood: Stop promotional browser launches from notifications"
 ],
 [
+"com.app.swellnet",
+"Frednickler",
+"Unlock Premium"
+],
+[
 "com.appgenix.bizcal",
 "Heval",
 "Disable ads"
@@ -10485,6 +10545,11 @@
 "Unlock Pro"
 ],
 [
+"com.arlosoft.macrodroid",
+"FyfixCOM FYFIX",
+"MacroDroid Premium"
+],
+[
 "com.artingames.opheliasparadise",
 "byehi98",
 "Bypass PairIP license check"
@@ -10888,6 +10953,16 @@
 "com.att.myWireless",
 "Semicoloncolonel Mobile",
 "Hide rating prompt"
+],
+[
+"com.audible.application",
+"FyfixCOM FYFIX",
+"Hide membership upselling"
+],
+[
+"com.audible.application",
+"FyfixCOM FYFIX",
+"Open Library on launch"
 ],
 [
 "com.audiobookshelf.app",
@@ -13640,6 +13715,11 @@
 "Unlock Premium"
 ],
 [
+"com.bytesong.missionalarm",
+"FyfixCOM FYFIX",
+"Unlock Premium"
+],
+[
 "com.c10kforpink",
 "CallMeBeyonder",
 "Unlock Premium"
@@ -14190,6 +14270,11 @@
 "Skip ads"
 ],
 [
+"com.celestron.skybox",
+"FyfixCOM FYFIX",
+"StarSense Unlock"
+],
+[
 "com.channel4.ondemand",
 "Henr1klmb",
 "Disable ads"
@@ -14218,6 +14303,26 @@
 "com.channelnewsasia",
 "Semicoloncolonel Mobile",
 "Skip ads"
+],
+[
+"com.checkitt",
+"FyfixCOM FYFIX",
+"Disable tracking"
+],
+[
+"com.checkitt",
+"FyfixCOM FYFIX",
+"Remove article ads"
+],
+[
+"com.checkitt",
+"FyfixCOM FYFIX",
+"Remove promotions"
+],
+[
+"com.checkitt",
+"FyfixCOM FYFIX",
+"Unlock premium"
 ],
 [
 "com.checkitt",
@@ -15560,6 +15665,31 @@
 "Remove telemetry"
 ],
 [
+"com.colgate.hum",
+"Hfbauman",
+"Change package name"
+],
+[
+"com.colgate.hum",
+"Hfbauman",
+"Custom branding"
+],
+[
+"com.colgate.hum",
+"Hfbauman",
+"Disable app retirement"
+],
+[
+"com.colgate.hum",
+"Hfbauman",
+"Local database backup & restore"
+],
+[
+"com.colgate.hum",
+"Hfbauman",
+"Offline backend fallback"
+],
+[
 "com.coloros.compass2",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
@@ -15647,6 +15777,66 @@
 [
 "com.community.mbox.tv",
 "Hxreborn",
+"Unlock premium"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Block remote config"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Disable update prompts"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Hide BuzzBox"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Hide Midnight tab"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Hide permanent notification"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Hide premium offers"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Hide shopping"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Reduce background activity"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Remove ads"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Remove telemetry"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
+"Save downloads to phone"
+],
+[
+"com.community.oneroom",
+"FyfixCOM FYFIX",
 "Unlock premium"
 ],
 [
@@ -15847,6 +16037,16 @@
 [
 "com.cricbuzz.android",
 "AJcubes",
+"Cricbuzz Premium"
+],
+[
+"com.cricbuzz.android",
+"FyfixCOM FYFIX",
+"Cricbuzz Disable Ads"
+],
+[
+"com.cricbuzz.android",
+"FyfixCOM FYFIX",
 "Cricbuzz Premium"
 ],
 [
@@ -16253,6 +16453,11 @@
 "com.crypter.cryptocyrrency",
 "JoFSlash",
 "Hide ads"
+],
+[
+"com.cv.docscanner",
+"FyfixCOM FYFIX",
+"Doc Scanner Premium"
 ],
 [
 "com.cv.docscanner",
@@ -17158,6 +17363,11 @@
 "com.depthware.lwp.diffuse.v2",
 "Rathmerdominik",
 "Fix media notification detection"
+],
+[
+"com.despdev.quitzilla",
+"FyfixCOM FYFIX",
+"Unlock premium"
 ],
 [
 "com.despdev.quitzilla",
@@ -18133,6 +18343,961 @@
 "com.discord",
 "ClmentCch",
 "Richyss Bridge"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Account & server creation dates"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Account switcher"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Alert when you're removed"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Alone in call alert"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Always expand profile bios"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Always open links externally"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Always trust links and files"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Anonymous file names"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Auto-mute / deafen on voice join"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Auto-mute new servers"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Auto-spoiler media uploads"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Avatars in the typing bar"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Banners in Do Not Disturb"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Bring back Tenor GIFs"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Browse & save server emojis"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Bulk delete messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Bypass NSFW and spoiler gates"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Bypass client slowmode lock"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Call connect & join vibration"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Capitalize first letter"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Caps lock guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Check before sending"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Clean channel names"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Clean chat input buttons"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Clean tracking links"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Clone emojis and stickers"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Complete Quests automatically"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Complete badges automatically"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Compress big files"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Confirm before calling"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Confirm before reacting"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy Spotify track & cover art"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy bot & webhook embeds"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy code blocks"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy profile bios"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy profile info & connections"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy with sender and time"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom Rich Presence"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom branding"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom idle time"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom in-app branding"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom status presets"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom themes"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Custom typing indicator"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Delete without a trace"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Detailed message reactors"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Dice and coin shortcuts"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Direct friend invite links"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Disable advertising identifiers"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Disable analytics"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Disable crash reporting"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Disable install attribution"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Disable telemetry and touch logging"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Double-tap to reply"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Download voice messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Duplicate guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Edit messages on this phone"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Edit servers locally"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Edit without the edited tag"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Emoticons to emoji"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Enhanced Developer Mode"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Exact message timestamps"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Expand the message bar"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Fake deafen"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Fast delete channels"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Favourite any image or video"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Fifix button on profile bar"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Fifix settings"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Fix link previews"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Fix unknown mentions"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Force Krisp fullband noise cancellation"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Freeze animated stickers"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Friendly actions on profiles"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Full typing usernames"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Full-screen chat in landscape"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide Nitro and Shop upsells"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide a message here"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide blocked or ignored messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide link previews on send"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide profile cosmetics"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide system messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Hide typing indicator"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"HypeSquad house"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Icon packs"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Invite guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Jump to first message"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Keep Bluetooth audio clear in calls"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Keep deleted messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Keep media playing"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Keep screen awake in calls"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Late call notice"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Leave empty voice calls"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Leave group DMs silently"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Leave when deafened"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Listen along"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Live character counter"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Live voice call timer"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Load full-quality images"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Local keyword highlights"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Local message bookmarks"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Long message guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Material You colors"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Mention guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Message highlights"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Message links list"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Muted join reminder"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Mutual group DMs"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Open Spotify links in app"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Pastel name colors"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Pat pat"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Pause invites"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Performance & Speed Booster"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Permissions viewer"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Persistent message drafts"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Personal note badges"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Pin DMs to top"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Pinned favorite channels"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Pitch-black AMOLED theme"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Platform spoof"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Prevent voice note cancel"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Preview Discord message links"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Preview servers without joining"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Quick privacy toggles"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Quick text macros & timestamps"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Quick text transforms"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Quiet notifications in calls"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Quote & forward anywhere"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Read all button"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Recent channels & DMs switcher"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Reduce chat animations"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Remind me later"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Remove anything"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Reply without pinging"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Reveal masked links"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Reverse image search"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Role info and member viewer"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Safe screenshots"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Save avatars and server icons"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Save emojis & stickers"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Save message attachments"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Scheduled quiet hours"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Search the web for a message"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Secret guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Selective copy and quote"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Send Nitro stickers and emojis as links"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Send audio as voice messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Send long messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Send silent messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Server info"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Server member & online count"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Share message as quote"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Shorten repeated characters"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show device indicators"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show file sizes when attaching"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show hidden channels"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show me your name"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show owner and mod tags"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show people count on join"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show pronouns next to names"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Show timeout duration"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Skip block/ignore confirmation"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Skip delete confirmation"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Skip pin confirmation"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Skip server onboarding"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Spoiler shortcut"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Startup & memory profiler"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Tap mentions to open profiles"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Tidy outgoing messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Time shortcuts"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Total voice time"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Translate messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Translate outgoing messages"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unfriend & request guard"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unlock 1080p/60fps streaming"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unlock Discord experiments"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unlock Nitro themes"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unlock Spotify free features"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unlock app icons"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Unlock soundboard sounds"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Use your phone's emojis"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Use your phone's font"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"User activity notifications"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"User and server reviews"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"View raw data"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice call reminder"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice call sleep timer"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice call summary"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice channel join & leave alerts"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice channel options"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice channel status editor"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Voice volume boost (up to 400%)"
 ],
 [
 "com.discord",
@@ -21421,6 +22586,11 @@
 ],
 [
 "com.emanuelef.remote_capture",
+"FyfixCOM FYFIX",
+"Unlock premium"
+],
+[
+"com.emanuelef.remote_capture",
 "Hxreborn",
 "Unlock premium"
 ],
@@ -22068,6 +23238,11 @@
 "com.external.castle",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.eyecon.global",
+"FyfixCOM FYFIX",
+"Eyecon Premium"
 ],
 [
 "com.eyecon.global",
@@ -23095,6 +24270,11 @@
 "Marketplace rename"
 ],
 [
+"com.facebook.katana",
+"Prophet1218 Facebook",
+"Liquid glass tab bar"
+],
+[
 "com.facebook.lite",
 "BlazeFTL FB Lite",
 "Clone install"
@@ -23218,6 +24398,66 @@
 "com.facebook.lite",
 "Shuhaibnc",
 "Disable In-Built Browser"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Clone install"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Disable in-app browser"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Double tap to seek"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Hide sponsored posts"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Install beside Meta's apps"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Morphe settings"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Open profile when no reels"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Seek bar for short videos"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Skip creator's Reels page"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Use system font"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Use system font in feed"
+],
+[
+"com.facebook.lite",
+"Sonnytf",
+"Video download and auto next reel"
 ],
 [
 "com.facebook.lite",
@@ -24018,6 +25258,11 @@
 "com.facebook.orca",
 "Mnhqngl",
 "Remove conflicting permission declarations"
+],
+[
+"com.facebook.orca",
+"Prophet1218 Facebook",
+"Liquid glass tab bar"
 ],
 [
 "com.fantalab.app",
@@ -25111,6 +26356,36 @@
 ],
 [
 "com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Disable ad & analytics SDKs"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Hide Pro tab & upgrade prompts"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Hide export nags"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Hide projects ads"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Reduce tracking (manifest opt-outs)"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Unlock VN Premium"
+],
+[
+"com.frontrow.vlog",
 "Riky",
 "Hide export nags"
 ],
@@ -25478,6 +26753,51 @@
 "com.genius.android",
 "Amfakh",
 "Themed icon"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"AMOLED dark background"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Ad privacy: auto-decline consent"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Disable PairIP license check"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Hide game action buttons"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Material You icon"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Pro + rewarded ads"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Remove randomize button"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Restore archive video button"
+],
+[
+"com.geotrivia",
+"Brokoli5191",
+"Unlock Geotrivia Pro (client-side)"
 ],
 [
 "com.getaloa.app",
@@ -26503,6 +27823,16 @@
 "com.google.android.apps.books",
 "Sevenzip2",
 "GmsCore support"
+],
+[
+"com.google.android.apps.chromecast.app",
+"Btraas",
+"GmsCore support"
+],
+[
+"com.google.android.apps.chromecast.app",
+"Btraas",
+"Save camera events"
 ],
 [
 "com.google.android.apps.googlevoice",
@@ -28001,6 +29331,11 @@
 ],
 [
 "com.google.android.apps.photos",
+"Hmy0901",
+"Independent media scanner"
+],
+[
+"com.google.android.apps.photos",
 "Ineednotitle",
 "AMOLED dark theme"
 ],
@@ -28148,6 +29483,11 @@
 "com.google.android.apps.youtube.music",
 "DiminDDL",
 "Playback metadata probe"
+],
+[
+"com.google.android.apps.youtube.music",
+"DynamicKeepAlive",
+"DKA-Kizzy bridge for YouTube Music"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -29106,6 +30446,16 @@
 ],
 [
 "com.google.android.inputmethod.latin",
+"Francescobonello88",
+"Liquid glass keyboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"Francescobonello88",
+"Minecraft font"
+],
+[
+"com.google.android.inputmethod.latin",
 "Gboard",
 "Custom Theme"
 ],
@@ -29153,6 +30503,21 @@
 "com.google.android.inputmethod.latin",
 "Gboard",
 "Toolbar Editing Buttons"
+],
+[
+"com.google.android.inputmethod.latin",
+"Gboard Learn",
+"Auto unblock microphone"
+],
+[
+"com.google.android.inputmethod.latin",
+"Gboard Learn",
+"Learn typed words"
+],
+[
+"com.google.android.inputmethod.latin",
+"Gboard Learn",
+"Learned words backup"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -29353,6 +30718,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Top Toolbar Item Count"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Typing Statistics & Typo Analyze"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -30043,6 +31413,11 @@
 "com.google.android.inputmethod.latin",
 "Kveld9",
 "Gboard Enhancements"
+],
+[
+"com.google.android.inputmethod.latin",
+"Kveld9",
+"Install Alongside Original"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -31716,6 +33091,11 @@
 ],
 [
 "com.google.android.youtube",
+"DynamicKeepAlive",
+"DKA-Kizzy bridge for YouTube"
+],
+[
+"com.google.android.youtube",
 "JacksonJones2003",
 "Comments under the video"
 ],
@@ -31996,6 +33376,11 @@
 ],
 [
 "com.google.android.youtube",
+"Vasconcelos39",
+"InstaTube: Reels no lugar do Shorts"
+],
+[
+"com.google.android.youtube",
 "iAmGodKiller",
 "Glass navigation bar blur"
 ],
@@ -32053,6 +33438,11 @@
 "com.google.android.youtube.tv",
 "Birdy",
 "BirdyTV settings and scripts"
+],
+[
+"com.google.android.youtube.tv",
+"Birdy",
+"Change package name"
 ],
 [
 "com.google.android.youtube.tv",
@@ -33155,6 +34545,41 @@
 "Spoof signature"
 ],
 [
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Always allow picture-in-picture"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Disable Braze marketing"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Disable analytics & tracking"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Disable crash reporting"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Disable data collection"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Disable player telemetry"
+],
+[
+"com.hidive.android",
+"FyfixCOM HIDIVE",
+"Disable video ads"
+],
+[
 "com.hihonor.android.launcher",
 "Bearinmind",
 "Enable non-MagicOS ROM support"
@@ -33953,6 +35378,46 @@
 "com.insigniadpfgmailcom.oplmonitor",
 "Bugg4",
 "Spoof app version"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Disable analytics"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Disable update check"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Enable Premium"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Force dark mode"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"InstaPrime v8 full mod (beta 2)"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Save downloads to gallery"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Spoof signature"
+],
+[
+"com.instagram.android",
+"2738720 InstaPrime",
+"Unlock View Blocked Profile"
 ],
 [
 "com.instagram.android",
@@ -34982,6 +36447,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"Save chat photos and videos"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Save comment photo"
 ],
 [
@@ -35617,6 +37087,16 @@
 [
 "com.instagram.android",
 "Prophet1218",
+"Liquid glass tab bar"
+],
+[
+"com.instagram.android",
+"Prophet1218 Iris",
+"Glass over videos"
+],
+[
+"com.instagram.android",
+"Prophet1218 Iris",
 "Liquid glass tab bar"
 ],
 [
@@ -36703,6 +38183,11 @@
 "com.iternio.abrpapp",
 "NullRoute3",
 "Unlock Premium"
+],
+[
+"com.itunestoppodcastplayer.app",
+"FyfixCOM FYFIX",
+"Remove ads"
 ],
 [
 "com.itunestoppodcastplayer.app",
@@ -38253,6 +39738,11 @@
 "com.kleientertainment.doNotStarvePocket",
 "Steeepaaaan",
 "Remove PDALIFE config assets"
+],
+[
+"com.klevico.monet",
+"FyfixCOM FYFIX",
+"Unlock premium"
 ],
 [
 "com.klevico.monet",
@@ -40762,12 +42252,22 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Bulk save moments"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Bypass forced updates"
 ],
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Camera grid overlay"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Chat conversation export"
 ],
 [
 "com.locket.Locket",
@@ -40857,6 +42357,11 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Local friend feed mute"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Locket Gold ring & badge"
 ],
 [
@@ -40868,6 +42373,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Lossless square video passthrough"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Per-friend notification mute"
 ],
 [
 "com.locket.Locket",
@@ -40958,6 +42468,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Upload videos from camera roll"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Video autoplay & data saver"
 ],
 [
 "com.locket.Locket",
@@ -41311,6 +42826,11 @@
 ],
 [
 "com.lumina.wallpapers",
+"FyfixCOM FYFIX",
+"Lumina Premium"
+],
+[
+"com.lumina.wallpapers",
 "byehi98",
 "Lumina PairIP License Bypass"
 ],
@@ -41386,6 +42906,21 @@
 ],
 [
 "com.mahmoudzadah.glassifywidgets",
+"FyfixCOM FYFIX",
+"Glassify Disable Ads & Analytics"
+],
+[
+"com.mahmoudzadah.glassifywidgets",
+"FyfixCOM FYFIX",
+"Glassify Reduce Tracking (manifest opt-outs)"
+],
+[
+"com.mahmoudzadah.glassifywidgets",
+"FyfixCOM FYFIX",
+"Glassify Unlock Pro"
+],
+[
+"com.mahmoudzadah.glassifywidgets",
 "Hxreborn",
 "Disable tracking"
 ],
@@ -41413,6 +42948,11 @@
 "com.mail.mobile.android.mail",
 "Heval",
 "Hide upsells"
+],
+[
+"com.markOne.ss_app",
+"FyfixCOM FYFIX",
+"Mark Premium"
 ],
 [
 "com.marsvard.stickermakerforwhatsapp",
@@ -43361,6 +44901,11 @@
 ],
 [
 "com.mxtech.videoplayer.pro",
+"FyfixCOM FYFIX",
+"MX Player Pro License"
+],
+[
+"com.mxtech.videoplayer.pro",
 "Loki",
 "All codecs"
 ],
@@ -43393,6 +44938,76 @@
 "com.mycompany.app.soulbrowser",
 "AWTMODS",
 "Unlock Premium"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Allow side-by-side install"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Classic dashboard"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Classic diary"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Custom app name"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Custom weekly goal"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Customize Today tab"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Customize tab bar"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Fix Goals screen crash"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"GmsCore support"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Hide ads"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Hide premium promotions"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Hide recipe suggestions"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Prevent double logging"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Undo quick log"
 ],
 [
 "com.myfitnesspal.android",
@@ -43538,6 +45153,11 @@
 "com.naturalmotion.csrracing",
 "byehi98",
 "Unlimited Gold"
+],
+[
+"com.naver.linewebtoon",
+"NightKasumi",
+"Webtoon: skip Play services signature check"
 ],
 [
 "com.navercorp.game.android.community",
@@ -45066,6 +46686,31 @@
 ],
 [
 "com.nuvio.tv",
+"Liongalahad",
+"Allow Importing Subs from Local Storage"
+],
+[
+"com.nuvio.tv",
+"Liongalahad",
+"Local Downloads"
+],
+[
+"com.nuvio.tv",
+"Liongalahad",
+"Local Media"
+],
+[
+"com.nuvio.tv",
+"Liongalahad",
+"Mark SDH Subtitles"
+],
+[
+"com.nuvio.tv",
+"Liongalahad",
+"Side-by-side installation"
+],
+[
+"com.nuvio.tv",
 "Santodan",
 "NuvioTV - Android TV launcher channels"
 ],
@@ -46386,6 +48031,11 @@
 ],
 [
 "com.overlook.android.fing",
+"FyfixCOM FYFIX",
+"Fing Premium"
+],
+[
+"com.overlook.android.fing",
 "Pigfoot",
 "Fing local premium features"
 ],
@@ -47276,6 +48926,11 @@
 ],
 [
 "com.performance.meshview",
+"FyfixCOM FYFIX",
+"Unlock premium"
+],
+[
+"com.performance.meshview",
 "Hxreborn",
 "Unlock premium"
 ],
@@ -47383,6 +49038,26 @@
 "com.pika.dynamicisland",
 "Mwbra130",
 "Spoof app signature"
+],
+[
+"com.pikpok.dr2.play",
+"Frednickler",
+"AD Instant Rewards"
+],
+[
+"com.pikpok.dr2.play",
+"Frednickler",
+"Full IAP Unlock"
+],
+[
+"com.pikpok.dr2.play",
+"Frednickler",
+"Native IAP Patch"
+],
+[
+"com.pikpok.dr2.play",
+"Frednickler",
+"PlayCore Bypass"
 ],
 [
 "com.pikpok.dr2.play",
@@ -48851,6 +50526,11 @@
 ],
 [
 "com.quickcursor",
+"FyfixCOM FYFIX",
+"Unlock pro"
+],
+[
+"com.quickcursor",
 "Hxreborn",
 "Unlock pro"
 ],
@@ -50130,6 +51810,36 @@
 "Hide video ads"
 ],
 [
+"com.remarkable.mobile",
+"Jakubiakfr",
+"Custom cloud server"
+],
+[
+"com.remarkable.mobile",
+"Jakubiakfr",
+"Dark and black themes"
+],
+[
+"com.remarkable.mobile",
+"Jakubiakfr",
+"Fix back navigation"
+],
+[
+"com.remarkable.mobile",
+"Jakubiakfr",
+"Insert pictures"
+],
+[
+"com.remarkable.mobile",
+"Jakubiakfr",
+"Scan into current folder"
+],
+[
+"com.remarkable.mobile",
+"Jakubiakfr",
+"Trust user certificates"
+],
+[
 "com.remi.widget",
 "Sabrina-Moonlight",
 "Local Features"
@@ -50173,6 +51883,11 @@
 "com.ristocloudgroup.mydsu",
 "AtomicDonuts",
 "QR Mensa Offline Shortcut"
+],
+[
+"com.rk.taskmanager",
+"FyfixCOM FYFIX",
+"Unlock Pro"
 ],
 [
 "com.rkgames.basisgame",
@@ -50283,6 +51998,61 @@
 "com.rockstargames.gtactw",
 "RAZORRZR0",
 "Load texture and radio packs"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Add PS2 graphics"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Add benchmark mode"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Add distant lights"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Add extra map props"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Add mod loader"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Raise CPU clocks for late frames"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Raise game limits"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Show performance overlay"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Speed up rendering"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Unlock 60 FPS"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Use PS2 weather colours"
 ],
 [
 "com.rockstargames.gtasa.de",
@@ -50425,6 +52195,11 @@
 "Temp user"
 ],
 [
+"com.roehl.habitkit",
+"FyfixCOM FYFIX",
+"HabitKit Premium"
+],
+[
 "com.rogers.sportsnet.sportsnet",
 "Sftsang",
 "Custom bottom tabs"
@@ -50483,6 +52258,11 @@
 "com.rogers.sportsnet.sportsnet",
 "Sftsang",
 "Watch tab opens on a league"
+],
+[
+"com.roidapp.photogrid",
+"FyfixCOM FYFIX",
+"Unlock Premium"
 ],
 [
 "com.roku.web.trc",
@@ -52342,6 +54122,11 @@
 [
 "com.samsung.android.oneconnect",
 "NeoKushan",
+"Fix device discovery on Samsung phones"
+],
+[
+"com.samsung.android.oneconnect",
+"NeoKushan",
 "Install alongside SmartThings (experimental)"
 ],
 [
@@ -53795,6 +55580,11 @@
 "Enable Premium"
 ],
 [
+"com.snowfore.surfforecast.com",
+"Frednickler",
+"Unlock Premium"
+],
+[
 "com.soccer.score.star",
 "Legendsciber",
 "Soccer Star Ad Removal"
@@ -54023,6 +55813,11 @@
 "com.softissimo.reverso.context",
 "GitGitro",
 "Unlock Reverso Context Premium"
+],
+[
+"com.solid.teleprompter",
+"FyfixCOM FYFIX",
+"Teleprompter Premium"
 ],
 [
 "com.sonelli.juicessh",
@@ -54628,6 +56423,11 @@
 "com.spotify.music",
 "Menipdf-svg-1214",
 "Block images"
+],
+[
+"com.spotify.music",
+"Miercolesv",
+"Vinyl speed and vocals"
 ],
 [
 "com.spotify.music",
@@ -56216,6 +58016,21 @@
 ],
 [
 "com.stremio.one",
+"Liongalahad",
+"Addon reordering"
+],
+[
+"com.stremio.one",
+"Liongalahad",
+"Multi-account"
+],
+[
+"com.stremio.one",
+"Liongalahad",
+"Stremio side-by-side installation"
+],
+[
+"com.stremio.one",
 "NuvioTV",
 "Addon reordering"
 ],
@@ -56513,6 +58328,11 @@
 "com.supportware.Buienradar",
 "Wouter075",
 "Hide ads"
+],
+[
+"com.surfline.android",
+"Frednickler",
+"Ad-Free & Premium Cams"
 ],
 [
 "com.swiftsoft.anixartd",
@@ -57380,6 +59200,21 @@
 "Unlock premium"
 ],
 [
+"com.tempmail",
+"FyfixCOM FYFIX",
+"Temp Mail Disable Ads"
+],
+[
+"com.tempmail",
+"FyfixCOM FYFIX",
+"Temp Mail Disable Analytics"
+],
+[
+"com.tempmail",
+"FyfixCOM FYFIX",
+"Temp Mail Reduce Tracking (manifest opt-outs)"
+],
+[
 "com.tencent.mobileqq",
 "LostPRC",
 "Slim QQ"
@@ -57665,6 +59500,46 @@
 "Spoof carrier"
 ],
 [
+"com.thehomedepot",
+"Troupster",
+"Blank start page with animation"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"Block promo popups"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"Developer mode: live scripts"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"Fast item page"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"Fast search page"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"Hide bottom bar"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"Remove Shop, Pro Xtra and Store Mode tabs"
+],
+[
+"com.thehomedepot",
+"Troupster",
+"SKU at top of item page"
+],
+[
 "com.themausoft.wpsapppro",
 "BlazeFTL",
 "Remove License Verification"
@@ -57713,6 +59588,11 @@
 "com.thesortdapp.sortd",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.thetrainline",
+"FyfixCOM FYFIX",
+"Hide ads"
 ],
 [
 "com.thetransitapp.droid",
@@ -57801,6 +59681,21 @@
 ],
 [
 "com.ticktick.task",
+"FyfixCOM FYFIX",
+"Restore notifications"
+],
+[
+"com.ticktick.task",
+"FyfixCOM FYFIX",
+"Restore reminder alarms"
+],
+[
+"com.ticktick.task",
+"FyfixCOM FYFIX",
+"TickTick Premium"
+],
+[
+"com.ticktick.task",
 "XBadFellaX",
 "Disable analytics collection"
 ],
@@ -57828,6 +59723,11 @@
 "com.tiktok.lite.go",
 "Kveld9",
 "Allow Screenshots"
+],
+[
+"com.tiktok.lite.go",
+"Kveld9",
+"Battery & Data Saver"
 ],
 [
 "com.tiktok.lite.go",
@@ -57868,6 +59768,11 @@
 "com.tiktok.lite.go",
 "Kveld9",
 "Camera & Microphone Indicator"
+],
+[
+"com.tiktok.lite.go",
+"Kveld9",
+"Cap Playback Quality"
 ],
 [
 "com.tiktok.lite.go",
@@ -57933,6 +59838,11 @@
 "com.tiktok.lite.go",
 "Kveld9",
 "Hide AI-Generated Content"
+],
+[
+"com.tiktok.lite.go",
+"Kveld9",
+"Hide Feed Clutter"
 ],
 [
 "com.tiktok.lite.go",
@@ -60060,6 +61970,11 @@
 "Strip permissions"
 ],
 [
+"com.tradingview.tradingviewapp",
+"Zhou13",
+"Local watchlist"
+],
+[
 "com.tranquility.colony",
 "Legendsciber",
 "Death Rover Free IAP"
@@ -60298,6 +62213,61 @@
 "com.troublefreepool.poolmath",
 "Dowjames",
 "Unlock premium"
+],
+[
+"com.trueaxis.truesurf",
+"Frednickler",
+"Free IAP"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Disable telemetry"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Disable update check"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"GMS sign-in bypass"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Hide Assistant tab"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Hide Family Protection button"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Hide Premium from settings"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Hide Premium tab"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Hide Scams tab"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Neutralize third-party SDKs"
+],
+[
+"com.truecaller",
+"FyfixCOM FYFIX",
+"Truecaller Premium"
 ],
 [
 "com.truecaller",
@@ -61177,6 +63147,11 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Hide the side menu"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Hide unread dots"
 ],
 [
@@ -61278,6 +63253,11 @@
 "com.tumblr",
 "HushTumblr",
 "Turn off screenshot sharing"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Unfold long text"
 ],
 [
 "com.tumblr",
@@ -64157,6 +66137,11 @@
 [
 "com.viber.voip",
 "Hxreborn",
+"Keep edit history"
+],
+[
+"com.viber.voip",
+"Hxreborn",
 "Link as secondary device"
 ],
 [
@@ -64268,6 +66253,36 @@
 "com.videoplayer.arcplayer",
 "MightyMich",
 "Unlock Premium Features"
+],
+[
+"com.vidio.android",
+"FyfixCOM Vidio",
+"Disable analytics & tracking"
+],
+[
+"com.vidio.android",
+"FyfixCOM Vidio",
+"Disable banner ads"
+],
+[
+"com.vidio.android",
+"FyfixCOM Vidio",
+"Disable in-stream video ads"
+],
+[
+"com.vidio.android",
+"FyfixCOM Vidio",
+"Disable native ads"
+],
+[
+"com.vidio.android",
+"FyfixCOM Vidio",
+"Remove Vidio Shopping"
+],
+[
+"com.vidio.android",
+"FyfixCOM Vidio",
+"Remove rating popup"
 ],
 [
 "com.viewlift.hoichoi",
@@ -64398,6 +66413,21 @@
 "com.vitotechnology.SolarWalk2Free",
 "Xtra",
 "Unlock Premium"
+],
+[
+"com.vitruvian",
+"Jayblah",
+"Enable Just Lift"
+],
+[
+"com.vitruvian",
+"Jayblah",
+"Enable workout sounds"
+],
+[
+"com.vitruvian",
+"Jayblah",
+"Unlock workout modes"
 ],
 [
 "com.vivaldi.browser",
@@ -64923,6 +66953,16 @@
 "com.vng.g6.a.zombie",
 "byehi98",
 "Unlimited currency"
+],
+[
+"com.vpn.free.hotspot.secure.vpnify",
+"FyfixCOM FYFIX",
+"Disable rating prompt"
+],
+[
+"com.vpn.free.hotspot.secure.vpnify",
+"FyfixCOM FYFIX",
+"Unlock premium"
 ],
 [
 "com.vpn.free.hotspot.secure.vpnify",
@@ -65862,6 +67902,11 @@
 [
 "com.waze",
 "Forsigh",
+"Any audio app as a Waze audio partner (5.29)"
+],
+[
+"com.waze",
+"Forsigh",
 "Auto zoom"
 ],
 [
@@ -66138,6 +68183,11 @@
 "com.waze",
 "Forsigh",
 "YouTube Music as a Waze audio partner"
+],
+[
+"com.waze",
+"Forsigh",
+"YouTube Music as a Waze audio partner (5.29)"
 ],
 [
 "com.waze",
@@ -67765,6 +69815,21 @@
 "Unlock Plus"
 ],
 [
+"com.xstudios.cleanx",
+"Rimixyz",
+"Disable PairIP license check"
+],
+[
+"com.xstudios.cleanx",
+"Rimixyz",
+"Hide trial banner"
+],
+[
+"com.xstudios.cleanx",
+"Rimixyz",
+"Unlock premium"
+],
+[
 "com.xt.retouchoversea",
 "Hxreborn",
 "GmsCore support"
@@ -67893,6 +69958,56 @@
 "com.xunijun.app.gp",
 "Testiwy268",
 "Dualspace Premium Unlock"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Classic players list"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Custom app name"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Customize home screen"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Disable league tab swiping"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Game start reminder"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"GmsCore support"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Hide ads"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Hide sports"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Remember Players filters"
+],
+[
+"com.yahoo.mobile.client.android.fantasyfootball",
+"Btraas",
+"Support cloned app sign-in"
 ],
 [
 "com.yahoo.mobile.client.android.finance",
@@ -68460,6 +70575,26 @@
 "[REQUIRED] Disable PairIP license check"
 ],
 [
+"com.zerodev.neofilm",
+"FyfixCOM FYFIX",
+"NeoFilm Disable Crash Reporting"
+],
+[
+"com.zerodev.neofilm",
+"FyfixCOM FYFIX",
+"NeoFilm License Check"
+],
+[
+"com.zerodev.neofilm",
+"FyfixCOM FYFIX",
+"NeoFilm Reduce Tracking (manifest opt-outs)"
+],
+[
+"com.zerodev.neofilm",
+"FyfixCOM FYFIX",
+"Unlock NeoFilm Pro"
+],
+[
 "com.zhiliaoapp.musically",
 "BDCrusher",
 "Enhanced collection popup"
@@ -68732,6 +70867,11 @@
 [
 "com.zhiliaoapp.musically",
 "Hushfeed",
+"Schedule posts"
+],
+[
+"com.zhiliaoapp.musically",
+"Hushfeed",
 "Show commenter handle and region"
 ],
 [
@@ -68852,7 +70992,17 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"Battery & Data Saver"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Battery & Resource Saver"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"Block Device Access"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -68888,6 +71038,11 @@
 "com.zhiliaoapp.musically",
 "Kveld9",
 "Camera & Microphone Indicator"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"Cap Playback Quality"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -69032,6 +71187,11 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"Faster Cold Start"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Feed Ad Blocker"
 ],
 [
@@ -69083,6 +71243,11 @@
 "com.zhiliaoapp.musically",
 "Kveld9",
 "Hide AI-Generated Content"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"Hide Feed Clutter"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -73046,6 +75211,11 @@
 ],
 [
 "eu.darken.sdmse",
+"FyfixCOM FYFIX",
+"Unlock Pro"
+],
+[
+"eu.darken.sdmse",
 "Kveld9 Extra",
 "Unlock Pro"
 ],
@@ -73333,6 +75503,16 @@
 "files.fileexplorer.filemanager",
 "BlazeFTL",
 "Unlock Pro & Skip Splash Screen"
+],
+[
+"flar2.devcheck",
+"FyfixCOM FYFIX",
+"Hide menu items"
+],
+[
+"flar2.devcheck",
+"FyfixCOM FYFIX",
+"Unlock premium"
 ],
 [
 "flar2.devcheck",
@@ -74221,6 +76401,11 @@
 ],
 [
 "in.cricketexchange.app.cricketexchange",
+"FyfixCOM FYFIX",
+"CREX Premium"
+],
+[
+"in.cricketexchange.app.cricketexchange",
 "Heval",
 "Disable ads"
 ],
@@ -74263,6 +76448,41 @@
 "in.startv.hotstar",
 "Brokenn",
 "Force Dolby Vision"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Bypass signature check"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Enable all codecs"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Enable screen mirroring"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Enable screenshots"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Force HDR10"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Premium unlock"
+],
+[
+"in.startv.hotstar",
+"FyfixCOM FYFIX",
+"Remove ads"
 ],
 [
 "in.startv.hotstar",
@@ -74403,6 +76623,11 @@
 "io.anytype.app",
 "Zimza1abim",
 "Anytype custom font"
+],
+[
+"io.foodvisor.foodvisor",
+"FyfixCOM FYFIX",
+"Unlock Premium"
 ],
 [
 "io.gh.reisxd.tizentube.cobalt",
@@ -77460,6 +79685,11 @@
 "Remove ads"
 ],
 [
+"net.cachapa.libra",
+"Rimixyz",
+"Unlock Pro"
+],
+[
 "net.cozic.joplin",
 "Zimza1abim",
 "Joplin zero-flash custom font"
@@ -78238,6 +80468,21 @@
 "net.zedge.android",
 "Semicoloncolonel Mobile",
 "Skip ads"
+],
+[
+"network.tracker.app",
+"2738720 Tracker",
+"Disable tracking"
+],
+[
+"network.tracker.app",
+"2738720 Tracker",
+"Remove ads"
+],
+[
+"network.tracker.app",
+"2738720 Tracker",
+"Unlock premium"
 ],
 [
 "nextapp.fx",
@@ -79507,6 +81752,11 @@
 [
 "org.jbarrel.targapp",
 "Parideboy",
+"Unlock Pro"
+],
+[
+"org.kustom.widget",
+"FyfixCOM FYFIX",
 "Unlock Pro"
 ],
 [
@@ -80806,6 +83056,61 @@
 ],
 [
 "org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Anti-delete messages"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Anti-disappearing media"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Bypass channel restrictions"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Bypass content restrictions"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Bypass integrity"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Disable auto update"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Disable stories"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Download speed boost"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Hide typing indicator"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Remove ads"
+],
+[
+"org.telegram.messenger.web",
+"FyfixCOM FYFIX",
+"Telegram Premium"
+],
+[
+"org.telegram.messenger.web",
 "HushTelegram",
 "AMOLED black"
 ],
@@ -81448,6 +83753,61 @@
 "org.telegram.messenger.web",
 "newuser7171",
 "Voice to music"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Anti-delete messages"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Anti-disappearing media"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Anti-screenshot notification"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Bypass channel restrictions"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Bypass integrity"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Disable analytics"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Disable auto update"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Hide typing indicator"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Plus Premium"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Remove ads"
+],
+[
+"org.telegram.plus",
+"FyfixCOM FYFIX",
+"Restore push notifications"
 ],
 [
 "org.telegram.plus",
@@ -82401,6 +84761,11 @@
 ],
 [
 "org.withouthat.acalendar",
+"FyfixCOM FYFIX",
+"Unlock aCalendar+"
+],
+[
+"org.withouthat.acalendar",
 "Hxreborn",
 "Unlock aCalendar+"
 ],
@@ -83143,6 +85508,16 @@
 "pt.cp.mobiapp",
 "SledgeSune",
 "Dark mode"
+],
+[
+"recover.deleted.messages.business.messagerecovery",
+"Rimixyz",
+"Disable PairIP license check"
+],
+[
+"recover.deleted.messages.business.messagerecovery",
+"Rimixyz",
+"Unlock premium"
 ],
 [
 "reddit.news",
@@ -84376,6 +86751,16 @@
 ],
 [
 "ru.zdevs.zarchiver",
+"FyfixCOM FYFIX",
+"Archive image thumbnails"
+],
+[
+"ru.zdevs.zarchiver",
+"FyfixCOM FYFIX",
+"Unlock themes"
+],
+[
+"ru.zdevs.zarchiver",
 "Hxreborn",
 "Archive image thumbnails"
 ],
@@ -84868,6 +87253,21 @@
 "tr.com.nowtv.android",
 "MrRaita",
 "Remove video ads"
+],
+[
+"tunein.player",
+"FyfixCOM FYFIX",
+"TuneIn Disable Ads"
+],
+[
+"tunein.player",
+"FyfixCOM FYFIX",
+"TuneIn Disable Analytics & Crash Reporting"
+],
+[
+"tunein.player",
+"FyfixCOM FYFIX",
+"TuneIn Reduce Tracking (manifest opt-outs)"
 ],
 [
 "tv.danmaku.bili",
@@ -85566,6 +87966,26 @@
 ],
 [
 "tv.twitch.android.app",
+"Luckylunch6727",
+"Block video ads"
+],
+[
+"tv.twitch.android.app",
+"Luckylunch6727",
+"Danmaku chat"
+],
+[
+"tv.twitch.android.app",
+"Luckylunch6727",
+"Hide landscape chat"
+],
+[
+"tv.twitch.android.app",
+"Luckylunch6727",
+"Spoiler protection"
+],
+[
+"tv.twitch.android.app",
 "Nachtalb",
 "7TV, FFZ, Chatterino and DankChat badges"
 ],
@@ -86206,6 +88626,31 @@
 ],
 [
 "tv.twitch.android.app",
+"Twitchster",
+"Black fullscreen side bars"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Hide chat mode popup"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Hide content warnings"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Home screen in landscape"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Use full width in landscape"
+],
+[
+"tv.twitch.android.app",
 "ViolaTV",
 "App name and icon"
 ],
@@ -86428,6 +88873,11 @@
 "video.downloader.videodownloader",
 "FTL",
 "Use Your Own Host File For Stronger AdBlock"
+],
+[
+"video.downloader.videodownloader.tube",
+"Rimixyz",
+"Unlock premium"
 ],
 [
 "video.editor.videoeditor.musicvideoeditor",
