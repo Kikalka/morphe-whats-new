@@ -156,6 +156,11 @@
 ],
 [
 "__universal__",
+"Btraas",
+"Clone app"
+],
+[
+"__universal__",
 "DanielTheManiel",
 "Memory editor"
 ],
@@ -287,6 +292,11 @@
 [
 "__universal__",
 "Kveld9",
+"Disable Play Billing"
+],
+[
+"__universal__",
+"Kveld9",
 "Disable Play Store updates"
 ],
 [
@@ -398,6 +408,11 @@
 "__universal__",
 "Kveld9",
 "Wake Locks Off (Universal)"
+],
+[
+"__universal__",
+"Kveld9",
+"Zero Tracking Libraries"
 ],
 [
 "__universal__",
@@ -583,6 +598,21 @@
 "__universal__",
 "MightyMich",
 "Remove Flag Secure"
+],
+[
+"__universal__",
+"MiguelNinja19",
+"MicroG integration"
+],
+[
+"__universal__",
+"MiguelNinja19",
+"Spoof signature"
+],
+[
+"__universal__",
+"Mix",
+"Disable Play Store updates"
 ],
 [
 "__universal__",
@@ -4406,6 +4436,26 @@
 ],
 [
 "__universal__",
+"Universal Custom",
+"Bypass automatic time and time zone check"
+],
+[
+"__universal__",
+"Universal Custom",
+"Bypass developer options check"
+],
+[
+"__universal__",
+"Universal Custom",
+"Bypass device checks"
+],
+[
+"__universal__",
+"Universal Custom",
+"Hide mock location"
+],
+[
+"__universal__",
 "Yuuki-Kagura",
 "Disable PairIP license check"
 ],
@@ -4840,6 +4890,11 @@
 "ATV Launcher"
 ],
 [
+"app.morphe.android.apps.photos",
+"Hmy0901",
+"Independent media scanner"
+],
+[
 "app.myspoti.dev",
 "Pomee4",
 "Keep the playlist in car playback"
@@ -4988,6 +5043,71 @@
 "app.revera",
 "Tomi38 Revera",
 "Spotify branding"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"24-hour arrival time"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Audio with a locked phone"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Directions on the car's dashboard"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"High resolution video"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Keep music player entries"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Lanes image"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Nav bar pin limit"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"No route auto-start"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Notifications button"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Waze hide sound button"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Waze map buttons"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Waze pinch to zoom"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh Gearslip",
+"Wireless video quality"
 ],
 [
 "app.seb3thehacker.gearslip",
@@ -7358,6 +7478,16 @@
 "com.abi.colony.flow",
 "Totto357",
 "Instant Rewarded Ads"
+],
+[
+"com.aboutjsp.thedaybefore",
+"Rimixyz",
+"Remove ads"
+],
+[
+"com.aboutjsp.thedaybefore",
+"Rimixyz",
+"Unlock premium"
 ],
 [
 "com.accarunit.motionvideoeditor",
@@ -14185,6 +14315,11 @@
 "Remove startup animation"
 ],
 [
+"com.catalinagroup.callrecorder.sgs",
+"Sonnytf",
+"Unlock Premium (Samsung)"
+],
+[
 "com.caynax.hourlychime",
 "Hxreborn",
 "Unlock premium"
@@ -14516,6 +14651,11 @@
 ],
 [
 "com.chess",
+"Hyzor",
+"hyzor's Patches settings"
+],
+[
+"com.chess",
 "ImNoammm",
 "AMOLED black"
 ],
@@ -14618,6 +14758,251 @@
 "com.chess",
 "ImNoammm",
 "Unlock all bots"
+],
+[
+"com.chess",
+"KazeXor",
+"120Hz high refresh rate"
+],
+[
+"com.chess",
+"KazeXor",
+"AMOLED black"
+],
+[
+"com.chess",
+"KazeXor",
+"Accent color"
+],
+[
+"com.chess",
+"KazeXor",
+"All-square coordinates"
+],
+[
+"com.chess",
+"KazeXor",
+"App logs"
+],
+[
+"com.chess",
+"KazeXor",
+"Arcade animations"
+],
+[
+"com.chess",
+"KazeXor",
+"Arrows in games"
+],
+[
+"com.chess",
+"KazeXor",
+"Arrows in reviews"
+],
+[
+"com.chess",
+"KazeXor",
+"Audio volume & quiet study mode"
+],
+[
+"com.chess",
+"KazeXor",
+"Biometric / PIN app lock & Recents shield"
+],
+[
+"com.chess",
+"KazeXor",
+"Blindfold mode"
+],
+[
+"com.chess",
+"KazeXor",
+"Block telemetry & trackers"
+],
+[
+"com.chess",
+"KazeXor",
+"Board colors"
+],
+[
+"com.chess",
+"KazeXor",
+"Chess X0R settings"
+],
+[
+"com.chess",
+"KazeXor",
+"Clone Chess.com"
+],
+[
+"com.chess",
+"KazeXor",
+"Curated dark theme palettes"
+],
+[
+"com.chess",
+"KazeXor",
+"Custom UI font scale & high-contrast coordinates"
+],
+[
+"com.chess",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.chess",
+"KazeXor",
+"Customize Home screen"
+],
+[
+"com.chess",
+"KazeXor",
+"Customize bottom bar"
+],
+[
+"com.chess",
+"KazeXor",
+"Disable Play Store auto-updates"
+],
+[
+"com.chess",
+"KazeXor",
+"Disable move haptics"
+],
+[
+"com.chess",
+"KazeXor",
+"Discord Rich Presence"
+],
+[
+"com.chess",
+"KazeXor",
+"Double-back exit guard"
+],
+[
+"com.chess",
+"KazeXor",
+"Find the computer on the network"
+],
+[
+"com.chess",
+"KazeXor",
+"Fix EMUI adaptive launcher icon"
+],
+[
+"com.chess",
+"KazeXor",
+"Game Review on your computer"
+],
+[
+"com.chess",
+"KazeXor",
+"Global Crash Handler"
+],
+[
+"com.chess",
+"KazeXor",
+"Great and Brilliant moves analysis"
+],
+[
+"com.chess",
+"KazeXor",
+"Hide Premium-only content"
+],
+[
+"com.chess",
+"KazeXor",
+"Keep screen on"
+],
+[
+"com.chess",
+"KazeXor",
+"Lichess Cloud Eval & Syzygy Tablebase"
+],
+[
+"com.chess",
+"KazeXor",
+"Lichess Puzzles"
+],
+[
+"com.chess",
+"KazeXor",
+"Limits as toasts"
+],
+[
+"com.chess",
+"KazeXor",
+"Local cosmetic title flair"
+],
+[
+"com.chess",
+"KazeXor",
+"Local session stats & Tilt Guard"
+],
+[
+"com.chess",
+"KazeXor",
+"Night dimmer & blue-light filter"
+],
+[
+"com.chess",
+"KazeXor",
+"No ads"
+],
+[
+"com.chess",
+"KazeXor",
+"No rating prompts"
+],
+[
+"com.chess",
+"KazeXor",
+"Orientation lock & immersive fullscreen"
+],
+[
+"com.chess",
+"KazeXor",
+"Post-game FEN & Lichess export"
+],
+[
+"com.chess",
+"KazeXor",
+"Sanitize shared links"
+],
+[
+"com.chess",
+"KazeXor",
+"Speak coordinates & move notation (TTS)"
+],
+[
+"com.chess",
+"KazeXor",
+"Stockfish analysis"
+],
+[
+"com.chess",
+"KazeXor",
+"Storage & cache manager"
+],
+[
+"com.chess",
+"KazeXor",
+"Time controls under a minute"
+],
+[
+"com.chess",
+"KazeXor",
+"Top-bar long-press Quick Menu"
+],
+[
+"com.chess",
+"KazeXor",
+"Unlimited Game Review"
+],
+[
+"com.chess",
+"KazeXor",
+"Zen / Focus mode"
 ],
 [
 "com.chess",
@@ -25377,6 +25762,11 @@
 [
 "com.facebook.orca",
 "KazeXor",
+"Biometric & PIN app lock"
+],
+[
+"com.facebook.orca",
+"KazeXor",
 "Block Meta AI chats"
 ],
 [
@@ -25403,6 +25793,11 @@
 "com.facebook.orca",
 "KazeXor",
 "Chat bar buttons in + menu"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Clean tracking URLs"
 ],
 [
 "com.facebook.orca",
@@ -25448,6 +25843,11 @@
 "com.facebook.orca",
 "KazeXor",
 "Enable chat heads & split screen"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Export message log (TXT & JSON)"
 ],
 [
 "com.facebook.orca",
@@ -27267,6 +27667,11 @@
 [
 "com.frontrow.vlog",
 "FyfixCOM VN Video",
+"Disable in-app update prompts"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
 "Hide Pro tab & upgrade prompts"
 ],
 [
@@ -27283,6 +27688,11 @@
 "com.frontrow.vlog",
 "FyfixCOM VN Video",
 "Reduce tracking (manifest opt-outs)"
+],
+[
+"com.frontrow.vlog",
+"FyfixCOM VN Video",
+"Remove ending card"
 ],
 [
 "com.frontrow.vlog",
@@ -28253,6 +28663,26 @@
 "com.global.foodpanda.android",
 "Saadbinyousaf1",
 "Spoof signature (maps fix)"
+],
+[
+"com.glovo",
+"Artur9010",
+"Disable telemetry"
+],
+[
+"com.glovo",
+"Artur9010",
+"Hide ads"
+],
+[
+"com.glovo",
+"Artur9010",
+"MicroG-RE maps support"
+],
+[
+"com.glovo",
+"Artur9010",
+"Skip splash intro"
 ],
 [
 "com.glu.android.zombsniper",
@@ -29487,6 +29917,11 @@
 [
 "com.google.android.apps.maps",
 "KazeXor",
+"1-tap driving profiles"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
 "120 refresh rate"
 ],
 [
@@ -29557,6 +29992,11 @@
 [
 "com.google.android.apps.maps",
 "KazeXor",
+"Battery thermal & overheat shield"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
 "Better offline maps"
 ],
 [
@@ -29612,6 +30052,11 @@
 [
 "com.google.android.apps.maps",
 "KazeXor",
+"Cockpit night-vision & tunnel auto-dimmer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
 "Custom UI display density (DPI)"
 ],
 [
@@ -29628,6 +30073,11 @@
 "com.google.android.apps.maps",
 "KazeXor",
 "Device certification fix"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Digital compass & parked-car radar"
 ],
 [
 "com.google.android.apps.maps",
@@ -29662,6 +30112,11 @@
 [
 "com.google.android.apps.maps",
 "KazeXor",
+"Driving fatigue & break guard"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
 "EV arrival battery icon"
 ],
 [
@@ -29673,6 +30128,11 @@
 "com.google.android.apps.maps",
 "KazeXor",
 "ElevenLabs voice for navigation"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Emergency SOS location card"
 ],
 [
 "com.google.android.apps.maps",
@@ -29797,6 +30257,16 @@
 [
 "com.google.android.apps.maps",
 "KazeXor",
+"Offline GPX waypoint importer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Offline quick waypoint & place notes"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
 "Offline saved places"
 ],
 [
@@ -29813,6 +30283,11 @@
 "com.google.android.apps.maps",
 "KazeXor",
 "Parking spot saver & timer"
+],
+[
+"com.google.android.apps.maps",
+"KazeXor",
+"Personal speed limit alert"
 ],
 [
 "com.google.android.apps.maps",
@@ -33507,12 +33982,22 @@
 [
 "com.google.android.inputmethod.latin",
 "Rambler Bangla",
+"Rambler Voice Toolbar"
+],
+[
+"com.google.android.inputmethod.latin",
+"Rambler Bangla",
 "Rambler Waveform Animation"
 ],
 [
 "com.google.android.inputmethod.latin",
 "Rambler Bangla",
 "Rounded Keyboard Panel"
+],
+[
+"com.google.android.inputmethod.latin",
+"Rambler Bangla",
+"Row Swipe Undo & Redo"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -36240,6 +36725,31 @@
 "Unlock premium"
 ],
 [
+"com.holandastudios.yourlife",
+"Rimixyz",
+"Free store"
+],
+[
+"com.holandastudios.yourlife",
+"Rimixyz",
+"Remove login"
+],
+[
+"com.holandastudios.yourlife",
+"Rimixyz",
+"Remove paid content"
+],
+[
+"com.holandastudios.yourlife",
+"Rimixyz",
+"Unlock all trips"
+],
+[
+"com.holandastudios.yourlife",
+"Rimixyz",
+"Unlock premium"
+],
+[
 "com.ht.news",
 "Ineednotitle",
 "Hindustan Times: Block analytics & tracking SDKs"
@@ -36478,6 +36988,16 @@
 "com.hyundai.airlab.shucle",
 "ssch71",
 "Wear Widget"
+],
+[
+"com.ibillstudio.thedaycouple",
+"Rimixyz",
+"Hide trial dialog"
+],
+[
+"com.ibillstudio.thedaycouple",
+"Rimixyz",
+"Unlock premium"
 ],
 [
 "com.ichi2.anki",
@@ -38466,6 +38986,406 @@
 ],
 [
 "com.instagram.android",
+"KazeXor",
+"AMOLED night dimmer and blue filter"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Allow screenshots everywhere"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Auto-mark DM read after reply"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Block Analytics2 and AD_ID trackers"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Block feed and Reels watch history"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Block screenshot and recording detection"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Clone Instagram side-by-side"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Conscious Gate and Focus Lock"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom Accent Color Studio"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom Home header text"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom sharing domain"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Customize bottom navigation tabs"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Direct-only focus mode"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable Play Store auto-updates"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable Reels completely"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable Story swipe-up reply"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable Vanish Mode swipe-up"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable background diagnostics bloat"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Download Posts, Reels, and Stories HD"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"External downloader handoff"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Following-only Home feed"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Force SDR display mode"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Force clean notification grouping"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide AI-labeled content"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide DM read receipts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Edits badges and Plus promos"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Explore recommendation grid"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Feed and inline sponsored ads"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Home feed completely"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Notes tray in Direct inbox"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Reels cards inside Home feed"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Reels, Stories, and Explore ads"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Repost and clutter action buttons"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Stories tray on Home"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide active online status"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide comments everywhere"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide like counts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide paid partnership posts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide profile Story Highlights"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide shopping tags and promos"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide suggested accounts in DMs"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide suggested posts and netego units"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide suggested stories in tray"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide turn-on-notifications prompts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide typing indicator"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"High refresh rate display lock"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"High-quality photo and Story uploads"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Inspect hidden Story mentions"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Install beside Meta apps"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Keep DM scroll position on reply"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Keep screen on while playing video"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Liquid Glass navigation bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Media and ExoPlayer cache cleaner"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Offline usage insights"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Open links in external browser"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"PIN app lock and recents shield"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Passive follower snapshot tracker"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Per-app HTTP and SOCKS5 proxy"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Preserve post caption draft fix"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Reduce background wake-ups"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Remove Meta AI and Muse everywhere"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Remove build expired popup"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Restore trust on re-signed builds"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Runtime MobileConfig override engine"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Sanitize sharing links"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Save Instants to gallery and vault"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Skip ad-data consent reminders"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Stop endless Reels scrolling"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Suppress noisy refresh error toasts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"True AMOLED pure-black theme"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Unlimited replay for View Once media"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Unlock internal Developer Options"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"View Instants anonymously"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"View and save HD profile pictures"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"View disappearing DM media anonymously"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"View live streams anonymously"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"View stories anonymously"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"microG and GmsCore support"
+],
+[
+"com.instagram.android",
 "Kveld9 Extra",
 "AR Effects Slimmer"
 ],
@@ -39516,6 +40436,296 @@
 ],
 [
 "com.instagram.barcelona",
+"KazeXor",
+"Allow landscape & split-screen"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Allow screenshots everywhere"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"App lock (Biometric & PIN)"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Auto-reveal spoiler text"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Block background-return feed refresh"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Change app name"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Change package name"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Change version code"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Custom UI font scale"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Custom accent color"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Custom font"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Custom launcher icon"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Custom share domain"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"DM ghost mode \u2014 Hide read receipts"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"DM ghost mode \u2014 Hide typing indicator"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Dark theme palettes"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable HDR brightness boost"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable analytics"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable haptic feedback"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable screenshot detection"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable swipe to Search"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable video autoplay"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Disable video looping"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Double-back to exit"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Filter comments"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Filter feed posts"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Floating tab bar"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Full size profile pictures"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide Meta AI prompts"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide ads"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide feed trends & promo cards"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide ghost post bubbles"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide interest prompts"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide post buttons"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide suggested users"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide the Activity badge"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide the Create group button"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide the Instagram button"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Hide verified badges"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"High refresh rate (120Hz / 90Hz)"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Keep screen awake"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Max image quality"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"OLED night dimmer & warm filter"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Open links in browser"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Per-app HTTP proxy"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Pure black dark mode"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Recents & screenshot privacy shield"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Remove invasive permissions"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Remove share targets"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Remove the advertising ID"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Restore screens on re-signed builds"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Sanitize sharing links"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Save photos and videos"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Show exact post times"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Spoof SIM region"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Threads X0R header logo"
+],
+[
+"com.instagram.barcelona",
+"KazeXor",
+"Trust user-added certificates"
+],
+[
+"com.instagram.barcelona",
 "Zeldris",
 "Hide suggested accounts"
 ],
@@ -39563,6 +40773,11 @@
 "com.instantbits.cast.webvideo",
 "Mwbra130",
 "Unlock premium"
+],
+[
+"com.instaprime.android",
+"2738720 InstaPrime",
+"Disable update check"
 ],
 [
 "com.instaprime.android",
@@ -42237,6 +43452,16 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Back up every setting"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Back up settings automatically"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Choose what the bottom bar shows"
 ],
 [
@@ -42377,6 +43602,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Play Reddit videos that have no HLS playlist"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Play a YouTube video where Sync's player cannot"
 ],
 [
@@ -42473,6 +43703,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Stack a link post's picture over its title in columns"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Stop comments ghosting as a thread folds"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -43857,6 +45092,16 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"12-Zodiac Star Sign spoofer"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"35mm Half-Frame Diptych camera"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "3D LUT (.cube) cinema color grading"
 ],
 [
@@ -43967,12 +45212,22 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"Celebrity Star badge (self)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "Chat conversation export"
 ],
 [
 "com.locket.Locket",
 "KazeXor",
 "Chat ghost mode"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"CineStill 800T Halation, Light Leak & RGB FX"
 ],
 [
 "com.locket.Locket",
@@ -43988,6 +45243,11 @@
 "com.locket.Locket",
 "KazeXor",
 "Custom quick reactions"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Deep History cache, Birthday & client friend cap"
 ],
 [
 "com.locket.Locket",
@@ -44087,6 +45347,11 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"Ghost Friends detector & activity radar"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "Ghost mode"
 ],
 [
@@ -44152,7 +45417,17 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"Live 4-Shot Burst Photobooth Camera"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "Live camera filters (iOS & Film)"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Live photo badges (Battery, Love Counter & Music)"
 ],
 [
 "com.locket.Locket",
@@ -44187,6 +45462,11 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"Mechanical camera shutter sounds"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "Memories calendar, Favorites & Streak Guard"
 ],
 [
@@ -44207,6 +45487,11 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"Native UI Polish & Hidden UX Flags"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "Night Low-Light Boost & optical pro controls"
 ],
 [
@@ -44218,6 +45503,16 @@
 "com.locket.Locket",
 "KazeXor",
 "Notification privacy shield"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Now Playing Music spoofer"
+],
+[
+"com.locket.Locket",
+"KazeXor",
+"Panic privacy blur & shake-to-lock shield"
 ],
 [
 "com.locket.Locket",
@@ -44387,6 +45682,11 @@
 [
 "com.locket.Locket",
 "KazeXor",
+"Video Speed (Slow-Mo / 2\u00d7) & Mute Export"
+],
+[
+"com.locket.Locket",
+"KazeXor",
 "Video autoplay & data saver"
 ],
 [
@@ -44433,6 +45733,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Always-on flash (hold icon)"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Anti-unsend & keep deleted Lockets"
 ],
 [
 "com.locket.Locket",
@@ -44618,6 +45923,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Hide upgrade and invite prompts"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"High refresh rate & fast gallery"
 ],
 [
 "com.locket.Locket",
@@ -46520,6 +47830,26 @@
 "Unlock Earth Super Wallpaper"
 ],
 [
+"com.miui.miwallpaper.geometry",
+"MatthewRiley05",
+"Delay screen-off zoom-out (Geometry)"
+],
+[
+"com.miui.miwallpaper.geometry",
+"MatthewRiley05",
+"Geometry Super Wallpaper (AOSP)"
+],
+[
+"com.miui.miwallpaper.mars",
+"MatthewRiley05",
+"Delay screen-off zoom-out (Mars)"
+],
+[
+"com.miui.miwallpaper.mars",
+"MatthewRiley05",
+"Mars Super Wallpaper (AOSP)"
+],
+[
 "com.miui.miwallpaper.moon",
 "MatthewRiley05",
 "Delay screen-off zoom-out (Moon)"
@@ -46528,6 +47858,26 @@
 "com.miui.miwallpaper.moon",
 "MatthewRiley05",
 "Moon Super Wallpaper (AOSP)"
+],
+[
+"com.miui.miwallpaper.saturn",
+"MatthewRiley05",
+"Delay screen-off zoom-out (Saturn)"
+],
+[
+"com.miui.miwallpaper.saturn",
+"MatthewRiley05",
+"Saturn Super Wallpaper (AOSP)"
+],
+[
+"com.miui.miwallpaper.snowmountain",
+"MatthewRiley05",
+"Delay screen-off zoom-out (Snow Mountain)"
+],
+[
+"com.miui.miwallpaper.snowmountain",
+"MatthewRiley05",
+"Snow Mountain Super Wallpaper (AOSP)"
 ],
 [
 "com.miui.notes",
@@ -48157,6 +49507,11 @@
 [
 "com.netflix.mediaclient",
 "KazeXor",
+"Biometric & PIN app lock"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
 "Block UMA promo & upsell popups"
 ],
 [
@@ -48312,6 +49667,11 @@
 [
 "com.netflix.mediaclient",
 "KazeXor",
+"Horizontal swipe-to-seek gesture"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
 "Keep playing in background"
 ],
 [
@@ -48323,6 +49683,11 @@
 "com.netflix.mediaclient",
 "KazeXor",
 "Keep screen brightness"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Local watch-time binge guard"
 ],
 [
 "com.netflix.mediaclient",
@@ -48348,6 +49713,11 @@
 "com.netflix.mediaclient",
 "KazeXor",
 "Player A-B Loop & Quick Toolbox"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Player screen touch lock"
 ],
 [
 "com.netflix.mediaclient",
@@ -49745,6 +51115,21 @@
 "Use device date & time"
 ],
 [
+"com.oceanwing.FDMPrint",
+"Artur9010",
+"Disable telemetry"
+],
+[
+"com.oceanwing.FDMPrint",
+"Artur9010",
+"Remove file handler registration"
+],
+[
+"com.oceanwing.FDMPrint",
+"Artur9010",
+"Remove promotional popups"
+],
+[
 "com.oceanwing.battery.cam",
 "Mlkem",
 "Auto-confirm Eufy mobile-data streaming"
@@ -50420,6 +51805,11 @@
 "Install next to ChatGPT"
 ],
 [
+"com.openai.chatgpt",
+"ZevroGD",
+"Custom dark theme"
+],
+[
 "com.openbubbles.messaging",
 "MrCool-888",
 "Classic reply menu"
@@ -50758,6 +52148,16 @@
 "com.overlook.android.fing",
 "FyfixCOM FYFIX",
 "Fing Premium"
+],
+[
+"com.overlook.android.fing",
+"NotknownnA",
+"Disable telemetry"
+],
+[
+"com.overlook.android.fing",
+"NotknownnA",
+"Enable premium"
 ],
 [
 "com.overlook.android.fing",
@@ -58802,7 +60202,17 @@
 [
 "com.soundcloud.android",
 "KazeXor",
+"Auto-switch EQ per audio output"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
 "Battery optimization (polling & Wi-Fi lock)"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Biometric & PIN app lock"
 ],
 [
 "com.soundcloud.android",
@@ -58853,6 +60263,11 @@
 "com.soundcloud.android",
 "KazeXor",
 "Disable screenshot share sheet"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Double-tap artwork to seek"
 ],
 [
 "com.soundcloud.android",
@@ -58932,6 +60347,11 @@
 [
 "com.soundcloud.android",
 "KazeXor",
+"In-player X0R Quick Studio Dock"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
 "Keep screen awake & Night dimmer"
 ],
 [
@@ -58978,6 +60398,11 @@
 "com.soundcloud.android",
 "KazeXor",
 "Remove Phone State permission"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Resume long mixes & podcasts"
 ],
 [
 "com.soundcloud.android",
@@ -59458,6 +60883,211 @@
 "com.spotify.music",
 "JohnInNL",
 "Use the Premium plan icon"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"120Hz / 90Hz high refresh rate"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"A-B section loop"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Android Auto support (All car hosts)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Audio Studio DSP (EQ, Bass & Loudness)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Audio-only mode (Disable Canvas & video)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Auto-pause on headset disconnect"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Auto-skip explicit tracks"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Auto-skip music videos"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Biometric / PIN lock & Recents shield"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Change package name (Side-by-side install)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Custom AMOLED & curated dark palettes"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Custom app font & UI scale studio"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Custom launcher app name"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Dark & AMOLED Now Playing player"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Disable Play Store auto-updates"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Disable Smart Shuffle default"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Disable haptic feedback"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Double-back to exit"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Fix third-party launchers widgets"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Floating X0R quick-access button"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Hide music video shelves on Home"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Hide podcasts & audiobooks shelves"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Home pull-to-refresh"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Keep Repeat One across track changes"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Long-press volume keys to skip tracks"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Minimal data saver (Block cover images)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Native song speed menu (Zephyr)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Now Playing scroll lock button"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Offline local listening statistics"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Orientation lock & car landscape mode"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Play a random song from Library"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Play along with other apps"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Restore Home scroll position"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Sanitize sharing & copied links"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Screen comfort & OLED night dimmer"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Shake phone to skip or pause"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Shuffle+ (True random shuffle)"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Shuffle+ from car & external controls"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Sleep timer dial & fade-out"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Trash Bin (Auto-skip songs & artists)"
 ],
 [
 "com.spotify.music",
@@ -69147,6 +70777,11 @@
 [
 "com.viber.voip",
 "Hxreborn",
+"Fix chat time after draft"
+],
+[
+"com.viber.voip",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -69163,6 +70798,11 @@
 "com.viber.voip",
 "Hxreborn",
 "Hide Polish message"
+],
+[
+"com.viber.voip",
+"Hxreborn",
+"Hide Viber Dating"
 ],
 [
 "com.viber.voip",
@@ -75717,6 +77357,11 @@
 [
 "com.zhiliaoapp.musically.go",
 "Hushfeed",
+"Double-tap controls"
+],
+[
+"com.zhiliaoapp.musically.go",
+"Hushfeed",
 "Downloads"
 ],
 [
@@ -75743,6 +77388,11 @@
 "com.zhiliaoapp.musically.go",
 "Hushfeed",
 "Network request report"
+],
+[
+"com.zhiliaoapp.musically.go",
+"Hushfeed",
+"Remember clear display"
 ],
 [
 "com.zhiliaoapp.musically.go",
@@ -75992,6 +77642,16 @@
 [
 "com.zing.zalo",
 "KazeXor",
+"Confirm send guard"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Contact notes"
+],
+[
+"com.zing.zalo",
+"KazeXor",
 "Conversation glass menu"
 ],
 [
@@ -76113,6 +77773,11 @@
 "com.zing.zalo",
 "KazeXor",
 "Expand multi-select limit"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Fast notifications"
 ],
 [
 "com.zing.zalo",
@@ -76272,6 +77937,11 @@
 [
 "com.zing.zalo",
 "KazeXor",
+"Inline message translator"
+],
+[
+"com.zing.zalo",
+"KazeXor",
 "Instant delete effect"
 ],
 [
@@ -76303,6 +77973,11 @@
 "com.zing.zalo",
 "KazeXor",
 "Mark as read from notifications"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Message bookmarks"
 ],
 [
 "com.zing.zalo",
@@ -76352,6 +78027,11 @@
 [
 "com.zing.zalo",
 "KazeXor",
+"Offline chat exporter"
+],
+[
+"com.zing.zalo",
+"KazeXor",
 "One-tap Ghost Mode"
 ],
 [
@@ -76363,6 +78043,11 @@
 "com.zing.zalo",
 "KazeXor",
 "Passcode relock grace"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Per-contact sounds"
 ],
 [
 "com.zing.zalo",
@@ -76412,6 +78097,11 @@
 [
 "com.zing.zalo",
 "KazeXor",
+"Save sticker/GIF"
+],
+[
+"com.zing.zalo",
+"KazeXor",
 "Search recent contacts grid"
 ],
 [
@@ -76432,6 +78122,16 @@
 [
 "com.zing.zalo",
 "KazeXor",
+"Smart auto-reply"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Strip photo EXIF"
+],
+[
+"com.zing.zalo",
+"KazeXor",
 "Unlimited quick messages"
 ],
 [
@@ -76448,6 +78148,11 @@
 "com.zing.zalo",
 "KazeXor",
 "View online status privately"
+],
+[
+"com.zing.zalo",
+"KazeXor",
+"Voice note tools"
 ],
 [
 "com.zing.zalo",
@@ -83778,6 +85483,11 @@
 "net.daylio",
 "GinDoki19",
 "Remove tracking & marketing"
+],
+[
+"net.daylio",
+"Rimixyz",
+"Unlock premium"
 ],
 [
 "net.dinglisch.android.taskerm",
