@@ -1,15 +1,9 @@
 {
- "[\"com.instaprime.android\", \"2738720 InstaPrime\", \"App name: Instagram\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.instaprime.android\", \"2738720 InstaPrime\", \"Disable ads\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.instaprime.android\", \"2738720 InstaPrime\", \"Disable analytics and trackers\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.instaprime.android\", \"2738720 InstaPrime\", \"Unlock Premium\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.ion.tv\", \"Amfakh\", \"Channel keys\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.ion.tv\", \"Amfakh\", \"Disable analytics\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.ion.tv\", \"Amfakh\", \"Fix playlist loading\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.ion.tv\", \"Amfakh\", \"Hide community and donation bar\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.ion.tv\", \"Amfakh\", \"Hide popups\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.ion.tv\", \"Amfakh\", \"Hide update popup\"]": "2026-12-06T18:38:11.181797+00:00",
- "[\"com.vphoneos.titan\", \"FyfixCOM FYFIX\", \"Unlock VPhoneOS VIP\"]": "2026-12-07T03:14:17.956681+00:00",
- "[\"com.vphoneos.titan\", \"FyfixCOM FYFIX\", \"VPhoneOS Disable Ads\"]": "2026-12-07T03:14:17.956681+00:00",
- "[\"com.vphoneos.titan\", \"FyfixCOM FYFIX\", \"VPhoneOS Reduce Tracking (manifest opt-outs)\"]": "2026-12-07T03:14:17.956681+00:00"
+ "[\"__universal__\", \"Sjshb57\", \"Fix pairip manifest\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"__universal__\", \"Sjshb57\", \"Remove pairip resources\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"com.aurora.store\", \"Better-Patched\", \"AMOLED theme\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"com.aurora.store\", \"Better-Patched\", \"Dhizuku & native installer picker\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"com.fctv77.app\", \"GinDoki19\", \"Allow patched install\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"com.fctv77.app\", \"GinDoki19\", \"Remove stream ads\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"com.playz.tv\", \"GinDoki19\", \"Clear search on navigation\"]": "2026-12-07T23:42:59.605169+00:00"
 }
