@@ -5,5 +5,7 @@
  "[\"com.aurora.store\", \"Better-Patched\", \"Dhizuku & native installer picker\"]": "2026-12-07T23:42:59.605169+00:00",
  "[\"com.fctv77.app\", \"GinDoki19\", \"Allow patched install\"]": "2026-12-07T23:42:59.605169+00:00",
  "[\"com.fctv77.app\", \"GinDoki19\", \"Remove stream ads\"]": "2026-12-07T23:42:59.605169+00:00",
- "[\"com.playz.tv\", \"GinDoki19\", \"Clear search on navigation\"]": "2026-12-07T23:42:59.605169+00:00"
+ "[\"com.playz.tv\", \"GinDoki19\", \"Clear search on navigation\"]": "2026-12-07T23:42:59.605169+00:00",
+ "[\"__universal__\", \"Ayufa\", \"Disable Sentry telemetry\"]": "2026-12-08T21:51:24.926669+00:00",
+ "[\"com.gamevil.punchhero.glo\", \"REP-Julian\", \"Punch Hero | Fix Skill Unlock Popup\"]": "2026-12-08T21:51:24.926669+00:00"
 }

@@ -10352,7 +10352,17 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Fix search history download icon flicker"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Hide bottom bar tabs"
+],
+[
+"com.apple.android.music",
+"Nich87",
+"Immersive player"
 ],
 [
 "com.apple.android.music",
@@ -10937,6 +10947,11 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Dynamic smart caching"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Expressive Material 3 albums, artists & my tracks"
 ],
 [
@@ -10988,6 +11003,11 @@
 "com.aspiro.tidal",
 "Ninocss",
 "M3 homepage"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"M3 homescreen widgets"
 ],
 [
 "com.aspiro.tidal",
@@ -11272,6 +11292,31 @@
 [
 "com.audiomack",
 "Hxreborn",
+"Unlock premium"
+],
+[
+"com.audiomack",
+"Sqzass",
+"AMOLED dark theme"
+],
+[
+"com.audiomack",
+"Sqzass",
+"Change accent color"
+],
+[
+"com.audiomack",
+"Sqzass",
+"Export downloaded songs"
+],
+[
+"com.audiomack",
+"Sqzass",
+"GmsCore support"
+],
+[
+"com.audiomack",
+"Sqzass",
 "Unlock premium"
 ],
 [
@@ -13243,6 +13288,11 @@
 "com.brave.browser",
 "Kveld9",
 "Brave Origin"
+],
+[
+"com.brave.browser",
+"Kveld9",
+"Brave Privacy Permissions"
 ],
 [
 "com.brave.browser",
@@ -16038,6 +16088,26 @@
 "com.clover.daysmatter",
 "MightyMich",
 "Unlock Pro Features"
+],
+[
+"com.clue.android",
+"Nibih",
+"Disable trackers and analytics"
+],
+[
+"com.clue.android",
+"Nibih",
+"GmsCore support"
+],
+[
+"com.clue.android",
+"Nibih",
+"Hide promotional popups and sales"
+],
+[
+"com.clue.android",
+"Nibih",
+"Unlock Plus"
 ],
 [
 "com.cnbc.client",
@@ -19047,6 +19117,11 @@
 [
 "com.discord",
 "FyfixCOM Fifix",
+"Auto-close server folders"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
 "Auto-mute / deafen on voice join"
 ],
 [
@@ -19502,7 +19577,17 @@
 [
 "com.discord",
 "FyfixCOM Fifix",
+"Local last seen tracker"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
 "Local message bookmarks"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Local user nicknames"
 ],
 [
 "com.discord",
@@ -19528,6 +19613,11 @@
 "com.discord",
 "FyfixCOM Fifix",
 "Message links list"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Mute keywords & long messages"
 ],
 [
 "com.discord",
@@ -20467,7 +20557,22 @@
 [
 "com.discord",
 "KazeXor",
+"Accidental ALL-CAPS normalizer"
+],
+[
+"com.discord",
+"KazeXor",
 "Account & server creation dates"
+],
+[
+"com.discord",
+"KazeXor",
+"Adaptive OLED burn-in micro-shift"
+],
+[
+"com.discord",
+"KazeXor",
+"Alert when removed (friend/server)"
 ],
 [
 "com.discord",
@@ -20482,7 +20587,22 @@
 [
 "com.discord",
 "KazeXor",
+"Always trust links & files (opt-in)"
+],
+[
+"com.discord",
+"KazeXor",
+"Android 14-17 screenshare FGS fix"
+],
+[
+"com.discord",
+"KazeXor",
 "Anonymous upload file names"
+],
+[
+"com.discord",
+"KazeXor",
+"Auto-close server folders (Accordion)"
 ],
 [
 "com.discord",
@@ -20492,7 +20612,52 @@
 [
 "com.discord",
 "KazeXor",
+"Auto-compress large media uploads"
+],
+[
+"com.discord",
+"KazeXor",
+"Auto-leave empty voice calls"
+],
+[
+"com.discord",
+"KazeXor",
+"Auto-leave voice after long deafen"
+],
+[
+"com.discord",
+"KazeXor",
 "Auto-mute / deafen on voice join"
+],
+[
+"com.discord",
+"KazeXor",
+"Auto-mute newly joined servers"
+],
+[
+"com.discord",
+"KazeXor",
+"Auto-spoiler media uploads"
+],
+[
+"com.discord",
+"KazeXor",
+"Avatars in typing bar"
+],
+[
+"com.discord",
+"KazeXor",
+"Banners in Do Not Disturb"
+],
+[
+"com.discord",
+"KazeXor",
+"Better You bar shortcuts"
+],
+[
+"com.discord",
+"KazeXor",
+"Better friend list online counter"
 ],
 [
 "com.discord",
@@ -20517,7 +20682,42 @@
 [
 "com.discord",
 "KazeXor",
+"Bluetooth A2DP call clarity"
+],
+[
+"com.discord",
+"KazeXor",
+"Bring back Tenor GIFs"
+],
+[
+"com.discord",
+"KazeXor",
+"Browse & save server emojis & stickers"
+],
+[
+"com.discord",
+"KazeXor",
+"Call connect & join haptic vibration"
+],
+[
+"com.discord",
+"KazeXor",
+"Capitalize sentence start on send"
+],
+[
+"com.discord",
+"KazeXor",
+"Clamp accidental repeated characters"
+],
+[
+"com.discord",
+"KazeXor",
 "Clean channel names"
+],
+[
+"com.discord",
+"KazeXor",
+"Clean chat input buttons"
 ],
 [
 "com.discord",
@@ -20527,7 +20727,62 @@
 [
 "com.discord",
 "KazeXor",
+"Clean username flair & clan tags"
+],
+[
+"com.discord",
+"KazeXor",
+"Community icon packs engine"
+],
+[
+"com.discord",
+"KazeXor",
+"Composer Markdown & timestamp preview"
+],
+[
+"com.discord",
+"KazeXor",
+"Confirm leaving group DMs"
+],
+[
+"com.discord",
+"KazeXor",
 "Confirm reactions & voice calls"
+],
+[
+"com.discord",
+"KazeXor",
+"Convert text emoticons to shortcodes"
+],
+[
+"com.discord",
+"KazeXor",
+"Copy Spotify track & 640px cover art"
+],
+[
+"com.discord",
+"KazeXor",
+"Copy bot & webhook embeds"
+],
+[
+"com.discord",
+"KazeXor",
+"Copy code blocks cleanly"
+],
+[
+"com.discord",
+"KazeXor",
+"Copy message with author & time"
+],
+[
+"com.discord",
+"KazeXor",
+"Copy profile bios (selectable)"
+],
+[
+"com.discord",
+"KazeXor",
+"Copy profile info & connections"
 ],
 [
 "com.discord",
@@ -20537,7 +20792,42 @@
 [
 "com.discord",
 "KazeXor",
+"Custom JSON themes engine"
+],
+[
+"com.discord",
+"KazeXor",
 "Custom app name & notification accent"
+],
+[
+"com.discord",
+"KazeXor",
+"Custom chat wallpapers"
+],
+[
+"com.discord",
+"KazeXor",
+"Custom idle timeout"
+],
+[
+"com.discord",
+"KazeXor",
+"Custom status presets"
+],
+[
+"com.discord",
+"KazeXor",
+"Custom text macros & replacements"
+],
+[
+"com.discord",
+"KazeXor",
+"Custom wave & welcome message"
+],
+[
+"com.discord",
+"KazeXor",
+"Direct friend invite links manager"
 ],
 [
 "com.discord",
@@ -20552,7 +20842,67 @@
 [
 "com.discord",
 "KazeXor",
+"Discord timestamp builder sheet"
+],
+[
+"com.discord",
+"KazeXor",
 "Double-back exit guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Double-tap message gestures"
+],
+[
+"com.discord",
+"KazeXor",
+"Download voice messages button"
+],
+[
+"com.discord",
+"KazeXor",
+"Duplicate message send guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Dyslexia & Bionic reading mode"
+],
+[
+"com.discord",
+"KazeXor",
+"Edit message text locally"
+],
+[
+"com.discord",
+"KazeXor",
+"Edit servers locally"
+],
+[
+"com.discord",
+"KazeXor",
+"Encrypted local X0R metadata vault"
+],
+[
+"com.discord",
+"KazeXor",
+"Enhanced developer mode"
+],
+[
+"com.discord",
+"KazeXor",
+"Exact message timestamps (seconds & edit)"
+],
+[
+"com.discord",
+"KazeXor",
+"Expandable tall message bar"
+],
+[
+"com.discord",
+"KazeXor",
+"Favourite any image or video"
 ],
 [
 "com.discord",
@@ -20562,12 +20912,42 @@
 [
 "com.discord",
 "KazeXor",
+"Fix unknown mentions (@unknown-user)"
+],
+[
+"com.discord",
+"KazeXor",
 "Floating X0R quick-access pill"
 ],
 [
 "com.discord",
 "KazeXor",
+"Focus & deep-work workspaces"
+],
+[
+"com.discord",
+"KazeXor",
+"Force Krisp fullband noise cancellation"
+],
+[
+"com.discord",
+"KazeXor",
+"Freeze animated stickers in chat"
+],
+[
+"com.discord",
+"KazeXor",
+"Full typing usernames"
+],
+[
+"com.discord",
+"KazeXor",
 "Full-resolution image loading"
+],
+[
+"com.discord",
+"KazeXor",
+"Full-screen chat in landscape"
 ],
 [
 "com.discord",
@@ -20597,12 +20977,42 @@
 [
 "com.discord",
 "KazeXor",
+"Hide incoming typing indicator bar"
+],
+[
+"com.discord",
+"KazeXor",
+"Hide individual message locally"
+],
+[
+"com.discord",
+"KazeXor",
+"Hide server onboarding checklists"
+],
+[
+"com.discord",
+"KazeXor",
 "Hide system join & boost notices"
 ],
 [
 "com.discord",
 "KazeXor",
 "Install beside stock Discord (Clone)"
+],
+[
+"com.discord",
+"KazeXor",
+"Invite link inspector"
+],
+[
+"com.discord",
+"KazeXor",
+"Invite link send guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Jump to first message"
 ],
 [
 "com.discord",
@@ -20617,7 +21027,87 @@
 [
 "com.discord",
 "KazeXor",
+"Live character counter pill"
+],
+[
+"com.discord",
+"KazeXor",
+"Live voice call timer badge"
+],
+[
+"com.discord",
+"KazeXor",
+"Local @roll & @flip shortcuts"
+],
+[
+"com.discord",
+"KazeXor",
+"Local keyword highlights & alerts"
+],
+[
+"com.discord",
+"KazeXor",
 "Local message bookmarks & word filter"
+],
+[
+"com.discord",
+"KazeXor",
+"Local milestones & friendly actions"
+],
+[
+"com.discord",
+"KazeXor",
+"Local user nicknames"
+],
+[
+"com.discord",
+"KazeXor",
+"Long message wall guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Mass mention & role ping guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Material You dynamic colors"
+],
+[
+"com.discord",
+"KazeXor",
+"Message highlight gutter styling"
+],
+[
+"com.discord",
+"KazeXor",
+"Message links extractor sheet"
+],
+[
+"com.discord",
+"KazeXor",
+"Message reminders (Remind me later)"
+],
+[
+"com.discord",
+"KazeXor",
+"Metered-network data saver guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Mobile Ctrl+K fuzzy omni-switcher"
+],
+[
+"com.discord",
+"KazeXor",
+"Mod raid protection: pause invites"
+],
+[
+"com.discord",
+"KazeXor",
+"Mutual group DMs on profiles"
 ],
 [
 "com.discord",
@@ -20632,6 +21122,36 @@
 [
 "com.discord",
 "KazeXor",
+"Offline cached chat exporter"
+],
+[
+"com.discord",
+"KazeXor",
+"Offline channel catch-up digest"
+],
+[
+"com.discord",
+"KazeXor",
+"One-handed bottom-edge gestures"
+],
+[
+"com.discord",
+"KazeXor",
+"Open Spotify links directly in app"
+],
+[
+"com.discord",
+"KazeXor",
+"PII & payment check before sending"
+],
+[
+"com.discord",
+"KazeXor",
+"Passive local last-seen & Go-Live"
+],
+[
+"com.discord",
+"KazeXor",
 "Passkey re-sign compatibility hint"
 ],
 [
@@ -20642,7 +21162,32 @@
 [
 "com.discord",
 "KazeXor",
+"Per-channel chat density & scale"
+],
+[
+"com.discord",
+"KazeXor",
+"Performance & speed booster"
+],
+[
+"com.discord",
+"KazeXor",
+"Permissions viewer"
+],
+[
+"com.discord",
+"KazeXor",
 "Persistent unsent drafts"
+],
+[
+"com.discord",
+"KazeXor",
+"Personal note badges in chat"
+],
+[
+"com.discord",
+"KazeXor",
+"Pin DMs to top"
 ],
 [
 "com.discord",
@@ -20652,7 +21197,22 @@
 [
 "com.discord",
 "KazeXor",
+"Pinned favorite channels"
+],
+[
+"com.discord",
+"KazeXor",
 "Prevent AFK voice disconnect"
+],
+[
+"com.discord",
+"KazeXor",
+"Prevent voice note cancel"
+],
+[
+"com.discord",
+"KazeXor",
+"Preview Discord message links"
 ],
 [
 "com.discord",
@@ -20667,7 +21227,57 @@
 [
 "com.discord",
 "KazeXor",
+"Quick privacy control panel"
+],
+[
+"com.discord",
+"KazeXor",
+"Quick reply text snippets"
+],
+[
+"com.discord",
+"KazeXor",
+"Quick spoiler shortcut (!!text!!)"
+],
+[
+"com.discord",
+"KazeXor",
+"Quick text transforms"
+],
+[
+"com.discord",
+"KazeXor",
+"Quiet notification banners in calls"
+],
+[
+"com.discord",
+"KazeXor",
 "Quiet replies (default ping OFF)"
+],
+[
+"com.discord",
+"KazeXor",
+"Read all button"
+],
+[
+"com.discord",
+"KazeXor",
+"Reanimated 4 & navigation animation engine"
+],
+[
+"com.discord",
+"KazeXor",
+"Recent channels & DMs switcher"
+],
+[
+"com.discord",
+"KazeXor",
+"Reduce chat & sticker motion"
+],
+[
+"com.discord",
+"KazeXor",
+"Remove anything UI editor"
 ],
 [
 "com.discord",
@@ -20677,7 +21287,67 @@
 [
 "com.discord",
 "KazeXor",
+"Reverse image search"
+],
+[
+"com.discord",
+"KazeXor",
+"Role info, copy & cached members"
+],
+[
+"com.discord",
+"KazeXor",
+"Safe screenshots redactor"
+],
+[
+"com.discord",
+"KazeXor",
+"Save avatars, banners & server icons"
+],
+[
+"com.discord",
+"KazeXor",
+"Save message attachments"
+],
+[
+"com.discord",
+"KazeXor",
+"Scheduled quiet hours"
+],
+[
+"com.discord",
+"KazeXor",
+"Search message on web"
+],
+[
+"com.discord",
+"KazeXor",
+"Selective copy & quote to draft"
+],
+[
+"com.discord",
+"KazeXor",
+"Send audio files as voice messages"
+],
+[
+"com.discord",
+"KazeXor",
+"Send messages silently (@silent)"
+],
+[
+"com.discord",
+"KazeXor",
 "Send safety & secret guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Server & chat header clock"
+],
+[
+"com.discord",
+"KazeXor",
+"Server info & member count sheet"
 ],
 [
 "com.discord",
@@ -20687,12 +21357,187 @@
 [
 "com.discord",
 "KazeXor",
+"Share message as formatted quote"
+],
+[
+"com.discord",
+"KazeXor",
+"Show device indicators"
+],
+[
+"com.discord",
+"KazeXor",
+"Show file sizes when attaching"
+],
+[
+"com.discord",
+"KazeXor",
+"Show me your name format"
+],
+[
+"com.discord",
+"KazeXor",
+"Show owner & mod staff tags"
+],
+[
+"com.discord",
+"KazeXor",
+"Show pronouns next to names"
+],
+[
+"com.discord",
+"KazeXor",
+"Show timeout duration badges"
+],
+[
+"com.discord",
+"KazeXor",
+"Skip block & ignore confirmation"
+],
+[
+"com.discord",
+"KazeXor",
+"Skip pin & unpin confirmation"
+],
+[
+"com.discord",
+"KazeXor",
+"Smart clipboard paste inspector"
+],
+[
+"com.discord",
+"KazeXor",
+"Soften harsh dark role colors"
+],
+[
+"com.discord",
+"KazeXor",
 "Split long messages automatically"
 ],
 [
 "com.discord",
 "KazeXor",
+"Startup, heap & upload-stall profiler"
+],
+[
+"com.discord",
+"KazeXor",
+"Strip trackers from copied links"
+],
+[
+"com.discord",
+"KazeXor",
+"Suppress link previews on send"
+],
+[
+"com.discord",
+"KazeXor",
+"System & custom emoji pack"
+],
+[
+"com.discord",
+"KazeXor",
+"System & custom font override"
+],
+[
+"com.discord",
+"KazeXor",
+"Tap @mentions in composer"
+],
+[
+"com.discord",
+"KazeXor",
+"Thermal & low-battery governor"
+],
+[
+"com.discord",
+"KazeXor",
+"Tidy extra spaces & blank lines"
+],
+[
+"com.discord",
+"KazeXor",
+"Translate incoming messages"
+],
+[
+"com.discord",
+"KazeXor",
+"Translate outgoing messages (/tr)"
+],
+[
+"com.discord",
+"KazeXor",
+"Unfriend & friend request guard"
+],
+[
+"com.discord",
+"KazeXor",
+"Unread & mentions unified inbox"
+],
+[
+"com.discord",
+"KazeXor",
+"User activity watchlist alerts"
+],
+[
+"com.discord",
+"KazeXor",
+"User local timezones"
+],
+[
+"com.discord",
+"KazeXor",
+"Video PiP & media playback controls"
+],
+[
+"com.discord",
+"KazeXor",
+"View raw JSON data (PII-redacted)"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice call sleep timer"
+],
+[
+"com.discord",
+"KazeXor",
 "Voice call timer & alone alert"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice call wellness suite"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice channel join & leave alerts"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice channel options (volume/output/sounds)"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice channel status editor"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice mono downmix & spike limiter"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice volume boost (up to 400%)"
+],
+[
+"com.discord",
+"KazeXor",
+"Volume-key push-to-mute in calls"
 ],
 [
 "com.discord",
@@ -21418,6 +22263,11 @@
 "com.discord",
 "Nich87",
 "Message translation"
+],
+[
+"com.discord",
+"Sunbird-Tools",
+"Sunbird"
 ],
 [
 "com.discord",
@@ -22360,6 +23210,11 @@
 "VIP Club Unlocked"
 ],
 [
+"com.donetick.app",
+"Wouter0100",
+"Client certificate (mTLS)"
+],
+[
 "com.doovera.eujianbrowser",
 "Plyrs1",
 "Allow System UI"
@@ -22982,7 +23837,17 @@
 [
 "com.duolingo",
 "Hyzor",
+"AMOLED dark theme"
+],
+[
+"com.duolingo",
+"Hyzor",
 "Disable dynamic app icon"
+],
+[
+"com.duolingo",
+"Hyzor",
+"Disable tracking"
 ],
 [
 "com.duolingo",
@@ -23343,6 +24208,21 @@
 "com.eakteam.networkmanager.pro",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.eartraining.pitchtrainer",
+"HaiGH-Space",
+"MicroG Auth & Play Services Bypass"
+],
+[
+"com.eartraining.pitchtrainer",
+"HaiGH-Space",
+"Remove PairIP Protection"
+],
+[
+"com.eartraining.pitchtrainer",
+"HaiGH-Space",
+"Unlock Premium"
 ],
 [
 "com.easybrain.sudoku.android",
@@ -25176,6 +26056,11 @@
 ],
 [
 "com.facebook.katana",
+"Just-a-lurker Facebook",
+"Fix internal links after re-signing"
+],
+[
+"com.facebook.katana",
 "KazeXor",
 "AMOLED pure black dark theme"
 ],
@@ -25188,6 +26073,11 @@
 "com.facebook.katana",
 "KazeXor",
 "Biometric/PIN lock & Recents shield"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Block Instant Games ads"
 ],
 [
 "com.facebook.katana",
@@ -25207,6 +26097,11 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Block promotional notifications"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Block screenshot & recording detection"
 ],
 [
@@ -25217,7 +26112,32 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Disable Audience Network"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Disable Play Store updates"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Don't save search history"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Don't send reel watch history"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Floating X0R pill & double-back guard"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Following feed on Home"
 ],
 [
 "com.facebook.katana",
@@ -25232,6 +26152,11 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide Meta AI comment summaries"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide Reels in news feed"
 ],
 [
@@ -25242,12 +26167,37 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide carrier data banners"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide chat read receipts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide posts by custom keywords"
 ],
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide reel interest prompts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide seen posts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide sponsored posts (Feed)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide sponsored profile posts"
 ],
 [
 "com.facebook.katana",
@@ -25262,12 +26212,42 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide tab badges"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide the Get Messenger card"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide the Reels tab dot"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide typing indicator"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Install beside stock Facebook (Clone)"
 ],
 [
 "com.facebook.katana",
 "KazeXor",
+"Keep post dates"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Liquid glass floating tab bar"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Longer music on photo stories"
 ],
 [
 "com.facebook.katana",
@@ -25282,7 +26262,17 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Original quality chat media"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Sanitize shared links (strip tracking)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Save files to Downloads"
 ],
 [
 "com.facebook.katana",
@@ -25292,7 +26282,47 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Show View profile on Marketplace sellers"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Skip location prompts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Stop update prompts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Tag suggestions only after @"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Turn off blinding HDR brightness"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Turn off haptics"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Upload Stories in HD"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Use the phone's emoji"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"View stories anonymously"
 ],
 [
 "com.facebook.katana",
@@ -26281,6 +27311,36 @@
 ],
 [
 "com.facebook.orca",
+"Just-a-lurker Messenger",
+"Block ad telemetry"
+],
+[
+"com.facebook.orca",
+"Just-a-lurker Messenger",
+"Disable Audience Network"
+],
+[
+"com.facebook.orca",
+"Just-a-lurker Messenger",
+"Hide business and marketing ads"
+],
+[
+"com.facebook.orca",
+"Just-a-lurker Messenger",
+"Hide inbox and thread promotions"
+],
+[
+"com.facebook.orca",
+"Just-a-lurker Messenger",
+"Install beside Meta's apps"
+],
+[
+"com.facebook.orca",
+"Just-a-lurker Messenger",
+"Remove QuickSnap"
+],
+[
+"com.facebook.orca",
 "KazeXor",
 "AMOLED pure black theme"
 ],
@@ -26403,6 +27463,11 @@
 "com.facebook.orca",
 "KazeXor",
 "Customize message actions"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Disable Audience Network"
 ],
 [
 "com.facebook.orca",
@@ -26863,6 +27928,11 @@
 "com.facebook.orca",
 "KazeXor",
 "Remove Meta AI"
+],
+[
+"com.facebook.orca",
+"KazeXor",
+"Remove QuickSnap"
 ],
 [
 "com.facebook.orca",
@@ -28298,6 +29368,31 @@
 "com.fueled.afterlight",
 "Hxreborn",
 "Unlock Pro"
+],
+[
+"com.fun.mxw",
+"Quetzalcoatl82",
+"Bypass appkey"
+],
+[
+"com.fun.mxw",
+"Quetzalcoatl82",
+"Disattiva pubblicit\u00e0"
+],
+[
+"com.fun.mxw",
+"Quetzalcoatl82",
+"Disattiva telemetria"
+],
+[
+"com.fun.mxw",
+"Quetzalcoatl82",
+"Firma originale"
+],
+[
+"com.fun.mxw",
+"Quetzalcoatl82",
+"Italiano"
 ],
 [
 "com.fundevs.app.mediaconverter",
@@ -30196,6 +31291,21 @@
 ],
 [
 "com.google.android.apps.maps",
+"Darkfakinaway69",
+"Navigation voice engine"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"Patch log"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"Saved Home and Work"
+],
+[
+"com.google.android.apps.maps",
 "Fangkampanat",
 "BYD native battery experiment"
 ],
@@ -31665,6 +32775,21 @@
 "OLED black mode"
 ],
 [
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69",
+"MicroG-RE support"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69",
+"Patch log"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69",
+"USB drives"
+],
+[
 "com.google.android.apps.nexuslauncher",
 "Bearinmind",
 "Icon pack"
@@ -31887,6 +33012,11 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Auto-download AI models"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Biometric & PIN app lock"
 ],
 [
@@ -31927,6 +33057,11 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Exynos video encoder compatibility"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Fix DCIM folder classification"
 ],
 [
@@ -31942,7 +33077,17 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Floating tab bar"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "GmsCore / MicroG-RE support"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Google Photos toolkit"
 ],
 [
 "com.google.android.apps.photos",
@@ -31997,12 +33142,22 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Phenotype flag manager"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Privacy recents shield"
 ],
 [
 "com.google.android.apps.photos",
 "KazeXor",
 "Remove telemetry & analytics"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Restore Made for You & creation downloads"
 ],
 [
 "com.google.android.apps.photos",
@@ -32017,7 +33172,27 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Spoof features"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Storage & cache cleaner"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Story fonts & Memory carousel"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Timeline folder filter"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Upload photos only"
 ],
 [
 "com.google.android.apps.photos",
@@ -32053,6 +33228,26 @@
 "com.google.android.apps.photos",
 "Mian196",
 "Custom branding"
+],
+[
+"com.google.android.apps.photos",
+"Mjyoke1111",
+"AMOLED dark theme"
+],
+[
+"com.google.android.apps.photos",
+"Mjyoke1111",
+"Custom branding"
+],
+[
+"com.google.android.apps.photos",
+"Mjyoke1111",
+"GmsCore support"
+],
+[
+"com.google.android.apps.photos",
+"Mjyoke1111",
+"Morphe Core"
 ],
 [
 "com.google.android.apps.pixel.nowplaying",
@@ -32118,6 +33313,16 @@
 "com.google.android.apps.youtube.music",
 "Big1mosha",
 "Self-hosted scrobbling"
+],
+[
+"com.google.android.apps.youtube.music",
+"Darkfakinaway69",
+"Assistant autoplay"
+],
+[
+"com.google.android.apps.youtube.music",
+"Darkfakinaway69",
+"Patch log"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -32471,6 +33676,11 @@
 ],
 [
 "com.google.android.apps.youtube.music",
+"Otonieru",
+"UI density from MyLauncher"
+],
+[
+"com.google.android.apps.youtube.music",
 "PatchLab",
 "AI DJ - Signature Experience"
 ],
@@ -32628,6 +33838,11 @@
 "com.google.android.apps.youtube.music",
 "iAmGodKiller",
 "M3 Redesign addon"
+],
+[
+"com.google.android.apps.youtube.music",
+"iAmGodKiller",
+"Playlist song like button"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -33212,6 +34427,11 @@
 [
 "com.google.android.inputmethod.latin",
 "Bin0culars",
+"Custom keyboard height"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
 "Don't keep Rambler voice clips"
 ],
 [
@@ -33222,12 +34442,67 @@
 [
 "com.google.android.inputmethod.latin",
 "Bin0culars",
+"Free cursor"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Full keyboard option"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Grammar check"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Hide Gboard tips and promos"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
 "Hide Rambler promos"
 ],
 [
 "com.google.android.inputmethod.latin",
 "Bin0culars",
 "Keep Rambler clean-up on undo"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Keep manual capitals"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Keyboard width in landscape"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Longer clipboard history"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"No Emoji Kitchen suggestions while typing"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Paste as plain text chip"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Physical keyboard auto-capitalization"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Rambler correction settings"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -33243,6 +34518,41 @@
 "com.google.android.inputmethod.latin",
 "Bin0culars",
 "Rambler voice correction list"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Rounded keyboard corners"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Seamless voice typing"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Split keyboard width"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Swipe down on space to hide"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Toolbar icon count"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Touch and hold for numbers option"
+],
+[
+"com.google.android.inputmethod.latin",
+"Bin0culars",
+"Trackpad key in split keyboard"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -33373,6 +34683,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Advanced Voice Typing"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Autofill Toolbar Button"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -33792,7 +35107,17 @@
 [
 "com.google.android.inputmethod.latin",
 "Havaem",
+"Suggestion Strip Slots"
+],
+[
+"com.google.android.inputmethod.latin",
+"Havaem",
 "Swipe Down to Dismiss Keyboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"Havaem",
+"Swipe Space to Switch Language"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -34403,6 +35728,31 @@
 "com.google.android.inputmethod.latin",
 "Kveld9 Brave",
 "Stop Remote Updates"
+],
+[
+"com.google.android.inputmethod.latin",
+"LeverageInventions",
+"Customization Settings"
+],
+[
+"com.google.android.inputmethod.latin",
+"LeverageInventions",
+"Favemoji"
+],
+[
+"com.google.android.inputmethod.latin",
+"LeverageInventions",
+"KeyShortcut"
+],
+[
+"com.google.android.inputmethod.latin",
+"LeverageInventions",
+"Snippets & Scripts Panel Custom Colors"
+],
+[
+"com.google.android.inputmethod.latin",
+"LeverageInventions",
+"SwipeSelection"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -36051,6 +37401,11 @@
 ],
 [
 "com.google.android.youtube",
+"Bryceaspringfield",
+"YouTube Extras"
+],
+[
+"com.google.android.youtube",
 "DanielTheManiel",
 "Current Frame Media Artwork"
 ],
@@ -36098,6 +37453,11 @@
 "com.google.android.youtube",
 "JohnInNL",
 "Parked app for Android Auto"
+],
+[
+"com.google.android.youtube",
+"Otonieru",
+"UI density from MyLauncher"
 ],
 [
 "com.google.android.youtube",
@@ -37313,6 +38673,26 @@
 "com.halfbrick.jetpackjoyride",
 "byehi98",
 "Unlock Events"
+],
+[
+"com.handmark.expressweather",
+"Hyzor",
+"Disable tracking"
+],
+[
+"com.handmark.expressweather",
+"Hyzor",
+"Hide Shorts"
+],
+[
+"com.handmark.expressweather",
+"Hyzor",
+"Hide Skyla"
+],
+[
+"com.handmark.expressweather",
+"Hyzor",
+"Unlock Premium"
 ],
 [
 "com.hapibits.soundlift",
@@ -40027,6 +41407,11 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Back leaves Home"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Block Analytics2 and AD_ID trackers"
 ],
 [
@@ -40222,6 +41607,21 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide Instagram Plus prompts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Instants"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Notes on profile pictures"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide Notes tray in Direct inbox"
 ],
 [
@@ -40253,6 +41653,11 @@
 "com.instagram.android",
 "KazeXor",
 "Hide active online status"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide activity bubbles"
 ],
 [
 "com.instagram.android",
@@ -40302,6 +41707,26 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide the 2x popup on Reels"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide the Community Standards reminder"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide the audio icon on posts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide the comment emoji row"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide turn-on-notifications prompts"
 ],
 [
@@ -40337,6 +41762,11 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Keep Home's top bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Keep photo locations from Instagram"
 ],
 [
@@ -40352,6 +41782,11 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Keep the Reels top bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Keep your place in Home"
 ],
 [
@@ -40362,12 +41797,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Loop a story"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Media and ExoPlayer cache cleaner"
 ],
 [
 "com.instagram.android",
 "KazeXor",
 "Offline usage insights"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Open comments without the keyboard"
 ],
 [
 "com.instagram.android",
@@ -40392,7 +41837,17 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Pinch to zoom on Reels"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Preserve post caption draft fix"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Primary and General tabs"
 ],
 [
 "com.instagram.android",
@@ -40442,6 +41897,11 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Show a story's exact time"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Show if a profile follows you"
 ],
 [
@@ -40453,6 +41913,21 @@
 "com.instagram.android",
 "KazeXor",
 "Skip collections tray on Save"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Skip the contacts and location popups"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Smooth story opening"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Split the notes row"
 ],
 [
 "com.instagram.android",
@@ -40478,6 +41953,11 @@
 "com.instagram.android",
 "KazeXor",
 "Stop swipe to create"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Stop swiping between tabs"
 ],
 [
 "com.instagram.android",
@@ -40562,7 +42042,17 @@
 [
 "com.instagram.android",
 "Kveld9 Extra",
+"Hide App Rating Prompt"
+],
+[
+"com.instagram.android",
+"Kveld9 Extra",
 "MLKit Vision Slimmer"
+],
+[
+"com.instagram.android",
+"Kveld9 Extra",
+"Strip Unused Permissions"
 ],
 [
 "com.instagram.android",
@@ -40793,6 +42283,391 @@
 "com.instagram.android",
 "RoToR003",
 "View profile picture"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Add settings"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Bypass signature check"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Change app icon"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Change like animation"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Clone"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Copy comment"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Custom emoji font"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Custom font"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Custom sharing domain"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Customise story ring size"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Customise story timestamp"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Customize navigation bar"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable Play Store updates"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable Reels scrolling"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable ads"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable comments"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable disappearing messages swipe"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable discover people"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable double tap like"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable explore"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable highlights"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable screenshot detection"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable stories"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable story flipping"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable swipe to create"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable swipe-up quick reactions"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable typing status"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Disable video autoplay"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Download media"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Download voice message"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"External downloader"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Filter stories"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Focus Lock"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Friendship status indicator"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hidden chats"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide Instants"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide Reels comment bar"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide Reels follow button"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide Threads profile button"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide ads"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide feed posts"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide group creation button on sharesheet"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide hidden requests"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide like buttons"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide notes tray"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide reshare button"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide save buttons"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide share button"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide stories tray"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide story follow button"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Hide suggested content"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Improve image viewing"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Inbox lock"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Limit feed to following profiles"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Liquid glass navigation dock"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Loop story"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Make ephemeral media permanent"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Mark as read after reply"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Mark chat as read manually"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"More options on post"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"More options on profile"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Open links externally"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Pause Reels watch history"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Recommended flags"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Remove empty bottom space"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Resume Reels after scrolling"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Sanitize share links"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Save Instants"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Save deleted messages"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Save media comment"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Send keyboard GIFs"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Theme"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Unlock developer options"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"View DMs anonymously"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"View live anonymously"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"View stories anonymously"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"View story mentions"
 ],
 [
 "com.instagram.android",
@@ -42675,6 +44550,16 @@
 "Wrap recent searches"
 ],
 [
+"com.joytunes.simplypiano",
+"HaiGH-Space",
+"MicroG Auth & Play Services Bypass"
+],
+[
+"com.joytunes.simplypiano",
+"HaiGH-Space",
+"Unlock Simply Piano Premium"
+],
+[
 "com.jrtstudio.AnotherMusicPlayer",
 "Mwbra130",
 "Enable Premium"
@@ -43888,6 +45773,11 @@
 "com.klevico.monet",
 "Santodan",
 "Monet - Unlock premium (Experimental, any version)"
+],
+[
+"com.kltv.android.weather",
+"Whylegit",
+"Remove ads"
 ],
 [
 "com.kouponai",
@@ -45173,6 +47063,226 @@
 "com.lemon.lvoverseas",
 "Chiggi",
 "Unlock Ultra Plan"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"120Hz / adaptive high refresh rate"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"AMOLED pure black editor canvas"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Accidental-exit editor back guard"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Allow functional network hosts"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Audio preview loudness monitor"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Auto-pause preview on app background"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Biometric & PBKDF2 PIN App Lock"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Block telemetry & trackers"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Bluetooth A2DP latency awareness badge"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Change package name (Side-by-side install)"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Clean Home badges & red dots"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Color-grading safe OLED night dimmer"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Custom launcher app name"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Default startup tab (Projects / Edit)"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Disable Play Store auto-updates"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Disable haptic feedback"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Draft crash recovery notice"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Edit session timer & eye-rest reminder"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Editor orientation & landscape lock"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Export wake-lock & completion chime"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Floating X0R quick-access pill"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Framing & social safe-zone grid overlay"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Global crash handler & redacted logs"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Granular storage & cache cleaner"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Headphone disconnect auto-pause"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Hide startup splash ads"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Keep screen on in editor"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Local project notes & shot-list vault"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"On-device draft metadata inspector"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Outdoor preview brightness boost"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Pre-export low-storage safety guard"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Prevent Gallery temp-cache pollution (.nomedia)"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Privacy Recents shield (FLAG_SECURE)"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Remove extra language assets"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Remove unused native ad crash library"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Safe local draft backup & export"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Sanitize shared & copied links"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Studio ear-health volume safety guard"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Suppress cold-start & export login nags"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Suppress forced update popups"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Thermal throttling monitor during export"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Use alternate API endpoints (v2-boot)"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"VPN & proxy compatibility"
 ],
 [
 "com.lemon.lvoverseas",
@@ -47227,6 +49337,11 @@
 [
 "com.locket.Locket",
 "RyuuseiAkira Locket",
+"Fix & spoof Weather & Location overlays"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
 "Fix Weather & Location overlays"
 ],
 [
@@ -47293,6 +49408,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Hide Rollcall banners"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Hide UI clutter & prompts"
 ],
 [
 "com.locket.Locket",
@@ -47493,6 +49613,11 @@
 "com.locket.Locket",
 "RyuuseiAkira Locket",
 "Unlock Gold"
+],
+[
+"com.locket.Locket",
+"RyuuseiAkira Locket",
+"Unlock Groups, Rollcall & Birthday"
 ],
 [
 "com.locket.Locket",
@@ -48938,6 +51063,11 @@
 "com.mi.earphone",
 "Kveld9 Extra",
 "Stop Background Activity"
+],
+[
+"com.mi.earphone",
+"Kveld9 Extra",
+"Strip Optional Permissions"
 ],
 [
 "com.mi.earphone",
@@ -52190,6 +54320,11 @@
 "Stop Background Sync"
 ],
 [
+"com.nokoprint",
+"Kveld9 Extra",
+"Strip Unused Permissions"
+],
+[
 "com.nononsenseapps.feeder",
 "Pengusto",
 "Zoom article images"
@@ -52625,6 +54760,11 @@
 "Use device date & time"
 ],
 [
+"com.oceangalaxy.camera.new",
+"Plyrs1",
+"Pro Unlock"
+],
+[
 "com.oceanwing.FDMPrint",
 "Artur9010",
 "Disable telemetry"
@@ -52733,6 +54873,26 @@
 "com.okampro.oksmart",
 "Joelmzj",
 "Remove O-KAM Pro Ads"
+],
+[
+"com.oktransportemadrid",
+"NotknownnA",
+"Disable ad consent"
+],
+[
+"com.oktransportemadrid",
+"NotknownnA",
+"Disable ads"
+],
+[
+"com.oktransportemadrid",
+"NotknownnA",
+"KnownnPatches backup"
+],
+[
+"com.oktransportemadrid",
+"NotknownnA",
+"Reduce telemetry"
 ],
 [
 "com.olaelectric.companion",
@@ -53755,6 +55915,11 @@
 "Unlimited skips"
 ],
 [
+"com.pappuraj.quickiptvplayer",
+"Bensmithgb53",
+"Quick IPTV Search-Only Health Check"
+],
+[
 "com.paradoxplaza.kopp2",
 "Agrokenga",
 "Cheats Screen Unlock"
@@ -54238,6 +56403,11 @@
 "com.peacocktv.peacockandroid",
 "Semicoloncolonel TV",
 "Block analytics & tracking"
+],
+[
+"com.peacocktv.peacockandroid",
+"Semicoloncolonel TV",
+"Disable Play Integrity check"
 ],
 [
 "com.peacocktv.peacockandroid",
@@ -55393,6 +57563,41 @@
 "com.piyush.music",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Barra di navigazione fluttuante"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Brani mancanti negli album"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Coda prioritaria"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Copertine per Collegamento al telefono"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Gesti per la coda"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Personalizzazione tema Glow"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Scrobbling Last.fm"
 ],
 [
 "com.piyush.pie",
@@ -57287,7 +59492,22 @@
 [
 "com.reddit.frontpage",
 "Bryceaspringfield",
+"Disable QUIC"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
 "Fix search media taps"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"Hide Premium and ad promotions"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"Hide Reddit Gold"
 ],
 [
 "com.reddit.frontpage",
@@ -57297,12 +59517,47 @@
 [
 "com.reddit.frontpage",
 "Bryceaspringfield",
+"Hide popups"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"Media options"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
 "Morphe branding"
 ],
 [
 "com.reddit.frontpage",
 "Bryceaspringfield",
+"Navigation and sidebar"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"No Gold effects"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"Pure black background"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
 "Say subreddits"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"Screen refresh rate"
+],
+[
+"com.reddit.frontpage",
+"Bryceaspringfield",
+"Start page"
 ],
 [
 "com.reddit.frontpage",
@@ -59995,6 +62250,11 @@
 "nicoid Re"
 ],
 [
+"com.sauzask.nicoid",
+"Rikunode",
+"nicoid Re - ColorOS comment smoothness"
+],
+[
 "com.sbi.lotusintouch",
 "Wasperversa",
 "Disable Bureau SDK native Frida check"
@@ -61897,6 +64157,11 @@
 [
 "com.soundcloud.android",
 "KazeXor",
+"Filter home sections"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
 "Fix 'Play next' queue order"
 ],
 [
@@ -61943,6 +64208,11 @@
 "com.soundcloud.android",
 "KazeXor",
 "Hide Play Services missing dialog"
+],
+[
+"com.soundcloud.android",
+"KazeXor",
+"Hide Upload & Notification Bell icons"
 ],
 [
 "com.soundcloud.android",
@@ -62618,6 +64888,11 @@
 "com.spotify.music",
 "KazeXor",
 "Dark & AMOLED Now Playing player"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Diagnose Spotify client"
 ],
 [
 "com.spotify.music",
@@ -64431,6 +66706,16 @@
 ],
 [
 "com.streetwriters.notesnook",
+"Hyzor",
+"Material You theme"
+],
+[
+"com.streetwriters.notesnook",
+"Hyzor",
+"Unlock Pro"
+],
+[
+"com.streetwriters.notesnook",
 "Zimza1abim",
 "Notesnook custom font"
 ],
@@ -64588,6 +66873,11 @@
 "com.sube.app",
 "Kveld9 Extra",
 "SUBE Telemetry Manifest Purge"
+],
+[
+"com.sube.app",
+"Kveld9 Extra",
+"Strip Optional Permissions"
 ],
 [
 "com.substack.app",
@@ -68682,12 +70972,22 @@
 [
 "com.tranzmate",
 "Kveld9 Extra",
+"Remove Rate Us Prompts"
+],
+[
+"com.tranzmate",
+"Kveld9 Extra",
 "Restore Google Maps"
 ],
 [
 "com.tranzmate",
 "Kveld9 Extra",
 "Screen Density Slimmer"
+],
+[
+"com.tranzmate",
+"Kveld9 Extra",
+"Strip Optional Permissions"
 ],
 [
 "com.tranzmate",
@@ -70552,6 +72852,11 @@
 [
 "com.twitter.android",
 "Kveld9 Extra",
+"Strip Unused Permissions"
+],
+[
+"com.twitter.android",
+"Kveld9 Extra",
 "Timeline UI"
 ],
 [
@@ -71191,6 +73496,646 @@
 ],
 [
 "com.twitter.android",
+"Sayan201 Instagram",
+"Add ability to copy media link"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Block redirecting to X Lite"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Block update screen"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Bring back twitter"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Change app icon"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Clear tracking params"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Control video auto scroll"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Custom download folder"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Custom emoji font"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Custom font"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Custom share menu"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Custom sharing domain"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customise post font size"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize Inline action Bar items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize Navigation Bar items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize default reply sorting"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize explore tabs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize notification tabs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize profile tabs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize search suggestions"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize search tab items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize side bar items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Customize timeline top bar"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Delete from database"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Disable Play Store updates"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Disable auto timeline scroll on launch"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Disable chirp font"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Download patch"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Dynamic color"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Enable PiP mode automatically"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Enable Undo Posts"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Enable debug menu for posts"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Enable force HD videos"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Export all activities"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Fix 20 photos support"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Force enable translate"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Handle custom twitter links"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide Banner"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide Community Notes"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide FAB"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide FAB Menu Buttons"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide Live Threads"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide Recommended Users"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide badges from navigation bar icons"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide bookmark icon in timeline"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide community badges"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide followed by context"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide hidden replies"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide immersive player"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide nudge button"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide post metrics"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide promote button"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hide recommendation items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Hook feature flag"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Import/Export login token"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Legacy share links"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Log server response"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"More information on profile"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Native downloader"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Native reader mode"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Native translator"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Browse tweet object"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Clone"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Crash logs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Custom font"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Custom sharing domain"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize drawer items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize inline actions"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize media menu items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize navigation bar"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize post menu items"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize profile tabs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Customize timeline tabs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Disable automatic timeline refresh"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Disable blur effects"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Disable video player scrolling"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Enable quality-of-life feature flags"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Feature switch overrides"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Filter For You by topic"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Filter posts by keyword"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Gallery profile Photos tab"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide AI-generated posts"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide Discover more"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide Spaces bar"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide compose button"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide new posts pill"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide post author actions"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide post dividers"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide post reply bar"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide posts by verified account type"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide premium upsell"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide timeline tabs bar"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Hide who to follow"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Inline download button"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Open canonical URLs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Permanent share links"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Redirect downloads to chosen folder"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Remove ads"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Remove share tracking parameters"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Restore Twitter branding"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Restore pinned home tab"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Restore timeline position"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Server error logging"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Set default media tab"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Set default profile post sorting"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Set default reply sorting"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Show poll results"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Show sensitive media"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Theme"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Translator"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Unlock color customization"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"NewX: Unlock downloads"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"No shortened URL"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Pause search suggestions"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Remove Ads"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Remove premium upsell"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Remove search suggestions"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Remove view count"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Restore legacy follower lists"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Round off numbers"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Selectable Text"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Share Tweet as Image"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Show changelogs"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Show poll results"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Show post source label"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Show sensitive media"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Spoof client version"
+],
+[
+"com.twitter.android",
+"Sayan201 Instagram",
+"Support external downloader"
+],
+[
+"com.twitter.android",
 "Serajr",
 "Desativar Blur do X"
 ],
@@ -71248,6 +74193,11 @@
 "com.twitter.android",
 "Sylonin",
 "Account location badges"
+],
+[
+"com.twitter.android",
+"Tgw314",
+"NewX: Japanese number units"
 ],
 [
 "com.twitter.android",
@@ -73747,6 +76697,11 @@
 [
 "com.vythera.stride",
 "Kveld9 Extra",
+"Strip Optional Permissions"
+],
+[
+"com.vythera.stride",
+"Kveld9 Extra",
 "Unlock Pro"
 ],
 [
@@ -73867,7 +76822,17 @@
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"Clean top bar"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "Copy code button"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Custom font"
 ],
 [
 "com.w3schools.app.prod",
@@ -73878,6 +76843,16 @@
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
 "Customize navigation bar"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Default start tab"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"Disable Play Store auto-updates"
 ],
 [
 "com.w3schools.app.prod",
@@ -73908,6 +76883,11 @@
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
 "Hide upgrade prompts"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
+"High refresh rate"
 ],
 [
 "com.w3schools.app.prod",
@@ -77457,6 +80437,11 @@
 [
 "com.zhiliaoapp.musically",
 "Hushfeed",
+"Hide TikTok's sticker sets"
+],
+[
+"com.zhiliaoapp.musically",
+"Hushfeed",
 "Hide comment typing suggestions"
 ],
 [
@@ -80296,6 +83281,11 @@
 ],
 [
 "com.zing.zalo",
+"KazeXor",
+"Wall comment Google Photos picker"
+],
+[
+"com.zing.zalo",
 "Mnhqngl",
 "Allow Zalo to see Photos (Zalo)"
 ],
@@ -80606,6 +83596,46 @@
 ],
 [
 "com.zing.zalo",
+"Segfawlt",
+"Bypass native signature check"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Hide Media Box & Business Box"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Hide Zalo Video and Newsfeed cards"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Hide bottom bar tabs"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Hide my Seen status"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Hide zStyle OA"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Remove ads and telemetry"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Zalo Tweaks settings"
+],
+[
+"com.zing.zalo",
 "Zeldris",
 "AMOLED dark theme"
 ],
@@ -80752,6 +83782,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"B\u1eadt bi\u1ec7t danh trong nh\u00f3m"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "B\u1ecf gi\u1edbi h\u1ea1n tin nh\u1eafn nhanh"
 ],
 [
@@ -80763,6 +83798,11 @@
 "com.zing.zalo",
 "Zensetting",
 "B\u1ecf quy\u1ec1n m\u00e3 qu\u1ea3ng c\u00e1o"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"B\u1ed1 c\u1ee5c danh s\u00e1ch tin nh\u1eafn m\u1edbi"
 ],
 [
 "com.zing.zalo",
@@ -80793,6 +83833,21 @@
 "com.zing.zalo",
 "Zensetting",
 "Ch\u1eb7n qu\u1ea3ng c\u00e1o Zalo Video"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Ch\u1eb7n qu\u1ea3ng c\u00e1o to\u00e0n di\u1ec7n"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Ch\u1ed1ng d\u1ed9i th\u00f4ng b\u00e1o (Cooldown)"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Ch\u1ed1ng theo d\u00f5i & Telemetry"
 ],
 [
 "com.zing.zalo",
@@ -80837,6 +83892,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"D\u1ecdn r\u00e1c & t\u1ed1i \u01b0u giao di\u1ec7n"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "Enable stranger notifications"
 ],
 [
@@ -80848,6 +83908,11 @@
 "com.zing.zalo",
 "Zensetting",
 "Ghi \u00e2m cu\u1ed9c g\u1ecdi"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Giao di\u1ec7n k\u00ednh l\u1ecfng (Liquid Glass)"
 ],
 [
 "com.zing.zalo",
@@ -80942,6 +84007,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"L\u01b0u & b\u1ea3o to\u00e0n media"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "L\u01b0u \u1ea3nh v\u00e0 video"
 ],
 [
@@ -81012,6 +84082,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"Sao l\u01b0u Drive & Maps qua microG"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "Sao l\u01b0u Drive qua microG"
 ],
 [
@@ -81037,6 +84112,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"Thanh \u0111i\u1ec1u h\u01b0\u1edbng Zen"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "Thanh \u0111i\u1ec1u h\u01b0\u1edbng k\u00ednh l\u1ecfng"
 ],
 [
@@ -81047,12 +84127,32 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"Tin nh\u1eafn hai c\u1ed9t cho m\u00e1y g\u1eadp"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Tin nh\u1eafn tho\u1ea1i ch\u1ea5t l\u01b0\u1ee3ng cao"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "T\u00f9y ch\u1ec9nh b\u1ea3o v\u1ec7 tr\u00f2 chuy\u1ec7n"
 ],
 [
 "com.zing.zalo",
 "Zensetting",
+"T\u00f9y ch\u1ec9nh s\u1ed1 d\u00f2ng nh\u1eadp tin nh\u1eafn"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "T\u00f9y ch\u1ec9nh \u00e2m b\u00e1o"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"T\u0103ng gi\u1edbi h\u1ea1n ch\u1ecdn nhi\u1ec1u \u1ea3nh & tin nh\u1eafn"
 ],
 [
 "com.zing.zalo",
@@ -81113,6 +84213,11 @@
 "com.zing.zalo",
 "Zensetting",
 "\u0110\u1ed5i ph\u00f4ng ch\u1eef"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"\u0110\u1ed5i t\u00ean g\u1ee3i nh\u1edb nhanh \u1edf ti\u00eau \u0111\u1ec1 chat"
 ],
 [
 "com.zing.zalo",
@@ -82777,6 +85882,11 @@
 [
 "eu.darken.sdmse",
 "Kveld9 Extra",
+"Strip Optional Permissions"
+],
+[
+"eu.darken.sdmse",
+"Kveld9 Extra",
 "Unlock Pro"
 ],
 [
@@ -83178,6 +86288,16 @@
 "fr.leboncoin",
 "Yann-Soliman",
 "Leboncoin : supprimer les publicit\u00e9s"
+],
+[
+"fr.meteo",
+"PionicLithium",
+"PairIP Compatibility"
+],
+[
+"fr.meteo",
+"PionicLithium",
+"Skip startup app-open ad"
 ],
 [
 "fr.tramb.park4night",
@@ -87083,6 +90203,11 @@
 "me.edgan.redditslide",
 "Brealorg",
 "Spoof client"
+],
+[
+"me.inakitajes.calisteniapp",
+"CallMeBeyonder",
+"Unlock Calisteniapp Pro"
 ],
 [
 "me.jodoin.aiplantdoctor",
@@ -91982,7 +95107,17 @@
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"03 Anti-screenshot"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "04 Anti-screenshot"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"04 App name Telegram"
 ],
 [
 "org.telegram.plus",
@@ -91992,7 +95127,17 @@
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"05 Clean AndroidManifest"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "06 Bypass channel restrictions"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"06 Clean resources"
 ],
 [
 "org.telegram.plus",
@@ -92002,12 +95147,27 @@
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"07 Compress graphics"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "08 Clean AndroidManifest"
 ],
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"08 Remove VideoAds"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "09 Clean resources"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"09 Remove ads"
 ],
 [
 "org.telegram.plus",
@@ -92022,7 +95182,22 @@
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"10 Replace resources"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "11 Remove VideoAds"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"11 Ukrainian to Russian language"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"12 Premium (local)"
 ],
 [
 "org.telegram.plus",
@@ -93373,6 +96548,21 @@
 "pl.solidexplorer2",
 "Hyzor",
 "Enable Pro"
+],
+[
+"pl.solidexplorer2",
+"ShreeyansB",
+"Bottom toolbar"
+],
+[
+"pl.solidexplorer2",
+"ShreeyansB",
+"Fast archive copy"
+],
+[
+"pl.solidexplorer2",
+"ShreeyansB",
+"Fix archive extract button"
 ],
 [
 "pl.tablica",
