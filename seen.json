@@ -4397,12 +4397,22 @@
 [
 "__universal__",
 "Sjshb57",
+"Fix pairip manifest"
+],
+[
+"__universal__",
+"Sjshb57",
 "Inline pairip call wrappers"
 ],
 [
 "__universal__",
 "Sjshb57",
 "Remove pairip protection"
+],
+[
+"__universal__",
+"Sjshb57",
+"Remove pairip resources"
 ],
 [
 "__universal__",
@@ -4488,6 +4498,11 @@
 "ai.perplexity.app.android",
 "Hxreborn",
 "GmsCore support"
+],
+[
+"ai.perplexity.app.android",
+"Hxreborn",
+"Hide composer buttons"
 ],
 [
 "ai.perplexity.app.android",
@@ -7580,6 +7595,21 @@
 "Unlock VIP"
 ],
 [
+"com.accuweather.android",
+"NotknownnA",
+"Disable ads"
+],
+[
+"com.accuweather.android",
+"NotknownnA",
+"Enable Premium+"
+],
+[
+"com.accuweather.android",
+"NotknownnA",
+"Reduce telemetry"
+],
+[
 "com.ace.ex.file.manager",
 "Heval",
 "Disable ads"
@@ -8148,6 +8178,11 @@
 "com.alibaba.aliexpresshd",
 "Hxreborn",
 "GmsCore support"
+],
+[
+"com.alibaba.aliexpresshd",
+"Hxreborn",
+"Remove bundle deals"
 ],
 [
 "com.alibaba.aliexpresshd",
@@ -11318,6 +11353,16 @@
 "com.audiomack",
 "Sqzass",
 "Unlock premium"
+],
+[
+"com.aurora.store",
+"Better-Patched",
+"AMOLED theme"
+],
+[
+"com.aurora.store",
+"Better-Patched",
+"Dhizuku & native installer picker"
 ],
 [
 "com.avinside",
@@ -15132,6 +15177,11 @@
 [
 "com.chess",
 "KazeXor",
+"Grayscale monochrome study mode"
+],
+[
+"com.chess",
+"KazeXor",
 "Great and Brilliant moves analysis"
 ],
 [
@@ -15192,7 +15242,22 @@
 [
 "com.chess",
 "KazeXor",
+"Offline opening repertoire notes"
+],
+[
+"com.chess",
+"KazeXor",
 "Orientation lock & immersive fullscreen"
+],
+[
+"com.chess",
+"KazeXor",
+"Outdoor board brightness boost"
+],
+[
+"com.chess",
+"KazeXor",
+"Per-app HTTP & SOCKS5 proxy router"
 ],
 [
 "com.chess",
@@ -20732,6 +20797,11 @@
 [
 "com.discord",
 "KazeXor",
+"Clipboard & composer Discord token leak shield"
+],
+[
+"com.discord",
+"KazeXor",
 "Community icon packs engine"
 ],
 [
@@ -20783,6 +20853,11 @@
 "com.discord",
 "KazeXor",
 "Copy profile info & connections"
+],
+[
+"com.discord",
+"KazeXor",
+"Crash-safe persistent drafts & timeout guard"
 ],
 [
 "com.discord",
@@ -21107,6 +21182,11 @@
 [
 "com.discord",
 "KazeXor",
+"Mute keywords & long messages"
+],
+[
+"com.discord",
+"KazeXor",
 "Mutual group DMs on profiles"
 ],
 [
@@ -21133,6 +21213,11 @@
 "com.discord",
 "KazeXor",
 "One-handed bottom-edge gestures"
+],
+[
+"com.discord",
+"KazeXor",
+"One-tap Markdown & CSV table exporter"
 ],
 [
 "com.discord",
@@ -21317,6 +21402,11 @@
 [
 "com.discord",
 "KazeXor",
+"Scrollable expanded message bar"
+],
+[
+"com.discord",
+"KazeXor",
 "Search message on web"
 ],
 [
@@ -21447,6 +21537,11 @@
 [
 "com.discord",
 "KazeXor",
+"Temporary quick-mute channel presets"
+],
+[
+"com.discord",
+"KazeXor",
 "Thermal & low-battery governor"
 ],
 [
@@ -21463,6 +21558,11 @@
 "com.discord",
 "KazeXor",
 "Translate outgoing messages (/tr)"
+],
+[
+"com.discord",
+"KazeXor",
+"Typing bar avatars cap & unlimited mode"
 ],
 [
 "com.discord",
@@ -21493,6 +21593,11 @@
 "com.discord",
 "KazeXor",
 "View raw JSON data (PII-redacted)"
+],
+[
+"com.discord",
+"KazeXor",
+"Voice RTT ping & packet-loss HUD badge"
 ],
 [
 "com.discord",
@@ -26067,7 +26172,37 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Accessibility Contrast & Touch-Target Enlarger"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Advanced feed content & source filters"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Allow screenshots on restricted screens"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Anti-Doomscroll Session Budget & Reel Limiter"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"App icon in Android recent apps"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Ask before liking or following"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Aurora Hub & quick shortcuts in Menu"
 ],
 [
 "com.facebook.katana",
@@ -26107,7 +26242,62 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Clean up Facebook chat list"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Clean up Reels overlays, chips & burn-in guard"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Clean up story viewer"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Coexist with Meta apps & restore trust"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Comment actions & auto-expand reply threads"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Comment composer & inline clutter cleaner"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Custom Home header text"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Custom accent color"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Custom badge, logo & active tab colors"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Custom launcher app icon"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Default comment sort order"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Default playback quality"
 ],
 [
 "com.facebook.katana",
@@ -26132,7 +26322,47 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Double-tap edges to skip (Reels)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Download any photo"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Download any reel"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Download any story"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Download any video"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Fix internal links after re-signing"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Floating X0R pill & double-back guard"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Fold long text"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Followed-only Reels & strip mid-cards"
 ],
 [
 "com.facebook.katana",
@@ -26142,7 +26372,32 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Force dark mode (tablet & fold fix)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Frame step seeking"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Gestures for comments, text selection & quick react"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide AI-detected posts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide Memories & Throwback cards"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide Menu promotions"
 ],
 [
 "com.facebook.katana",
@@ -26157,12 +26412,42 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide Meta AI in Search"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide Meta AI questions under posts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide Meta upsells & cross-app nags"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide Reels in news feed"
 ],
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide Reels with fewer than N likes"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide Show your support Stars pill on Reels"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide Stories tray in feed"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide affiliate product links"
 ],
 [
 "com.facebook.katana",
@@ -26177,7 +26462,22 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide navigation tabs"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide post prompts & UI clutter"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide posts by custom keywords"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide profile notes"
 ],
 [
 "com.facebook.katana",
@@ -26192,6 +26492,11 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide sponsored Marketplace listings"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide sponsored posts (Feed)"
 ],
 [
@@ -26202,7 +26507,22 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide sponsored reels"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide sponsored search results"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide sponsored stories"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide story & live rings"
 ],
 [
 "com.facebook.katana",
@@ -26212,12 +26532,27 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide suggested stories"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide tab badges"
 ],
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide the Feeds header"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Hide the Get Messenger card"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hide the Reels tab"
 ],
 [
 "com.facebook.katana",
@@ -26232,7 +26567,32 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Hide, resize & square-crop profile pictures"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hold back analytics, Papaya ML & sensor uploads"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Hold reel for 2x speed"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Install beside stock Facebook (Clone)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Keep feed videos muted"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Keep playing in background"
 ],
 [
 "com.facebook.katana",
@@ -26242,7 +26602,42 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Keep progress bar & controls visible"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Likes and reactions Activity Log shortcut"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Link Forensics & Clean-URL Preview Sheet"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Liquid glass floating tab bar"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Local Per-Group & VIP Priority Feed Lenses"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Local Reading & Focus Mode"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Local chat background color & gradient"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Local friends list diff tracker"
 ],
 [
 "com.facebook.katana",
@@ -26252,7 +26647,47 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Marketplace-only mode"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Material You dynamic theme"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Newest reels first"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "OLED night dimmer & 120Hz refresh"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Offline Private Bookmark Vault"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Open Messenger from top bar & chat routing"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Open comments at full height"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Open in Facebook from share menu"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Open on chosen tab"
 ],
 [
 "com.facebook.katana",
@@ -26267,6 +26702,71 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Photo carousel in feed"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Picture-in-picture mode"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Pinch to zoom media & profiles"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Post & reel three-dot menu filter"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Post action buttons customizer"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Pre-Upload Photo EXIF & GPS Stripper"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Quiet Hours & Scheduled Profile Automator"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Reels playback: Force Original Audio & no loop"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Remember reel playback speed"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Remove gap above Marketplace listings"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Resume long videos"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Round stories tray"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Route Instagram links to installed clone"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Sanitize shared links (strip tracking)"
 ],
 [
@@ -26277,7 +26777,42 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Saved button in search bar"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Search Posts tab recovery"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Search date range filter"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Search inside profiles"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"See who shared"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Settings menu"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Share sheet items customizer"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Share to Facebook chats"
 ],
 [
 "com.facebook.katana",
@@ -26287,7 +26822,37 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Show full post text"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Skip location prompts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Skip silent parts"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Smart Cache & Media Disk Budget Trimmer"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Spoiler Shield & Auto-Expiring Regex Mutes"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Start on x86 emulators & Chromebooks"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Stop story auto-advance"
 ],
 [
 "com.facebook.katana",
@@ -26297,7 +26862,47 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Story viewer tap navigation"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Suppress explicit GC stalls (Optimize Facebook)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Switches Meta can see transparency panel"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Tab bar position & layout control"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Tag suggestions only after @"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Tap shows video controls (Reels)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Tap to play (no autoplay)"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Thermal & Low-Battery Adaptive Governor"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Turn off auto-translation"
 ],
 [
 "com.facebook.katana",
@@ -26307,7 +26912,17 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Turn off double-tap to like"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Turn off haptics"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Turn off screen transitions"
 ],
 [
 "com.facebook.katana",
@@ -26317,12 +26932,32 @@
 [
 "com.facebook.katana",
 "KazeXor",
+"Use system font"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "Use the phone's emoji"
 ],
 [
 "com.facebook.katana",
 "KazeXor",
+"Video Audio Loudness Normalizer & Sleep Timer"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"Video buffer & ExoPlayer wakeup fix"
+],
+[
+"com.facebook.katana",
+"KazeXor",
 "View stories anonymously"
+],
+[
+"com.facebook.katana",
+"KazeXor",
+"View-only comments reading mode"
 ],
 [
 "com.facebook.katana",
@@ -28258,6 +28893,16 @@
 "com.fawazapp.blackhole",
 "Shahfahad19",
 "Unlock Premium"
+],
+[
+"com.fctv77.app",
+"GinDoki19",
+"Allow patched install"
+],
+[
+"com.fctv77.app",
+"GinDoki19",
+"Remove stream ads"
 ],
 [
 "com.fddb",
@@ -31302,6 +31947,11 @@
 [
 "com.google.android.apps.maps",
 "Darkfakinaway69",
+"Rounded window corners"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
 "Saved Home and Work"
 ],
 [
@@ -31387,12 +32037,27 @@
 [
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
+"Google account switch"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
 "Home and Work shortcuts"
 ],
 [
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
+"Location in the background"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
 "Navigation speech"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Position priority"
 ],
 [
 "com.google.android.apps.maps",
@@ -31403,6 +32068,26 @@
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
 "Send to car"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Smooth arrow"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Speed limits"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Tunnel arrow"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Tunnel rhythm"
 ],
 [
 "com.google.android.apps.maps",
@@ -33027,6 +33712,11 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Custom UI font scale"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Custom app name"
 ],
 [
@@ -33082,12 +33772,27 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Gallery session timer & eye-rest guard"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "GmsCore / MicroG-RE support"
 ],
 [
 "com.google.android.apps.photos",
 "KazeXor",
 "Google Photos toolkit"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Grayscale monochrome viewing mode"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Headphone disconnect auto-pause"
 ],
 [
 "com.google.android.apps.photos",
@@ -33132,7 +33837,22 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Metered cellular backup reminder"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "OLED night comfort dimmer"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Offline photo & album notes vault"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Offline photo journal & album notes"
 ],
 [
 "com.google.android.apps.photos",
@@ -33142,7 +33862,17 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Per-app HTTP & SOCKS5 proxy router"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Phenotype flag manager"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Prevent temp cache gallery pollution (.nomedia)"
 ],
 [
 "com.google.android.apps.photos",
@@ -33187,6 +33917,11 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Thermal & low-battery refresh governor"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Timeline folder filter"
 ],
 [
@@ -33197,7 +33932,32 @@
 [
 "com.google.android.apps.photos",
 "KazeXor",
+"Video playback loudness normalizer"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Viewer EXIF & display HUD badge"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
 "Viewer brightness boost"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Viewer double-back exit guard"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Viewer orientation lock"
+],
+[
+"com.google.android.apps.photos",
+"KazeXor",
+"Viewing session eye-rest timer"
 ],
 [
 "com.google.android.apps.photos",
@@ -33288,6 +34048,66 @@
 "com.google.android.apps.youtube.kids",
 "JoFSlash",
 "Skip parent feature tour"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Block tracking & telemetry"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Change package name (Side-by-side clone)"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Channel allow-list & GMS resilience"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"GmsCore support (MicroG)"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Hide Sign in tab"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Hide review prompt"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Hide video ads"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"OLED Night Dimmer"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Remove unneeded permissions"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"Skip parent feature tour"
+],
+[
+"com.google.android.apps.youtube.kids",
+"KazeXor",
+"YouTube Kids X0R Settings Hub"
 ],
 [
 "com.google.android.apps.youtube.kids",
@@ -33851,6 +34671,86 @@
 ],
 [
 "com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Block telemetry"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Change app name"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Change skip interval"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Disable live previews"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Fix picture-in-picture"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"GmsCore support"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Hide membership upsell"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Hide prompts and promos"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Hide rating prompt"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Mask live ad breaks"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Press and hold to speed up"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Set playback speed"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Skip ads"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Start at high quality"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"Volume and brightness sliders"
+],
+[
+"com.google.android.apps.youtube.unplugged",
+"KazeXor",
+"YouTube TV Mobile X0R Settings Hub"
+],
+[
+"com.google.android.apps.youtube.unplugged",
 "Semicoloncolonel",
 "Block telemetry"
 ],
@@ -34070,6 +34970,61 @@
 "Spoof package name in User-Agent"
 ],
 [
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"App name"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Default video quality"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Extension"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Hide ads"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Install as clone"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Patch settings"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"QUIC (HTTP/3)"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Remove viewer discretion dialog"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"SponsorBlock"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Spoof app version"
+],
+[
+"com.google.android.apps.youtube.vr.oculus",
+"KazeXor",
+"Spoof package name in User-Agent"
+],
+[
 "com.google.android.calendar",
 "Dudek",
 "Google Calendar authentication via MicroG-RE"
@@ -34088,6 +35043,11 @@
 "com.google.android.contacts",
 "Mben25",
 "Add microG support"
+],
+[
+"com.google.android.dialer",
+"Balu100",
+"Clone Google Phone and enable call recording (248 test)"
 ],
 [
 "com.google.android.dialer",
@@ -35541,6 +36501,196 @@
 ],
 [
 "com.google.android.inputmethod.latin",
+"KazeXor",
+"2D cursor trackpad and lock mode"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"AI Writing Tools and stylization"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Agentic dictation and Rambler toolbar"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Block telemetry and diagnostics"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Bluetooth microphone and advanced voice"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Change package name (Side-by-side clone)"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Close proactive suggestions button"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Crash handler and Safe Mode"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Custom clipboard grid columns"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Custom top toolbar item count"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Device intelligence and email completion"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Disable cloud backup"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Disable remote Phenotype sync"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Expressive settings and UI polish"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Extended clipboard retention TTL"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Floating X0R settings pill"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Force incognito mode"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Grammar checker and Smart Compose"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Harden components and strip Brella"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"High refresh rate (120Hz)"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Independent keyboard vibration"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Key border shapes and pill keys"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Modern keypress haptics"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"OCR Scan Text tool"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"OLED screen comfort dimmer"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Offline phrase and snippet vault"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Pure AMOLED black keyboard theme"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Quick Insert / Super Insert"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Quick paste and clipboard in incognito"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Raise per-clip character limit"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Raise unpinned clipboard limit"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Redesigned access points toolbar"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Remove inline translate character limit"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Strip permissions and offline mode"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Voice typing in incognito"
+],
+[
+"com.google.android.inputmethod.latin",
+"KazeXor",
+"Zero bottom inset and gesture chin"
+],
+[
+"com.google.android.inputmethod.latin",
 "Kirkland-Pickles",
 "Block App Hijacking"
 ],
@@ -35853,6 +37003,11 @@
 "com.google.android.inputmethod.latin",
 "Nanbeimerco",
 "Panta Branding"
+],
+[
+"com.google.android.inputmethod.latin",
+"Nanbeimerco",
+"Panta Offline Mode"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -37497,6 +38652,11 @@
 [
 "com.google.android.youtube",
 "PatchLab",
+"CPU and battery optimization"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
 "Change package name"
 ],
 [
@@ -37647,6 +38807,36 @@
 [
 "com.google.android.youtube",
 "PatchLab",
+"Memory optimization"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Network optimization"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"PatchLab Advanced Audio Engine"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"PatchLab Advanced Player"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"PatchLab Smart Feed"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"PatchLab Theme and Personalization"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
 "PatchLab settings"
 ],
 [
@@ -37663,6 +38853,16 @@
 "com.google.android.youtube",
 "PatchLab",
 "Remove ads"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Return YouTube Dislike \u2014 Advanced Counters"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
+"Smart Buffer"
 ],
 [
 "com.google.android.youtube",
@@ -37723,6 +38923,11 @@
 "com.google.android.youtube",
 "iAmGodKiller",
 "Sleep timer player button"
+],
+[
+"com.google.android.youtube",
+"iAmGodKiller",
+"Subscriptions tab search"
 ],
 [
 "com.google.android.youtube",
@@ -37876,6 +39081,66 @@
 ],
 [
 "com.google.android.youtube.tv",
+"KazeXor",
+"Background audio playback"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Change package name (Side-by-side clone)"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Disable start on boot"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Fix volume keys"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"GmsCore support (MicroG)"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Hide Shorts shelf"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Performance diagnostics HUD"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Picture-in-Picture mode"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"Skip video & banner ads (Cobalt JS)"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"SponsorBlock auto-skip"
+],
+[
+"com.google.android.youtube.tv",
+"KazeXor",
+"YouTube TV X0R Settings Hub & Cobalt Bridge"
+],
+[
+"com.google.android.youtube.tv",
 "Semicoloncolonel",
 "Skip injected ads"
 ],
@@ -37928,6 +39193,46 @@
 "com.google.android.youtube.tv",
 "Ysamjo TV",
 "Werbe-Blocker-Userscript einspritzen"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"Block analytics & ad pings"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"Change package name (Side-by-side clone)"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"Disable start on boot"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"Fix volume keys"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"GmsCore support (MicroG)"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"Skip ads"
+],
+[
+"com.google.android.youtube.tvunplugged",
+"KazeXor",
+"YouTube TV (Android TV) X0R Settings Hub"
 ],
 [
 "com.google.android.youtube.tvunplugged",
@@ -41387,7 +42692,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Accent-tinted Reel username and caption"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Accessibility Alt-Text reader"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Allow landscape and split-screen"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Allow screen sleep when Reel is paused"
 ],
 [
 "com.instagram.android",
@@ -41397,7 +42717,32 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Always show Reel seek bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Ambient elevation glow behind Feed media"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Android Chat Bubbles"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Archive your own Story viewers locally"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Ask for VP9 instead of AV1"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Auto-expand captions & filter hashtags"
 ],
 [
 "com.instagram.android",
@@ -41407,7 +42752,27 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Auto-prune media cache on startup"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Auto-translate foreign comments"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Back leaves Home"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Background audio play & Picture-in-Picture"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Block AI Studio and AI character chats"
 ],
 [
 "com.instagram.android",
@@ -41417,7 +42782,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Block GenAI stickers and Imagine prompts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Block Lead-Gen and instant ad forms"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Block feed and Reels watch history"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Block ghost-breaking actions"
 ],
 [
 "com.instagram.android",
@@ -41427,7 +42807,62 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Bottom tab bar layout switcher"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Call blocker"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Caption URL, @mention & #hashtag extractor"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Carousel contact-sheet & batch HD save"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Carousel navigation arrows & loop"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Center chat header title"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Chat history search & export"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Clean Back-exit when Home tab is hidden"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Clean up Reels overlay & pinch clear mode"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Clone Instagram side-by-side"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Comment and caption keyword mute filter"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Comment media zoom & Back-closes-photo"
 ],
 [
 "com.instagram.android",
@@ -41447,7 +42882,32 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Confirm before pull-to-refresh & Home retap"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Conscious Gate and Focus Lock"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Control Reel above comments sheet"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Copy chat button links"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Copy comments, save comment photos & search"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Curated MobileConfig preset packs"
 ],
 [
 "com.instagram.android",
@@ -41462,7 +42922,27 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Custom Like animation presets"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom Story timestamp format"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom app font loader"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Custom app name"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Custom emoji font style"
 ],
 [
 "com.instagram.android",
@@ -41472,12 +42952,52 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Customize Story rings & progress bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Customize bottom navigation tabs"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Customize chat composer & plus menu"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"DM link phishing and lookalike domain shield"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"DM quick-reply template snippets"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"DM sensitive secret and token leak guard"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Default video playback quality"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Direct Share shortcut limit guard"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Direct-only focus mode"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable Discover People and account chaining"
 ],
 [
 "com.instagram.android",
@@ -41507,6 +43027,16 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Disable comment tap-to-reply"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Disable double-tap on comments and DM bubbles"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Disable double-tap to like"
 ],
 [
@@ -41532,7 +43062,17 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Dont suggest posts from account in Reel menu"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Double-back press to exit"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Double-tap edges to skip Reels"
 ],
 [
 "com.instagram.android",
@@ -41547,12 +43087,52 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Expanded Meta AI removal (all surfaces)"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Explore & search power tools"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "External downloader handoff"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Feed video seek bar & time remaining"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Filter Reels by view count & duration"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Filter Stories by category"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Filter posts & Reels by keywords"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Find the Reel you came from"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Fix push notification registration crash"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Flatten DM chat theme to AMOLED dark"
 ],
 [
 "com.instagram.android",
@@ -41572,12 +43152,72 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Force phone layout on tablets & foldables"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Frosted glass chat & wallpaper"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Full-resolution photo loader"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Full-screen immersive bars & Reels fill"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Glass over videos (TextureView)"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Granular UFI button hider"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Grayscale bedtime wind-down color filter"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hands-free feed auto-scroll"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hidden chats private vault"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide 3D Avatar prompts and sticker nudges"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide AI-labeled content"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Boost Post and Ad Promote upsells"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Creator Fan Club and subscription upsells"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide DM audio and video call buttons"
 ],
 [
 "com.instagram.android",
@@ -41602,6 +43242,16 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide Follow button on feed posts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Friend Map and location map prompts"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide Home feed completely"
 ],
 [
@@ -41617,6 +43267,11 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide Live broadcasts in Reels"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide Notes on profile pictures"
 ],
 [
@@ -41627,7 +43282,32 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide Recent stories row in Search"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Reel pinned author comments"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Reels and Feed save buttons"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide Reels cards inside Home feed"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Reels comment input bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Reels suggested cards & catch-up"
 ],
 [
 "com.instagram.android",
@@ -41642,12 +43322,32 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide Schools and campus prompts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Share sheet groups & clutter"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide Stories tray on Home"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Hide Story Follow button & reply bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide Threads button on profiles"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide Threads cross-posts and Barcelona cards"
 ],
 [
 "com.instagram.android",
@@ -41662,7 +43362,62 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Hide already-seen Reels"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide app rating & review prompts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide blocked accounts' posts immediately"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide carrier Free-Mode and Zero-Rating banners"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide cluttered Instagram settings rows"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide comment GIFs, AI labels & Facebook rows"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Hide comments everywhere"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide feed & Reel captions"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide feed header subtitle clutter"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide hidden message requests row"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide inbox search & compose button"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide like buttons everywhere"
 ],
 [
 "com.instagram.android",
@@ -41678,6 +43433,11 @@
 "com.instagram.android",
 "KazeXor",
 "Hide profile Story Highlights"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hide profile tabs, banners & vanity counts"
 ],
 [
 "com.instagram.android",
@@ -41742,7 +43502,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"High-contrast reader spacing for long captions"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "High-quality photo and Story uploads"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Hold feed video for 2x speed"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Home Reels below author name"
 ],
 [
 "com.instagram.android",
@@ -41762,7 +43537,32 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Keep HDR on photo & video uploads"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Keep Home's top bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Keep Reel playback speed"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Keep Reels auto-scroll enabled"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Keep Story action buttons below canvas"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Keep bottom tab bar on Reel navigation"
 ],
 [
 "com.instagram.android",
@@ -41797,7 +43597,27 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Local hook-health diagnostic dashboard"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Long-press photo & video zoom"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Loop a story"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Manual read, Active-Now timer & hide Spam folder"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Mark view-once media badges"
 ],
 [
 "com.instagram.android",
@@ -41807,7 +43627,47 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Media resolution, codec and CDN metadata inspector"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Mobile Data Saver (metered network)"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"No menu on Reels long press"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"OLED burn-in HUD guard"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Offline Saved-Collections Markdown exporter"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Offline private bookmark vault"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Offline usage insights"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"One-tap X0R Quick-Profile preset switcher"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Open Reels tab on Following"
 ],
 [
 "com.instagram.android",
@@ -41822,6 +43682,21 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Open shared Reel links directly"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Optional AR effects & ARCore APK slimmer"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Own Story like history log"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "PIN app lock and recents shield"
 ],
 [
@@ -41832,7 +43707,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Pause Reels watch history"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Per-account X0R workspaces"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Per-app HTTP and SOCKS5 proxy"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Per-chat biometric lock & vault"
 ],
 [
 "com.instagram.android",
@@ -41842,7 +43732,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Preserve 60fps and high bitrate on video uploads"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Preserve post caption draft fix"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Preserve unknown friendship badge state"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Preview chats without opening"
 ],
 [
 "com.instagram.android",
@@ -41852,7 +43757,42 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Profile avatar zoom, bio copy & Story ring fix"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Profile grid jump-to-date"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Profile posts as scrollable list"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Quick Not-Interested topic filter on Reels"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Reduce background wake-ups"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Reel tap-to-pause & volume keys"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Reels Audio-Only Focus and Podcast mode"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Reels edge-swipe brightness & volume gestures"
 ],
 [
 "com.instagram.android",
@@ -41872,12 +43812,42 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Replay button over ended video"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Restore trust on re-signed builds"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Resume Reels after scrolling back"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Resume long videos where left off"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Rounded feed media corners"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Run without Google Play Services"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Runtime MobileConfig override engine"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Sanitize incoming share and deep-link intents"
 ],
 [
 "com.instagram.android",
@@ -41892,12 +43862,82 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Save button in Post three-dot menu"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Save deleted and unsent DM messages"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Save non-ephemeral chat photos and videos"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Saved tab on profile & collection fast-scroll"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Scheduled Quiet Hours & Focus rules"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Search blocked accounts list"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Search results date filter calendar"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Send keyboard GIFs directly"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Sent follow requests tracker"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Settings menu"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Shorter Active-Now and exact Last-Active badge"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Show Story rings on saved posts"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Show a story's exact time"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Show exact Reel timestamps"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Show exact post timestamps"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Show full recent search history"
 ],
 [
 "com.instagram.android",
@@ -41922,7 +43962,22 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Smart Daily Reels time budget"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Smart Feed type filter pills"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Smooth story opening"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Sort profile Reels by views"
 ],
 [
 "com.instagram.android",
@@ -41932,12 +43987,32 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Spoof GPS location (stickers & nearby maps)"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Start Home on Following or Favorites"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Start Reels and Stories with sound"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Start feed videos with sound"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Start on x86 devices"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Stop OS background JobScheduler wakeups"
 ],
 [
 "com.instagram.android",
@@ -41967,12 +44042,77 @@
 [
 "com.instagram.android",
 "KazeXor",
+"Storage breakdown & selective cleaner"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Stories priority pinning"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Story playback speed control"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Story video seek bar"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Strip photo EXIF and GPS on upload"
 ],
 [
 "com.instagram.android",
 "KazeXor",
+"Strip unused manifest permissions"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Style letterboxing bars around Reels"
+],
+[
+"com.instagram.android",
+"KazeXor",
 "Suppress noisy refresh error toasts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Swipe left on Reels to open profile"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Swipe through Reels sent in chat"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Swipe through chat photos and shared posts"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Swipe through saved Reels collection"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Tap feed video to pause"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Thermal & battery saver media guard"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Three-dot overflow menu declutter and reorder"
 ],
 [
 "com.instagram.android",
@@ -41988,6 +44128,16 @@
 "com.instagram.android",
 "KazeXor",
 "Unlock internal Developer Options"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Unpersonalized Explore feed mode"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Upload Stories & videos at full quality"
 ],
 [
 "com.instagram.android",
@@ -42013,6 +44163,21 @@
 "com.instagram.android",
 "KazeXor",
 "View stories anonymously"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Watch again in feed"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"Your Activity select-all cleanup"
+],
+[
+"com.instagram.android",
+"KazeXor",
+"iOS-style shared post Story cards"
 ],
 [
 "com.instagram.android",
@@ -44357,6 +46522,11 @@
 [
 "com.jeremysteckling.facerrel",
 "Amfakh",
+"Hide promo popups"
+],
+[
+"com.jeremysteckling.facerrel",
+"Amfakh",
 "Hide storefront pill icons"
 ],
 [
@@ -46352,6 +48522,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "Mix",
+"Fix install source lookup"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
 "Fix post thumbnails"
 ],
 [
@@ -47097,6 +49272,21 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Auto-snapshot draft metadata backups"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Auto-trim temp cache on background"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"B&W luminance contrast check mode"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Biometric & PBKDF2 PIN App Lock"
 ],
 [
@@ -47117,12 +49307,32 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Cinema 2.39:1 & 4:5 aspect matte guides"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Cinema aspect-ratio preview matte"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Clean Home badges & red dots"
 ],
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Color-grading 18% gray & D65 reference bar"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Color-grading safe OLED night dimmer"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Custom UI font scale for dense timelines"
 ],
 [
 "com.lemon.lvoverseas",
@@ -47167,6 +49377,11 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Fix effects & filters loading"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Floating X0R quick-access pill"
 ],
 [
@@ -47178,6 +49393,11 @@
 "com.lemon.lvoverseas",
 "KazeXor",
 "Global crash handler & redacted logs"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Golden ratio & center crosshair overlay"
 ],
 [
 "com.lemon.lvoverseas",
@@ -47202,7 +49422,32 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Local draft health verifier"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Local export render history log"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Local project notes & shot-list vault"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Low-battery export safety warning"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Offline editing & render session ledger"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Offline editing status badge"
 ],
 [
 "com.lemon.lvoverseas",
@@ -47217,7 +49462,27 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Per-app HTTP & SOCKS5 proxy router"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Pinned projects & tag ledger"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Pre-export low-battery safety guard"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Pre-export low-storage safety guard"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Pre-export readiness checklist summary"
 ],
 [
 "com.lemon.lvoverseas",
@@ -47232,6 +49497,11 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Project & cache storage breakdown"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Remove extra language assets"
 ],
 [
@@ -47242,12 +49512,27 @@
 [
 "com.lemon.lvoverseas",
 "KazeXor",
+"Restore official signing certificate"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
 "Safe local draft backup & export"
 ],
 [
 "com.lemon.lvoverseas",
 "KazeXor",
 "Sanitize shared & copied links"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Scope internal deep links to own package"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Sensitive clipboard flag & auto-clear"
 ],
 [
 "com.lemon.lvoverseas",
@@ -47283,6 +49568,11 @@
 "com.lemon.lvoverseas",
 "KazeXor",
 "VPN & proxy compatibility"
+],
+[
+"com.lemon.lvoverseas",
+"KazeXor",
+"Workspace quick presets (Creator / Color / Battery)"
 ],
 [
 "com.lemon.lvoverseas",
@@ -50272,6 +52562,11 @@
 [
 "com.matteljv.uno",
 "Error404rt Uno",
+"Fast Skip"
+],
+[
+"com.matteljv.uno",
+"Error404rt Uno",
 "Mute at sound"
 ],
 [
@@ -52035,6 +54330,41 @@
 "Suppress subscription paywall"
 ],
 [
+"com.murder.hill",
+"Alaeddinefaouzi",
+"Murderhill Free Store"
+],
+[
+"com.murder.hill",
+"Alaeddinefaouzi",
+"Murderhill Instant Ad Rewards"
+],
+[
+"com.murder.hill",
+"Alaeddinefaouzi",
+"Murderhill Native IAP Verification Bypass"
+],
+[
+"com.murder.hill",
+"Alaeddinefaouzi",
+"Murderhill No Ads"
+],
+[
+"com.murder.hill",
+"Alaeddinefaouzi",
+"Murderhill PairIP Anti-Tamper Bypass"
+],
+[
+"com.musclemind.calisthenicslabapp",
+"CallMeBeyonder",
+"Disable PairIP license check"
+],
+[
+"com.musclemind.calisthenicslabapp",
+"CallMeBeyonder",
+"Unlock Calisthenics Lab Pro"
+],
+[
 "com.musclewiki.macro",
 "Hxreborn",
 "Clone app"
@@ -53132,6 +55462,11 @@
 [
 "com.netflix.mediaclient",
 "KazeXor",
+"Custom UI font scale for browse cards"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
 "Custom app name"
 ],
 [
@@ -53223,6 +55558,11 @@
 "com.netflix.mediaclient",
 "KazeXor",
 "Expanded & persistent playback speed"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Grayscale late-night browse mode"
 ],
 [
 "com.netflix.mediaclient",
@@ -53373,6 +55713,11 @@
 "com.netflix.mediaclient",
 "KazeXor",
 "Stereo audio balance (Left / Right)"
+],
+[
+"com.netflix.mediaclient",
+"KazeXor",
+"Storage & artwork cache cleaner"
 ],
 [
 "com.netflix.mediaclient",
@@ -55875,6 +58220,16 @@
 "Unlock Premium"
 ],
 [
+"com.palmatech.kettlebells_client",
+"CallMeBeyonder",
+"Disable PairIP license check"
+],
+[
+"com.palmatech.kettlebells_client",
+"CallMeBeyonder",
+"Unlock Premium"
+],
+[
 "com.panasonic.in.miraie",
 "Sarvottam99",
 "Change installer source"
@@ -55917,7 +58272,27 @@
 [
 "com.pappuraj.quickiptvplayer",
 "Bensmithgb53",
+"Bypass Play Store Startup Prompt"
+],
+[
+"com.pappuraj.quickiptvplayer",
+"Bensmithgb53",
+"Disable Startup Scan & Clear Stale Health Cache"
+],
+[
+"com.pappuraj.quickiptvplayer",
+"Bensmithgb53",
+"Fix Android TV Long-Press Channel Menu"
+],
+[
+"com.pappuraj.quickiptvplayer",
+"Bensmithgb53",
 "Quick IPTV Search-Only Health Check"
+],
+[
+"com.pappuraj.quickiptvplayer",
+"Bensmithgb53",
+"Search & Favorites Stream Health Checker"
 ],
 [
 "com.paradoxplaza.kopp2",
@@ -57663,6 +60038,11 @@
 "com.playrix.gardenscapes",
 "Dudek",
 "Repair negative stars once"
+],
+[
+"com.playz.tv",
+"GinDoki19",
+"Clear search on navigation"
 ],
 [
 "com.playz.tv",
@@ -59948,6 +62328,11 @@
 "com.rockstargames.gtasa",
 "RAZORRZR0",
 "Add mod loader"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Improve traffic AI"
 ],
 [
 "com.rockstargames.gtasa",
@@ -63682,6 +66067,11 @@
 [
 "com.sofascore.results",
 "Heval",
+"Hide Ticket Tracker"
+],
+[
+"com.sofascore.results",
+"Heval",
 "Hide betting content"
 ],
 [
@@ -63788,6 +66178,11 @@
 "com.sofascore.results",
 "Heval",
 "Unlock developer options"
+],
+[
+"com.sofascore.results",
+"Heval",
+"Use custom font"
 ],
 [
 "com.sofascore.results",
@@ -64952,6 +67347,11 @@
 [
 "com.spotify.music",
 "KazeXor",
+"Grayscale focus listening mode"
+],
+[
+"com.spotify.music",
+"KazeXor",
 "HD cover art viewer & saver"
 ],
 [
@@ -65032,7 +67432,17 @@
 [
 "com.spotify.music",
 "KazeXor",
+"Offline track & lyrics notes vault"
+],
+[
+"com.spotify.music",
+"KazeXor",
 "Orientation lock & car landscape mode"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Per-app HTTP & SOCKS5 proxy router"
 ],
 [
 "com.spotify.music",
@@ -65108,6 +67518,11 @@
 "com.spotify.music",
 "KazeXor",
 "Sleep timer dial & fade-out"
+],
+[
+"com.spotify.music",
+"KazeXor",
+"Storage & cache diagnostics cleaner"
 ],
 [
 "com.spotify.music",
@@ -66583,6 +68998,66 @@
 "com.strava",
 "Madushas",
 "Unlock Premium"
+],
+[
+"com.strava",
+"Mben25",
+"AMOLED Dark Theme"
+],
+[
+"com.strava",
+"Mben25",
+"Custom accent color"
+],
+[
+"com.strava",
+"Mben25",
+"Custom app name"
+],
+[
+"com.strava",
+"Mben25",
+"Custom map route color"
+],
+[
+"com.strava",
+"Mben25",
+"Disable All Telemetry"
+],
+[
+"com.strava",
+"Mben25",
+"Extra settings screen"
+],
+[
+"com.strava",
+"Mben25",
+"Extract native libraries"
+],
+[
+"com.strava",
+"Mben25",
+"Force password login"
+],
+[
+"com.strava",
+"Mben25",
+"Remove upsells & promos"
+],
+[
+"com.strava",
+"Mben25",
+"Unlock Premium"
+],
+[
+"com.strava",
+"Mben25",
+"Unlock SuperUser debug console"
+],
+[
+"com.strava",
+"Mben25",
+"Unlock share designs"
 ],
 [
 "com.strava",
@@ -68872,7 +71347,17 @@
 [
 "com.tinder",
 "KazeXor",
+"Confirm before Pass tap"
+],
+[
+"com.tinder",
+"KazeXor",
 "Confirm before Super Like"
+],
+[
+"com.tinder",
+"KazeXor",
+"Custom UI font scale"
 ],
 [
 "com.tinder",
@@ -68952,6 +71437,21 @@
 [
 "com.tinder",
 "KazeXor",
+"GmsCore support (Google Login & Push)"
+],
+[
+"com.tinder",
+"KazeXor",
+"Grayscale mindful swipe mode"
+],
+[
+"com.tinder",
+"KazeXor",
+"Headphone disconnect auto-pause"
+],
+[
+"com.tinder",
+"KazeXor",
 "Hide app in Recents (FLAG_SECURE)"
 ],
 [
@@ -68967,7 +71467,27 @@
 [
 "com.tinder",
 "KazeXor",
+"Login compatibility helper (Phone / Email OTP)"
+],
+[
+"com.tinder",
+"KazeXor",
 "Match & profile notes vault"
+],
+[
+"com.tinder",
+"KazeXor",
+"Outdoor swipe card brightness boost"
+],
+[
+"com.tinder",
+"KazeXor",
+"Per-app HTTP & SOCKS5 proxy router"
+],
+[
+"com.tinder",
+"KazeXor",
+"Profile bio & prompt copy shortcut"
 ],
 [
 "com.tinder",
@@ -69022,7 +71542,22 @@
 [
 "com.tinder",
 "KazeXor",
+"Storage & media cache cleaner"
+],
+[
+"com.tinder",
+"KazeXor",
+"Swipe session break timer"
+],
+[
+"com.tinder",
+"KazeXor",
 "Swipe session stats & counter"
+],
+[
+"com.tinder",
+"KazeXor",
+"Thermal & low-battery refresh governor"
 ],
 [
 "com.tinder",
@@ -71408,6 +73943,11 @@
 "com.truecaller",
 "Heval",
 "Restore classic call log"
+],
+[
+"com.truecaller",
+"Heval",
+"Show Truecaller name for saved contacts"
 ],
 [
 "com.truecaller",
@@ -77667,6 +80207,11 @@
 [
 "com.waze",
 "Forsigh",
+"Forsigh Waze Settings"
+],
+[
+"com.waze",
+"Forsigh",
 "Hide recent destinations"
 ],
 [
@@ -77793,6 +80338,11 @@
 "com.waze",
 "Forsigh",
 "Smoother Android Auto map"
+],
+[
+"com.waze",
+"Forsigh",
+"Speed cameras"
 ],
 [
 "com.waze",
@@ -78853,6 +81403,126 @@
 "com.whatsapp",
 "Just-a0user",
 "WhatsApp Morphe"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Block Falco usage telemetry"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Change package name (Side-by-side clone)"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Crash handler and Safe Mode"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Custom app name"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Double-back to exit"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Enable local backup friendliness"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Floating X0R settings pill"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Freeze last seen"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"HD media quality"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Hide read receipts (Blue ticks)"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Hide typing indicator"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"High refresh rate (120Hz)"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Keep deleted messages (Anti-Revoke)"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Keep screen awake"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"MicroG compatibility"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"OLED screen comfort dimmer"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Privacy Recents shield (FLAG_SECURE)"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Private contact notes vault"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Pure AMOLED black surface"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Quick reply templates"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Remove Meta AI entry points"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Sanitize shared links"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Settings menu"
+],
+[
+"com.whatsapp",
+"KazeXor",
+"Suppress software expired dialog"
 ],
 [
 "com.whatsapp",
@@ -86288,6 +88958,11 @@
 "fr.leboncoin",
 "Yann-Soliman",
 "Leboncoin : supprimer les publicit\u00e9s"
+],
+[
+"fr.meteo",
+"PionicLithium",
+"PairIP Bypass"
 ],
 [
 "fr.meteo",
