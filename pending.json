@@ -1,6 +1,4 @@
 {
- "[\"__universal__\", \"Ayufa\", \"Disable Sentry telemetry\"]": "2026-12-08T21:51:24.926669+00:00",
- "[\"com.gamevil.punchhero.glo\", \"REP-Julian\", \"Punch Hero | Fix Skill Unlock Popup\"]": "2026-12-08T21:51:24.926669+00:00",
  "[\"__universal__\", \"PionicLithium\", \"PairIP Bytecode\"]": "2026-12-09T06:34:11.750505+00:00",
  "[\"__universal__\", \"PionicLithium\", \"PairIP Extension Hook\"]": "2026-12-09T06:34:11.750505+00:00",
  "[\"__universal__\", \"PionicLithium\", \"PairIP Native Libraries\"]": "2026-12-09T06:34:11.750505+00:00",
@@ -8,5 +6,11 @@
  "[\"__universal__\", \"PionicLithium\", \"Strip PairIP (bypass)\"]": "2026-12-09T06:34:11.750505+00:00",
  "[\"com.rblive.app\", \"Amfakh\", \"Disable P2P sharing\"]": "2026-12-09T06:34:11.750505+00:00",
  "[\"com.rblive.app\", \"Amfakh\", \"Disable analytics\"]": "2026-12-09T06:34:11.750505+00:00",
- "[\"com.rblive.app\", \"Amfakh\", \"Hide ads\"]": "2026-12-09T06:34:11.750505+00:00"
+ "[\"com.rblive.app\", \"Amfakh\", \"Hide ads\"]": "2026-12-09T06:34:11.750505+00:00",
+ "[\"__universal__\", \"AJcubes\", \"MicroG integration\"]": "2026-12-10T00:44:01.214179+00:00",
+ "[\"__universal__\", \"Sjshb57 Pairip\", \"Fix pairip manifest\"]": "2026-12-10T00:44:01.214179+00:00",
+ "[\"__universal__\", \"Sjshb57 Pairip\", \"Remove pairip resources\"]": "2026-12-10T00:44:01.214179+00:00",
+ "[\"com.fctv77.app\", \"GinDoki19\", \"Add fullscreen back button\"]": "2026-12-10T00:44:01.214179+00:00",
+ "[\"com.fctv77.app\", \"GinDoki19\", \"Enable player swipe controls\"]": "2026-12-10T00:44:01.214179+00:00",
+ "[\"com.fctv77.app\", \"GinDoki19\", \"Fit or stretch video in fullscreen\"]": "2026-12-10T00:44:01.214179+00:00"
 }
