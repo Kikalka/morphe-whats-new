@@ -7,6 +7,11 @@
 [
 "__universal__",
 "AJcubes",
+"MicroG integration"
+],
+[
+"__universal__",
+"AJcubes",
 "Provide Original app certificate"
 ],
 [
@@ -4386,6 +4391,31 @@
 ],
 [
 "__universal__",
+"PionicLithium",
+"PairIP Bytecode"
+],
+[
+"__universal__",
+"PionicLithium",
+"PairIP Extension Hook"
+],
+[
+"__universal__",
+"PionicLithium",
+"PairIP Native Libraries"
+],
+[
+"__universal__",
+"PionicLithium",
+"PairIP Resources"
+],
+[
+"__universal__",
+"PionicLithium",
+"Strip PairIP (bypass)"
+],
+[
+"__universal__",
 "Richomeless",
 "Maps: no Live Update request"
 ],
@@ -4428,6 +4458,16 @@
 "__universal__",
 "Sjshb57",
 "Strip debug info"
+],
+[
+"__universal__",
+"Sjshb57 Pairip",
+"Fix pairip manifest"
+],
+[
+"__universal__",
+"Sjshb57 Pairip",
+"Remove pairip resources"
 ],
 [
 "__universal__",
@@ -4512,7 +4552,17 @@
 [
 "ai.perplexity.app.android",
 "Hxreborn",
+"Hide search mode and model buttons"
+],
+[
+"ai.perplexity.app.android",
+"Hxreborn",
 "Hide upgrade promotions"
+],
+[
+"ai.perplexity.app.android",
+"Hxreborn",
+"Hide voice buttons"
 ],
 [
 "ai.regainapp",
@@ -4618,6 +4668,31 @@
 "air.WRCareer",
 "Rimixyz",
 "Unlock Pro"
+],
+[
+"air.com.vudu.air.DownloaderTablet",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"air.com.vudu.air.DownloaderTablet",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"air.com.vudu.air.DownloaderTablet",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"air.com.vudu.air.DownloaderTablet",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"air.com.vudu.air.DownloaderTablet",
+"Gittermaster",
+"Mask ads"
 ],
 [
 "air.com.vudu.air.DownloaderTablet",
@@ -4828,6 +4903,16 @@
 "app.expert.player",
 "Heval",
 "Enable Premium"
+],
+[
+"app.igames.ps2",
+"Wagg13Patch",
+"Change games folder"
+],
+[
+"app.igames.ps2",
+"Wagg13Patch",
+"Unlock Premium"
 ],
 [
 "app.komikku",
@@ -6150,6 +6235,16 @@
 "Silent Beep"
 ],
 [
+"br.com.lardev.android.rastreiocorreios",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"br.com.lardev.android.rastreiocorreios",
+"Wagg13Patch",
+"Unlock premium"
+],
+[
 "bus.sand.fall.jam.loop.traffic.flow",
 "Almewty",
 "Disable ads"
@@ -7215,6 +7310,56 @@
 "Unlock all (weapons, skins, colors, modes, no ads + level bypass)"
 ],
 [
+"com.PixelStudio",
+"Sjshb57",
+"Clean APK Files"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Clean Manifest"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Disable AppCenter"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Disable IronSource"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Disable Unity Ads"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Disable Yandex Metrica"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Enable Pro"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Remove Split Resources"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Remove Unused Languages"
+],
+[
+"com.PixelStudio",
+"Sjshb57",
+"Remove Unused SDKs"
+],
+[
 "com.Project100Pi.themusicplayer",
 "Heval",
 "Disable ads"
@@ -7438,6 +7583,36 @@
 "com.aaltostudio.sa.buds.android",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.abc.abcnews",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.abc.abcnews",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.abc.abcnews",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"com.abc.abcnews",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.abc.abcnews",
+"Gittermaster",
+"Hide update prompt"
+],
+[
+"com.abc.abcnews",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.abc.abcnews",
@@ -7863,6 +8038,11 @@
 "com.adobe.lrmobile",
 "Kveld9 Extra",
 "Unlock Premium Features"
+],
+[
+"com.adobe.lrmobile",
+"MightyMich",
+"Bypass Play installer / integrity check"
 ],
 [
 "com.adobe.lrmobile",
@@ -8666,6 +8846,16 @@
 ],
 [
 "com.amazon.amazonvideo.livingroom",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"com.amazon.amazonvideo.livingroom",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.amazon.amazonvideo.livingroom",
 "Semicoloncolonel Mobile",
 "Android TV source notice"
 ],
@@ -9225,6 +9415,11 @@
 "Spoof carrier"
 ],
 [
+"com.amnis",
+"Wagg13Patch",
+"Enable Premium"
+],
+[
 "com.analiti.fastest.android",
 "Jzl1",
 "Disable telemetry"
@@ -9553,6 +9748,116 @@
 "com.andrewshu.android.reddit",
 "Patcheddit",
 "Universal content filtering"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Anonymous browsing"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Block ads"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Change app name"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Explain Reddit blocks"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fake reddit premium"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix Redgifs API"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix broken markdown links"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix comment video links"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix embedded YouTube playback"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix escaped URLs"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix history import"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Fix random subreddit"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Inline media"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Log exceptions"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Permanently disable NSFW"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Post to profile"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Prefer high refresh rate"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"RIF Morphe settings"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Reddit API fixes"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Spoof client"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Universal content filtering"
+],
+[
+"com.andrewshu.android.reddit",
+"nullfieldloop Rif",
+"Use public imgur API"
 ],
 [
 "com.androholic.wallpapersdepthpix",
@@ -10065,6 +10370,21 @@
 "Block Sentry telemetry"
 ],
 [
+"com.anthropic.claude",
+"Wagg13Patch",
+"Account switcher"
+],
+[
+"com.anthropic.claude",
+"Wagg13Patch",
+"Block Sentry telemetry"
+],
+[
+"com.anthropic.claude",
+"Wagg13Patch",
+"GmsCore support (microG)"
+],
+[
 "com.antoinehabert.truthordaregame",
 "Mubelotix",
 "Activates premium features"
@@ -10417,6 +10737,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Apple Music clone support"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Audio quality signal path"
 ],
 [
@@ -10543,6 +10868,26 @@
 "com.apple.android.music",
 "Tomi38",
 "Spotify branding"
+],
+[
+"com.apple.atve.androidtv.appletv",
+"Gittermaster",
+"Auto-skip"
+],
+[
+"com.apple.atve.androidtv.appletv",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.apple.atve.androidtv.appletv",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.apple.atve.androidtv.appletv",
+"Gittermaster",
+"Show release times"
 ],
 [
 "com.apple.atve.androidtv.appletv",
@@ -10953,6 +11298,26 @@
 "com.arlosoft.macrodroid",
 "FyfixCOM FYFIX",
 "MacroDroid Premium"
+],
+[
+"com.arlosoft.macrodroid",
+"Sqzass",
+"Bypass piracy screen"
+],
+[
+"com.arlosoft.macrodroid",
+"Sqzass",
+"Bypass server Pro check"
+],
+[
+"com.arlosoft.macrodroid",
+"Sqzass",
+"Hide templates"
+],
+[
+"com.arlosoft.macrodroid",
+"Sqzass",
+"Unlock Pro"
 ],
 [
 "com.artingames.opheliasparadise",
@@ -11600,6 +11965,11 @@
 "Enable Premium"
 ],
 [
+"com.azarlive.android",
+"Nataphonk",
+"Fix built-in display mirroring detection"
+],
+[
 "com.azefsw.audioconnect",
 "Archie's",
 "Unlock Premium"
@@ -11608,6 +11978,51 @@
 "com.azeravn.bulletjournal",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Disable ad network SDKs"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Disable telemetry"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Hide profile plans"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Hide promo banners"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Hide read receipts"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Hide typing indicator"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Minimal permissions"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.badoo.mobile",
+"Wagg13Patch",
+"Show unblurred photos"
 ],
 [
 "com.bah.r1smobile",
@@ -11713,6 +12128,41 @@
 "com.bambuna.podcastaddict",
 "Way-Lo",
 "Swipe to remove from playlist"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Hide betting odds"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Mask live ad breaks"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.bamnetworks.mobile.android.gameday.atbat",
@@ -12390,6 +12840,16 @@
 "Unlock All Themes"
 ],
 [
+"com.bigqsys.photosearch.searchbyimage2020",
+"Wagg13Patch",
+"Photo Search Remove Ads"
+],
+[
+"com.bigqsys.photosearch.searchbyimage2020",
+"Wagg13Patch",
+"Photo Search Unlock Premium"
+],
+[
 "com.bigwinepot.nwdn.international",
 "MightyMich",
 "Unlock Premium (Experimental)"
@@ -12570,6 +13030,26 @@
 "Unlock developer options"
 ],
 [
+"com.blackmagicdesign.android.blackmagiccam",
+"Wagg13Patch",
+"Custom video bitrate"
+],
+[
+"com.blackmagicdesign.android.blackmagiccam",
+"Wagg13Patch",
+"Harden privacy"
+],
+[
+"com.blackmagicdesign.android.blackmagiccam",
+"Wagg13Patch",
+"Remove review prompt"
+],
+[
+"com.blackmagicdesign.android.blackmagiccam",
+"Wagg13Patch",
+"Unlock debug menu"
+],
+[
 "com.blackpanther.ninjaarashi",
 "byehi98",
 "Free Ad Rewards"
@@ -12743,6 +13223,11 @@
 "com.blogspot.byterevapps.lollipopscreenrecorder",
 "Rimixyz",
 "Unlock Pro"
+],
+[
+"com.blogspot.newapphorizons.fakegps",
+"Wagg13Patch",
+"Fake GPS Unlock Pro"
 ],
 [
 "com.bloomberg.android.plus",
@@ -13767,6 +14252,11 @@
 [
 "com.brave.browser",
 "Zimza1abim",
+"Brave dark theme colors"
+],
+[
+"com.brave.browser",
+"Zimza1abim",
 "Brave font picker in settings"
 ],
 [
@@ -14178,6 +14668,31 @@
 "com.byairapp.android",
 "Franticg33k",
 "Remove Update Prompt"
+],
+[
+"com.bydeluxe.d3.android.program.starz",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.bydeluxe.d3.android.program.starz",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.bydeluxe.d3.android.program.starz",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.bydeluxe.d3.android.program.starz",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.bydeluxe.d3.android.program.starz",
+"Gittermaster",
+"Skip pre-roll promo"
 ],
 [
 "com.bydeluxe.d3.android.program.starz",
@@ -14908,6 +15423,41 @@
 "com.cbs.app",
 "Semicoloncolonel Mobile",
 "Spoof carrier"
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Hide \"Are you still watching?\""
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Opt out of data sale & sharing"
+],
+[
+"com.cbsnews.ott",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.cbsnews.ott",
@@ -16092,6 +16642,16 @@
 [
 "com.chollometro",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.chollometro",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -16143,6 +16703,11 @@
 "com.chollometro",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.chollometro",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.chollometro",
@@ -16378,6 +16943,26 @@
 "com.clue.android",
 "Nibih",
 "Unlock Plus"
+],
+[
+"com.cnbc.client",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.cnbc.client",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.cnbc.client",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.cnbc.client",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.cnbc.client",
@@ -16623,6 +17208,26 @@
 "com.cnn.mobile.android.phone",
 "Semicoloncolonel Mobile",
 "Spoof carrier"
+],
+[
+"com.cnn.mobile.android.tv",
+"Gittermaster",
+"Allow screenshots"
+],
+[
+"com.cnn.mobile.android.tv",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.cnn.mobile.android.tv",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.cnn.mobile.android.tv",
+"Gittermaster",
+"Hide device identifiers"
 ],
 [
 "com.cnn.mobile.android.tv",
@@ -16983,6 +17588,26 @@
 "com.cpplusworld.ezykamp",
 "Vipulog",
 "Fix playback freeze at clip boundaries"
+],
+[
+"com.cpuid.cpu_z",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.cpuid.cpu_z",
+"Wagg13Patch",
+"Translate interface"
+],
+[
+"com.cpuid.cpu_z",
+"Wagg13Patch",
+"Translate settings screens"
+],
+[
+"com.cpuid.cpu_z",
+"Wagg13Patch",
+"Unlock premium"
 ],
 [
 "com.crazygames.crazygamesapp",
@@ -17897,6 +18522,16 @@
 [
 "com.dealabs.apps.android",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -17948,6 +18583,11 @@
 "com.dealabs.apps.android",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.dealabs.apps.android",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.dealabs.apps.android",
@@ -18455,6 +19095,16 @@
 "Unlock pro"
 ],
 [
+"com.devplank.rastreiocorreios",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.devplank.rastreiocorreios",
+"Wagg13Patch",
+"Unlock premium"
+],
+[
 "com.digivive.platform8",
 "Media",
 "Access content"
@@ -18557,6 +19207,46 @@
 [
 "com.discord",
 "Bettercord",
+"Better channel menu"
+],
+[
+"com.discord",
+"Bettercord",
+"Better chat composer"
+],
+[
+"com.discord",
+"Bettercord",
+"Better media viewer"
+],
+[
+"com.discord",
+"Bettercord",
+"Better message menu"
+],
+[
+"com.discord",
+"Bettercord",
+"Better server menu"
+],
+[
+"com.discord",
+"Bettercord",
+"Better settings quick jump"
+],
+[
+"com.discord",
+"Bettercord",
+"Better user profile card"
+],
+[
+"com.discord",
+"Bettercord",
+"Better voice control bar"
+],
+[
+"com.discord",
+"Bettercord",
 "Bettercord button on profile bar"
 ],
 [
@@ -18573,6 +19263,16 @@
 "com.discord",
 "Bettercord",
 "Browse & save server emojis"
+],
+[
+"com.discord",
+"Bettercord",
+"Built-in image editor"
+],
+[
+"com.discord",
+"Bettercord",
+"Built-in link shortener"
 ],
 [
 "com.discord",
@@ -18647,7 +19347,17 @@
 [
 "com.discord",
 "Bettercord",
+"Confirm before joining servers"
+],
+[
+"com.discord",
+"Bettercord",
 "Confirm before reacting"
+],
+[
+"com.discord",
+"Bettercord",
+"Confirm before sending stickers"
 ],
 [
 "com.discord",
@@ -18747,12 +19457,22 @@
 [
 "com.discord",
 "Bettercord",
+"Disable auto-emoji conversion"
+],
+[
+"com.discord",
+"Bettercord",
 "Disable crash reporting"
 ],
 [
 "com.discord",
 "Bettercord",
 "Disable install attribution"
+],
+[
+"com.discord",
+"Bettercord",
+"Disable swipe-to-reply"
 ],
 [
 "com.discord",
@@ -19053,6 +19773,11 @@
 "com.discord",
 "Bettercord",
 "Preview servers without joining"
+],
+[
+"com.discord",
+"Bettercord",
+"Quest rewards claim badge"
 ],
 [
 "com.discord",
@@ -23366,6 +24091,36 @@
 ],
 [
 "com.disney.disneyplus",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.disney.disneyplus",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.disney.disneyplus",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.disney.disneyplus",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.disney.disneyplus",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.disney.disneyplus",
+"Gittermaster",
+"Skip launch video"
+],
+[
+"com.disney.disneyplus",
 "PyFlat",
 "Hold to speed up"
 ],
@@ -24431,6 +25186,31 @@
 ],
 [
 "com.ea.game.pvzfree_row",
+"Wagg13Patch",
+"Custom sun value"
+],
+[
+"com.ea.game.pvzfree_row",
+"Wagg13Patch",
+"Faster plant recharge"
+],
+[
+"com.ea.game.pvzfree_row",
+"Wagg13Patch",
+"Fix notification registration"
+],
+[
+"com.ea.game.pvzfree_row",
+"Wagg13Patch",
+"Infinite sun"
+],
+[
+"com.ea.game.pvzfree_row",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.ea.game.pvzfree_row",
 "byehi98",
 "PvZ FREE Ad Removal & Free Rewards"
 ],
@@ -24901,6 +25681,36 @@
 ],
 [
 "com.epix.epix.now",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.epix.epix.now",
+"Gittermaster",
+"Disable MGM+ AI"
+],
+[
+"com.epix.epix.now",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.epix.epix.now",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.epix.epix.now",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.epix.epix.now",
+"Gittermaster",
+"Skip lion intro"
+],
+[
+"com.epix.epix.now",
 "Semicoloncolonel",
 "Block analytics & tracking"
 ],
@@ -25103,6 +25913,31 @@
 "com.eset.ems2.gp",
 "MightyMich",
 "Enable premium license"
+],
+[
+"com.espn.score_center",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.espn.score_center",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.espn.score_center",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.espn.score_center",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.espn.score_center",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.espn.score_center",
@@ -25443,6 +26278,51 @@
 "com.expedia.bookings",
 "JC3901",
 "Remove unneeded permissions"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"AMOLED dark mode"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Automatically open Spice up your order"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Clean up Home and put Coupons first"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Coupon sorting"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Disable carousel autoplay"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Plain startup screen"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Reduce analytics and diagnostics"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Shorten screen animations"
+],
+[
+"com.expremio.burgerking",
+"TabbyEgg",
+"Whole-number crown badge"
 ],
 [
 "com.external.castle",
@@ -25848,6 +26728,11 @@
 "com.facebook.katana",
 "Hushfacebook",
 "Ask before a like"
+],
+[
+"com.facebook.katana",
+"Hushfacebook",
+"Audio delay"
 ],
 [
 "com.facebook.katana",
@@ -29377,7 +30262,22 @@
 [
 "com.fctv77.app",
 "GinDoki19",
+"Add fullscreen back button"
+],
+[
+"com.fctv77.app",
+"GinDoki19",
 "Allow patched install"
+],
+[
+"com.fctv77.app",
+"GinDoki19",
+"Enable player swipe controls"
+],
+[
+"com.fctv77.app",
+"GinDoki19",
+"Fit or stretch video in fullscreen"
 ],
 [
 "com.fctv77.app",
@@ -29916,6 +30816,16 @@
 ],
 [
 "com.fobwifi.normal",
+"GhostKnow",
+"Disable ads"
+],
+[
+"com.fobwifi.normal",
+"GhostKnow",
+"Skip connect ad and claim reward"
+],
+[
+"com.fobwifi.normal",
 "GhostKnow Transock",
 "Disable ads"
 ],
@@ -29973,6 +30883,56 @@
 "com.formulaone.production",
 "Ythemelis",
 "Unlock UHD / 4K Playback"
+],
+[
+"com.fourchars.privary",
+"Wagg13Patch",
+"Enable Premium"
+],
+[
+"com.fourchars.privary",
+"Wagg13Patch",
+"Google Drive upload"
+],
+[
+"com.fourchars.privary",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Disable Pairip license check"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.fox.foxone",
+"Gittermaster",
+"Skip splash sound"
 ],
 [
 "com.fox.foxone",
@@ -30103,6 +31063,31 @@
 "com.fox.foxone",
 "Semicoloncolonel TV",
 "Skip splash sound"
+],
+[
+"com.fox.fts.android",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.fox.fts.android",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.fox.fts.android",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"com.fox.fts.android",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.fox.fts.android",
+"Gittermaster",
+"Opt out of data sale & sharing"
 ],
 [
 "com.fox.fts.android",
@@ -30243,6 +31228,36 @@
 "com.foxdebug.acode",
 "ZevroGD",
 "Make Paste a default quick-tool"
+],
+[
+"com.foxnews.android",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.foxnews.android",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.foxnews.android",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"com.foxnews.android",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.foxnews.android",
+"Gittermaster",
+"Opt out of data sale & sharing"
+],
+[
+"com.foxnews.android",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.foxnews.android",
@@ -31883,6 +32898,11 @@
 "com.google.android.GoogleCamera",
 "Pixel Camera",
 "Pixel Camera 1.1.5"
+],
+[
+"com.google.android.GoogleCamera",
+"Pixel Camera",
+"Pixel Camera 1.1.6"
 ],
 [
 "com.google.android.GoogleCamera",
@@ -33831,8 +34851,173 @@
 ],
 [
 "com.google.android.apps.maps",
+"Svenit",
+"120 refresh rate"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Account sheet cleanup"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Add microG-RE support"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Add original microG support"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Android Auto Car App Library"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Any media app"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Better offline maps"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Black theme"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Blue pin"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Bypass Play Services checks"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Change app name"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Change package name"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Customization screen"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Debug log export"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Follow playing media"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Hide ads and clutter"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Legacy icon"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Light map"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Location provider toggle"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Map region"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Media panel can be closed"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Offline saved places"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Power saving mode"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Proxy"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Rectangle shapes"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Remove permissions"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Remove sign-in prompts"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Remove telemetry"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Review counts in navigation search"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Speeding chime"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Trim account menu"
+],
+[
+"com.google.android.apps.maps",
+"Svenit",
+"Zoom controls in navigation"
+],
+[
+"com.google.android.apps.maps",
 "v1rtu0s",
 "(Blitzer.de) Live Speed Cameras & Smart Alerts"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"(OSM) Fixed Speed & Red-Light Cameras"
 ],
 [
 "com.google.android.apps.maps",
@@ -34043,6 +35228,16 @@
 "com.google.android.apps.messaging",
 "Mwbra130",
 "OLED black mode"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69",
+"Disable Recents"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69",
+"Disable Safe folder"
 ],
 [
 "com.google.android.apps.nbu.files",
@@ -34593,6 +35788,176 @@
 "com.google.android.apps.photos",
 "Mjyoke1111",
 "Morphe Core"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"120Hz high refresh rate"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"AMOLED pure black dark theme"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Accurate DCIM folder media classification"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Biometric & PIN app lock"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"CrashGuard & redacted logs"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Custom app name"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Disable Play Store auto-updates"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Double-back exit guard"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"EXIF & GPS privacy scrubber"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Floating X0R quick-access pill"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"GmsCore / MicroG-RE support"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Granular DCIM subfolder backup toggles"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Hide AI & Gemini tools"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Hide Google One & storage promos"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Hide Memories & Creations nags"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Hide print & photo-book offers"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Independent local media scanner"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Install beside stock Photos (Clone)"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Keep screen on in viewer"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Lift 200 MiB local file cap"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Local duplicate photo size/hash inspector"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"OLED night comfort dimmer"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Only DCIM/Camera counts as Camera"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Photos X0R settings hub"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Preserve active MicroG account across restarts"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Privacy recents shield"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Remove telemetry & analytics"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Sanitize shared links"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Silence viewer haptic feedback"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Spoof Pixel device profile"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Storage & cache cleaner"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Timeline folder filter"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Upload photos only"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Viewer brightness boost"
 ],
 [
 "com.google.android.apps.pixel.nowplaying",
@@ -36153,6 +37518,11 @@
 "com.google.android.inputmethod.latin",
 "Eggmasonvalue",
 "Auto-Collapse to Voice-First Pill"
+],
+[
+"com.google.android.inputmethod.latin",
+"Eggmasonvalue",
+"Cloud/Local Dictation Backend"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -38667,6 +40037,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Emoji Kitchen Browse"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Emojis, stickers & GIFs Tab Order"
 ],
 [
@@ -38708,6 +40083,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "FTP Server"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Favemoji"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -39067,6 +40447,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Swipe Selection"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Swipeable Custom Top Row"
 ],
 [
@@ -39372,6 +40757,11 @@
 [
 "com.google.android.youtube",
 "PatchLab",
+"Download videos & music"
+],
+[
+"com.google.android.youtube",
+"PatchLab",
 "GmsCore support"
 ],
 [
@@ -39601,6 +40991,11 @@
 ],
 [
 "com.google.android.youtube",
+"iAmGodKiller",
+"Unified menus"
+],
+[
+"com.google.android.youtube",
 "xD33m",
 "Report Shorts to Watchtime Tracker"
 ],
@@ -39683,6 +41078,11 @@
 "com.google.android.youtube.tv",
 "FaroTV",
 "Performance diagnostics"
+],
+[
+"com.google.android.youtube.tv",
+"Gittermaster",
+"YT TV+ (ad-free YouTube TV)"
 ],
 [
 "com.google.android.youtube.tv",
@@ -39851,6 +41251,11 @@
 ],
 [
 "com.google.android.youtube.tvunplugged",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.google.android.youtube.tvunplugged",
 "KazeXor",
 "Block analytics & ad pings"
 ],
@@ -39958,6 +41363,36 @@
 "com.gotipath.deeptotvapp",
 "Media",
 "Hide ads"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Gittermaster",
+"Reject tracking consent"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.gotv.nflgamecenter.us.lite",
@@ -40497,12 +41932,42 @@
 [
 "com.guochao.faceshow",
 "Wagg13Patch",
+"Dark mode"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
 "Disable trackers"
 ],
 [
 "com.guochao.faceshow",
 "Wagg13Patch",
+"Download chat media"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Hide fan club popup after follow"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
 "Hide first recharge popups"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Hide floating hearts"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Hide gift tip"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Hide go-live tip"
 ],
 [
 "com.guochao.faceshow",
@@ -40518,6 +41983,11 @@
 "com.guochao.faceshow",
 "Wagg13Patch",
 "Hide live room cards"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Hide live room games"
 ],
 [
 "com.guochao.faceshow",
@@ -40538,6 +42008,16 @@
 "com.guochao.faceshow",
 "Wagg13Patch",
 "Hide update prompt"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Prevent screenshot detection"
+],
+[
+"com.guochao.faceshow",
+"Wagg13Patch",
+"Remove screenshot restriction"
 ],
 [
 "com.guochao.faceshow",
@@ -40758,6 +42238,11 @@
 "com.handmark.expressweather",
 "Hyzor",
 "Unlock Premium"
+],
+[
+"com.handycloset.android.eraser",
+"Wagg13Patch",
+"Remove ads"
 ],
 [
 "com.hapibits.soundlift",
@@ -41261,6 +42746,16 @@
 ],
 [
 "com.hulu.livingroomplus",
+"Gittermaster",
+"Block analytics & tracking (experimental)"
+],
+[
+"com.hulu.livingroomplus",
+"Gittermaster",
+"Skip ads (experimental)"
+],
+[
+"com.hulu.livingroomplus",
 "Semicoloncolonel",
 "Block analytics & tracking (experimental)"
 ],
@@ -41448,6 +42943,21 @@
 "com.hyundai.airlab.shucle",
 "ssch71",
 "Wear Widget"
+],
+[
+"com.iViNi.bmwhatLite",
+"NoPro200",
+"AMOLED dark theme"
+],
+[
+"com.iViNi.bmwhatLite",
+"NoPro200",
+"Disable analytics"
+],
+[
+"com.iViNi.bmwhatLite",
+"NoPro200",
+"Unlock premium"
 ],
 [
 "com.ibillstudio.thedaycouple",
@@ -41851,6 +43361,161 @@
 ],
 [
 "com.imo.android.imoimhd",
+"Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Allow sending APK files"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Allow story recording during calls"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Disable update check"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Enable burn-after-read messages"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Enable chat search results"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Enable jump to first unread"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Enable message translation"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"GmsCore support"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Hide Voice Club tab"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Hide ads"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Hide invite prompts"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Keep screen on while recording"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Prevent screenshot detection"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Raise GIF size limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Raise Time Machine erase limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Raise channel video limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Raise media sending limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove chat protection"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove contact selection limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove forwarding restrictions"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove premium entry"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove screenshot restriction"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove story notification limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Remove story video limit"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Send long messages"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Show full profile photos"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Show invisible friends in contacts"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Spoof signature"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Unlock premium"
+],
+[
+"com.imo.android.imoimhd",
 "Loki",
 "Allow screenshots (IMO)"
 ],
@@ -41893,6 +43558,16 @@
 "com.imo.android.imoimhd",
 "Loki",
 "Spoof signature (IMO)"
+],
+[
+"com.inceptionapps.torrentstream",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.inceptionapps.torrentstream",
+"Wagg13Patch",
+"Unlock premium"
 ],
 [
 "com.indymobileapp.document.scanner",
@@ -45637,6 +47312,11 @@
 [
 "com.instagram.android",
 "Southstar21dev",
+"Look"
+],
+[
+"com.instagram.android",
+"Southstar21dev",
 "Mascot"
 ],
 [
@@ -45657,6 +47337,11 @@
 [
 "com.instagram.android",
 "Wagg13Patch",
+"Archive current story"
+],
+[
+"com.instagram.android",
+"Wagg13Patch",
 "Restore trust on re-signed builds"
 ],
 [
@@ -45673,6 +47358,11 @@
 "com.instagram.android",
 "Wagg13Patch",
 "Story mention indicator"
+],
+[
+"com.instagram.android",
+"Wagg13Patch",
+"Watch history"
 ],
 [
 "com.instagram.android",
@@ -46277,7 +47967,22 @@
 [
 "com.instagram.barcelona",
 "HushThreads",
+"Disable video looping"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Don't save recent searches"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
 "Filter comments"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Fix notification setup crash"
 ],
 [
 "com.instagram.barcelona",
@@ -46328,6 +48033,11 @@
 "com.instagram.barcelona",
 "HushThreads",
 "Hide the Instagram button"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Hold to repost"
 ],
 [
 "com.instagram.barcelona",
@@ -46388,6 +48098,11 @@
 "com.instagram.barcelona",
 "HushThreads",
 "Spoof SIM region"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Strip photo location and camera data"
 ],
 [
 "com.instagram.barcelona",
@@ -47513,6 +49228,56 @@
 "com.judu",
 "Vakarux12",
 "raid.lt inspectors"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Block ads"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"GmsCore support"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Hide sponsored titles"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Hide unavailable titles"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Hide watched titles"
+],
+[
+"com.justwatch.justwatch",
+"Gittermaster",
+"Streaming titles only"
 ],
 [
 "com.justwatch.justwatch",
@@ -48672,6 +50437,11 @@
 [
 "com.klevico.monet",
 "Hxreborn",
+"Increase displayed cards limit"
+],
+[
+"com.klevico.monet",
+"Hxreborn",
 "Unlock premium"
 ],
 [
@@ -49217,6 +50987,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "Mix",
+"Add Best post sort"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
 "Add Reddit chat"
 ],
 [
@@ -49338,6 +51113,11 @@
 "com.laurencedawson.reddit_sync",
 "Mix",
 "Fix redirected threads"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
+"Fix saved post sort"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -49728,6 +51508,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "More actions on the floating button"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Name the comment sort a thread is in"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -52862,6 +54647,16 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Camera brightness boost"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Camera grid overlay"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Camera zoom picker"
 ],
 [
@@ -52967,6 +54762,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Keep screen awake"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Keep unsent messages"
 ],
 [
@@ -53003,6 +54803,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Remote Config overrides"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Remove share watermarks"
 ],
 [
 "com.locket.Locket",
@@ -53068,6 +54873,666 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Widget refresh interval"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"12-Zodiac Star Sign spoofer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"35mm Half-Frame Diptych camera"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"3D LUT (.cube) cinema color grading"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Account data export & profile link copy"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Ad-free History & feed"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Adaptive video autoplay & bandwidth saver"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Always show camera zoom button"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Always show email sign-in"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Always-accessible Monthly Rewind"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"App icon studio (35 icons)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Aurora X0R settings hub"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Automatic local backup of sent moments"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Batch moment gallery exporter"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Battery-aware widget refresh throttle"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Biometric vault lock for app & chats"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Block telemetry & analytics SDKs"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Bluetooth headset shutter & shake gestures"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Blur app preview in Recents switcher"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Boomerang & Photo-to-Video Reel Studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Cached username lookup fallback"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Camera brightness boost"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Camera zoom quick picker bar"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Celebrity Star badge (self)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Chat ghost mode"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Choose initial startup screen"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"CineStill 800T Halation, Light Leak & RGB FX"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Clean frameless home widget layout"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Clean share-card moment exports"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Configurable photo capture resolution cap"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Configurable quick-react emoji bar"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Configurable widget sync scheduler"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Continuous hold-to-torch LED"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Custom Gold theme & accent color"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Custom Weather & Location caption editor"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Custom app name"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Debounce accidental double-shutter taps"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Deep History cache, Birthday & client friend cap"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Direct moment download & share"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Disable Play Store auto-updates"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Display @handles in friend lists"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Doodle & privacy mosaic blur studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Dual-Camera PiP mode (BeReal style)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Enable Catch Up recap deck"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Enable QR friend code & scanner"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Enable all interactive caption overlays"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Expanded curated caption packs"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Extended multi-line caption limits"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Firebase signature header compatibility"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"FlashList fast gallery"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Ghost Friends detector & activity radar"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Global custom app font"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Granular caption overlay filters"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"HD profile avatar inspector & saver"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Hardware volume-key zoom & countdown timer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Hide Rollcall prompt banners"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Hide friend recommendation cards"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Hide selected friends from feed"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Hide upsell & referral banners"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"High refresh rate (120Hz)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"High-bitrate photo & video capture"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"High-clarity JPEG upload encoder"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"High-contrast outdoor camera HUD"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"High-fluidity camera UI rendering"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Hold caption text to copy"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Home viewfinder gallery thumbnail"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Instagram & TikTok Story Card Studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Interactive Poll, Streak & Zodiac captions"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Interactive Sticker & Transparent PNG Editor"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Keep seasonal & holiday captions"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Landscape & portrait viewfinder rotation"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Launch viewfinder on rear lens"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Live 4-Shot Burst Photobooth Camera"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Live Remote Config flag inspector"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Live camera filters (iOS & Film)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Live photo badges (Battery, Love Counter & Music)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Live viewfinder Pro Color Tone & LUT preview"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Local drafts vault"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Wrapped & activity analytics"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Lockscreen push notification redactor"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Low-latency instant camera shutter"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Mechanical camera shutter sounds"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Media upload size inspector HUD"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Memories calendar, Favorites & Streak Guard"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Multi-step optical zoom presets"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Mute daily streak & nudge prompts"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Native UI Polish & Hidden UX Flags"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Natural unmirrored selfie orientation"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Night Low-Light Boost & optical pro controls"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"No-Crop gallery blur fit & Polaroid"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Now Playing Music spoofer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Offline Moment Search & Biometric Secret Vault"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Offline caption & music history"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Offline chat transcript exporter"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"On-viewfinder video mic mute toggle"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Optical Lens FX (0.5\u00d7 Fisheye, Bokeh & Auto-HDR)"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Panic privacy blur & shake-to-lock shield"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Precise clock & date timestamps"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Preserve smooth reaction particle motion"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Prevent display sleep while viewing"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Privacy EXIF & GPS scrubber"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Pro exposure (EV), focus ring & dual-lens filters"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Pro-Mist glow, Leica frames & Photobooth studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Quick Settings tile & launcher shortcuts"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Quick caption templates & snippets studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Quick preview snapshot capture fallback"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Real EXIF camera metadata & signature"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Reliable Weather & Location caption data"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Restore emoji reactions in History"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Retract & delete sent items"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Retro film date stamp"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Scheduled Locket Queue & 1-Tap Reminders"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Selective per-friend alert mute"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Silence tactile vibration feedback"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Silent shutter capture mode"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Skip mandatory version upgrade gates"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Soft-box selfie screen illumination"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Stealth moment viewing mode"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Text-Only Aesthetic Locket Status Studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Translucent frosted backdrop blur"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"True-black & curated backdrop themes"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Unlock Groups chat, creation & Rollcall"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"VIP friends incoming auto-save"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"VIP home widget, slideshow & frames"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Video GPU filters, date stamp & no-crop"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Video Speed (Slow-Mo / 2\u00d7) & Mute Export"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Video Voice FX & Custom MP3/M4A BGM Mixer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Vietnamese viral caption pack"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Viewfinder composition guide grid"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Virtual horizon level & live sensor HUD"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Widget Shuffle, Privacy Blur Tile & .zaxor Backup"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Zero-recrop square video passthrough"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"iOS-smooth History & archive boost"
 ],
 [
 "com.lonelycatgames.Xplore",
@@ -53393,6 +55858,16 @@
 "com.mahmoudzadah.glassifywidgets",
 "Hxreborn",
 "Unlock Pro"
+],
+[
+"com.mahmoudzadah.glassifywidgets",
+"Wagg13Patch",
+"Glassify Remove Ads"
+],
+[
+"com.mahmoudzadah.glassifywidgets",
+"Wagg13Patch",
+"Glassify Unlock Pro"
 ],
 [
 "com.mail.mobile.android.mail",
@@ -53723,6 +56198,21 @@
 "com.medhaapps.wififtpserver",
 "Dieroboter",
 "Strip ad tracking permissions and app ID"
+],
+[
+"com.mediafire.android",
+"Wagg13Patch",
+"AMOLED theme"
+],
+[
+"com.mediafire.android",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.mediafire.android",
+"Wagg13Patch",
+"Unlock premium features"
 ],
 [
 "com.medium.reader",
@@ -54327,7 +56817,17 @@
 [
 "com.microsoft.office.onenote",
 "MintOcha",
+"BetterOneNote Tablet Studio"
+],
+[
+"com.microsoft.office.onenote",
+"MintOcha",
 "Fix typing cursor jump"
+],
+[
+"com.microsoft.office.onenote",
+"MintOcha",
+"OneNote Non-Root Native"
 ],
 [
 "com.microsoft.office.onenote",
@@ -55166,6 +57666,26 @@
 ],
 [
 "com.moviesanywhere.goo",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.moviesanywhere.goo",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.moviesanywhere.goo",
+"Gittermaster",
+"Force highest quality"
+],
+[
+"com.moviesanywhere.goo",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.moviesanywhere.goo",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
@@ -55931,6 +58451,36 @@
 ],
 [
 "com.nbaimd.gametime.nba2011",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Gittermaster",
+"Reject tracking consent"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.nbaimd.gametime.nba2011",
 "Semicoloncolonel",
 "Block analytics & tracking"
 ],
@@ -56078,6 +58628,36 @@
 "com.nbaimd.gametime.nba2011",
 "Semicoloncolonel TV",
 "Skip ads"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Gittermaster",
+"Hide developer menu"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Gittermaster",
+"Use the public web app"
 ],
 [
 "com.nbcnews.msnbc.mobile",
@@ -56277,6 +58857,16 @@
 [
 "com.nekki.shadowfight",
 "byehi98",
+"Suppress Duel internet dialog"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Suppress VOLCANO raid popup"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
 "Unlimited Coins"
 ],
 [
@@ -56288,6 +58878,11 @@
 "com.nekki.shadowfight",
 "byehi98",
 "Unlimited Gems"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"[Experimental] Play Games via MicroG-RE"
 ],
 [
 "com.nekki.vector",
@@ -56875,6 +59470,361 @@
 "Skip ads (experimental)"
 ],
 [
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Always-available Picture-in-Picture"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"App refresh rate (60Hz / 90Hz / 120Hz)"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Audio volume boost (Loudness Enhancer)"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Auto-pause on headphone disconnect"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Auto-select profile"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Auto-skip intros & recaps"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Biometric & PIN app lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Block UMA promo & upsell popups"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Block promo notifications & permission nags"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Block telemetry & analytics"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Bypass forced update"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Cinema night filter, Extra-Dim & OLED Blackout"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Control trailer & next-episode autoplay"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom UI font scale for browse cards"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom app name"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom double-tap seek step"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom hold-to-speedup rate"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom player controls auto-hide timeout"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom player orientation lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom subtitle styling"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Declutter Home feed rows"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Default audio & subtitle language"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Default fill-screen video zoom"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Disable Play Store auto-updates"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Disable Post-Play credit shrink"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Disable Smart Downloads & Downloads For You"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Disable pause timeout"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Double-Back to exit"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Ear health & safe listening guard"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Enable split-screen multi-window"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Enforce system landscape rotation lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Expanded & persistent playback speed"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Grayscale late-night browse mode"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hidden categories & Surprise Me"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide Play Store rating prompts"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide content advisory & rating badge"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide device identifiers & VPN"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide games rows"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide pause ads"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide player overlay buttons"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"High-contrast WCAG AA subtitle backdrop enhancer"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Horizontal swipe-to-seek gesture"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"KazeXor native launch guard (Widevine-L1 safe)"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Keep playing in background"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Keep screen awake & Sleep timer"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Local watch-time binge guard"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Local watchlist & episode notes"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Mute browse & feed trailers"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Netflix X0R settings hub"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Offline download & surround tweaks"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Per-app SOCKS5 / HTTP proxy"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Per-device audio profiles"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Player A-B Loop & Quick Toolbox"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Player scene bookmarks"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Player screen touch lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Preserve system screen brightness"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Remove bottom navigation tabs"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Remove cellular bitrate cap"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Sanitize sharing links"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Silence player haptic feedback"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Skip \"Are you still watching?\" prompt"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Skip startup splash & Tudum sound"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Skip video ads"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Stereo audio balance (Left / Right)"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Storage & artwork cache cleaner"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Swipe brightness & volume gestures"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Thermal-aware UI refresh governor during playback"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"True-black OLED cinema theme"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Unlock AV1 / HDR10 / Dolby Vision"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Unlock catalog languages"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Volume-key long-press seek"
+],
+[
 "com.netflix.ninja",
 "Android TV",
 "Remove Netflix ads (legacy engine)"
@@ -57148,6 +60098,31 @@
 "com.nexon.tfdc",
 "Santodan",
 "TFD Companion - Remove illegal apps detection (Experimental)"
+],
+[
+"com.nexstar.newsnation",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.nexstar.newsnation",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.nexstar.newsnation",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.nexstar.newsnation",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.nexstar.newsnation",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.nexstar.newsnation",
@@ -59240,6 +62215,11 @@
 "Unlock Pro"
 ],
 [
+"com.ovz.carscanner",
+"Wagg13Patch",
+"Unlock Pro (2.2.52)"
+],
+[
 "com.paget96.batteryguru",
 "Akkay-Dev",
 "Unlock Premium"
@@ -59656,6 +62636,31 @@
 ],
 [
 "com.pbs.video",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.pbs.video",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.pbs.video",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.pbs.video",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.pbs.video",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.pbs.video",
 "Semicoloncolonel",
 "Block analytics & tracking"
 ],
@@ -59768,6 +62773,31 @@
 "com.peacocktv.peacockandroid",
 "De-Vanced",
 "Hide ads"
+],
+[
+"com.peacocktv.peacockandroid",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.peacocktv.peacockandroid",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.peacocktv.peacockandroid",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.peacocktv.peacockandroid",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.peacocktv.peacockandroid",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.peacocktv.peacockandroid",
@@ -60057,6 +63087,16 @@
 [
 "com.pepperdeals",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -60108,6 +63148,11 @@
 "com.pepperdeals",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.pepperdeals",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.pepperdeals",
@@ -60293,6 +63338,11 @@
 "com.picsart.studio",
 "Wagg13Patch",
 "Bypass signature check"
+],
+[
+"com.picsart.studio",
+"Wagg13Patch",
+"Enable dark mode"
 ],
 [
 "com.picsart.studio",
@@ -60892,7 +63942,17 @@
 [
 "com.pinterest",
 "Wagg13Patch",
+"Block usage tracking"
+],
+[
+"com.pinterest",
+"Wagg13Patch",
 "Delete button in pin menu"
+],
+[
+"com.pinterest",
+"Wagg13Patch",
+"Remove promoted pins"
 ],
 [
 "com.pinterest",
@@ -61052,12 +64112,27 @@
 [
 "com.piyush.music",
 "SimpleDevPerson",
+"Fonti dei brani e Canvas"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Fonti dei testi"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
 "Gesti per la coda"
 ],
 [
 "com.piyush.music",
 "SimpleDevPerson",
 "Personalizzazione tema Glow"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Ricerca e streaming online"
 ],
 [
 "com.piyush.music",
@@ -61168,6 +64243,26 @@
 "com.pleco.chinesesystem",
 "Hxreborn",
 "Unlock add-ons"
+],
+[
+"com.plexapp.android",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.plexapp.android",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.plexapp.android",
+"Gittermaster",
+"Hide sponsored content"
+],
+[
+"com.plexapp.android",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.plexapp.android",
@@ -61432,6 +64527,16 @@
 [
 "com.preisjaeger",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -61483,6 +64588,11 @@
 "com.preisjaeger",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.preisjaeger",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.preisjaeger",
@@ -61762,6 +64872,11 @@
 [
 "com.qidian.Int.reader",
 "Solo",
+"Community themes"
+],
+[
+"com.qidian.Int.reader",
+"Solo",
 "Copy and translate"
 ],
 [
@@ -61803,6 +64918,11 @@
 "com.qidian.Int.reader",
 "Solo",
 "Hide popups"
+],
+[
+"com.qidian.Int.reader",
+"Solo",
+"Library backup"
 ],
 [
 "com.qidian.Int.reader",
@@ -62671,8 +65791,28 @@
 ],
 [
 "com.rawcam.app",
+"V4n1X",
+"Unlock Native Camera Pro"
+],
+[
+"com.rawcam.app",
 "Wagg13Patch",
 "Unlock Premium"
+],
+[
+"com.rblive.app",
+"Amfakh",
+"Disable P2P sharing"
+],
+[
+"com.rblive.app",
+"Amfakh",
+"Disable analytics"
+],
+[
+"com.rblive.app",
+"Amfakh",
+"Hide ads"
 ],
 [
 "com.realme.link",
@@ -62903,6 +66043,11 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Navigation bar editor"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Navigation label size"
 ],
 [
 "com.reddit.frontpage",
@@ -63158,6 +66303,76 @@
 "com.reddit.frontpage",
 "Mubelotix",
 "Reroute API calls"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Change app name"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Compact feed density"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Disable ad telemetry"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Disable auto-refresh and back-to-exit refresh"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Disable video autoplay"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Hide UI clutter"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Hide ads"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Hide navigation clutter"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Log exceptions"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Morphe settings"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Persistent anonymous browsing"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Quick anonymous toggle"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Restore r/all feed"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Sanitize share links"
 ],
 [
 "com.reddit.frontpage",
@@ -63693,6 +66908,26 @@
 "com.roidapp.photogrid",
 "FyfixCOM FYFIX",
 "Unlock Premium"
+],
+[
+"com.roku.web.trc",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.roku.web.trc",
+"Gittermaster",
+"Disable Pairip license check"
+],
+[
+"com.roku.web.trc",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.roku.web.trc",
+"Gittermaster",
+"Skip ads"
 ],
 [
 "com.roku.web.trc",
@@ -67165,6 +70400,21 @@
 "Enable Premium"
 ],
 [
+"com.snowcorp.stickerly.android",
+"Wagg13Patch",
+"Remove Ads"
+],
+[
+"com.snowcorp.stickerly.android",
+"Wagg13Patch",
+"Remove Sticker Watermark"
+],
+[
+"com.snowcorp.stickerly.android",
+"Wagg13Patch",
+"Unlock Plus"
+],
+[
 "com.snowfore.surfforecast.com",
 "Frednickler",
 "Unlock Premium"
@@ -67183,6 +70433,11 @@
 "com.soccer.score.star",
 "Legendsciber",
 "Soccer Star VIP Unlock"
+],
+[
+"com.socialnmobile.dictapps.notepad.color.note",
+"Wagg13Patch",
+"ColorNote Unlock Premium"
 ],
 [
 "com.sofascore.results",
@@ -67991,6 +71246,11 @@
 ],
 [
 "com.soundcloud.android",
+"Kondratjev",
+"Ignore device limit"
+],
+[
+"com.soundcloud.android",
 "Longthree1",
 "AMOLED dark theme"
 ],
@@ -68068,6 +71328,11 @@
 "com.spaceship.screen.textcopy",
 "MightyMich",
 "Unlock Premium Features"
+],
+[
+"com.sparkapps.autotransfer.ks",
+"Wagg13Patch",
+"Remove ads and unlock features"
 ],
 [
 "com.sparkine.widgets",
@@ -71590,6 +74855,21 @@
 "Unlock premium"
 ],
 [
+"com.tdm.manager",
+"Wagg13Patch",
+"Disable telemetry"
+],
+[
+"com.tdm.manager",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.tdm.manager",
+"Wagg13Patch",
+"Unlock Premium"
+],
+[
 "com.techkitlabs.movieparadise",
 "Hiosdra",
 "Movie Paradise - Force RevenueCat entitlement (experimental)"
@@ -73102,6 +76382,16 @@
 [
 "com.tippingcanoe.hukd",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -73153,6 +76443,11 @@
 "com.tippingcanoe.hukd",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.tippingcanoe.hukd",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.tippingcanoe.hukd",
@@ -73372,6 +76667,16 @@
 [
 "com.tippingcanoe.mydealz",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -73423,6 +76728,11 @@
 "com.tippingcanoe.mydealz",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.tippingcanoe.mydealz",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.tippingcanoe.mydealz",
@@ -73667,6 +76977,16 @@
 [
 "com.tippingcanoe.peppernl",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -73718,6 +77038,11 @@
 "com.tippingcanoe.peppernl",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.tippingcanoe.peppernl",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.tippingcanoe.peppernl",
@@ -73927,6 +77252,16 @@
 [
 "com.tippingcanoe.pepperpl",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -73978,6 +77313,11 @@
 "com.tippingcanoe.pepperpl",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.tippingcanoe.pepperpl",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.tippingcanoe.pepperpl",
@@ -74182,6 +77522,16 @@
 [
 "com.tippingcanoe.promodescuentos",
 "Hxreborn",
+"Exact times"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Filter deals"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -74233,6 +77583,11 @@
 "com.tippingcanoe.promodescuentos",
 "Hxreborn",
 "Show event icons"
+],
+[
+"com.tippingcanoe.promodescuentos",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "com.tippingcanoe.promodescuentos",
@@ -75526,6 +78881,51 @@
 ],
 [
 "com.tubitv",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Hide sign-in prompts"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Hide update prompts"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Highest quality"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Remove social sign-in"
+],
+[
+"com.tubitv",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.tubitv",
 "Semicoloncolonel",
 "Block analytics & tracking"
 ],
@@ -76340,6 +79740,16 @@
 "Hide Tuya AI Web Version"
 ],
 [
+"com.tvb.mytvsuper",
+"GhostKnow",
+"Disable ads"
+],
+[
+"com.tvb.mytvsuper.atv",
+"GhostKnow",
+"Disable ads"
+],
+[
 "com.twipemobile.dsmobile",
 "JohnInNL",
 "Disable tracking"
@@ -76487,7 +79897,17 @@
 [
 "com.twitter.android",
 "ErnestTrung",
+"Log requests"
+],
+[
+"com.twitter.android",
+"ErnestTrung",
 "Post filters"
+],
+[
+"com.twitter.android",
+"ErnestTrung",
+"Topic filters"
 ],
 [
 "com.twitter.android",
@@ -80717,6 +84137,11 @@
 [
 "com.w3schools.app.prod",
 "RyuuseiAkira W3Schools",
+"Code syntax theme"
+],
+[
+"com.w3schools.app.prod",
+"RyuuseiAkira W3Schools",
 "Copy code button"
 ],
 [
@@ -82176,6 +85601,21 @@
 ],
 [
 "com.waze",
+"Svenit",
+"Add microG-RE support for Waze"
+],
+[
+"com.waze",
+"Svenit",
+"Add original microG support for Waze"
+],
+[
+"com.waze",
+"Svenit",
+"Waze Mod"
+],
+[
+"com.waze",
 "VoltoxderEchte",
 "Allow Gearslip"
 ],
@@ -82213,6 +85653,36 @@
 "com.wbd.hbomax",
 "Android TV",
 "HBO Max - Remove Ad Periods (keep 5.1)"
+],
+[
+"com.wbd.hbomax",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.wbd.hbomax",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.wbd.hbomax",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.wbd.hbomax",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.wbd.hbomax",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.wbd.hbomax",
+"Gittermaster",
+"Video quality"
 ],
 [
 "com.wbd.hbomax",
@@ -82372,6 +85842,36 @@
 [
 "com.wbd.hbomax",
 "Semicoloncolonel TV",
+"Video quality"
+],
+[
+"com.wbd.stream",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.wbd.stream",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.wbd.stream",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.wbd.stream",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"com.wbd.stream",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.wbd.stream",
+"Gittermaster",
 "Video quality"
 ],
 [
@@ -83037,6 +86537,16 @@
 [
 "com.whatsapp",
 "MightyMich",
+"Black AMOLED theme (Experimental)"
+],
+[
+"com.whatsapp",
+"MightyMich",
+"Black AMOLED theme (resources)"
+],
+[
+"com.whatsapp",
+"MightyMich",
 "Bypass software expired / force update"
 ],
 [
@@ -83048,6 +86558,21 @@
 "com.whatsapp",
 "MightyMich",
 "Enable local backup (manifest)"
+],
+[
+"com.whatsapp",
+"MightyMich",
+"Enable scheduled messages (Experimental)"
+],
+[
+"com.whatsapp",
+"MightyMich",
+"Freeze last seen (Experimental)"
+],
+[
+"com.whatsapp",
+"MightyMich",
+"HD media (Experimental)"
 ],
 [
 "com.whatsapp",
@@ -83072,12 +86597,22 @@
 [
 "com.whatsapp",
 "MightyMich",
+"Raise linked devices limit (Experimental)"
+],
+[
+"com.whatsapp",
+"MightyMich",
 "Read receipts"
 ],
 [
 "com.whatsapp",
 "MightyMich",
 "Remove Meta AI"
+],
+[
+"com.whatsapp",
+"MightyMich",
+"Spoof shared location (Experimental)"
 ],
 [
 "com.whatsapp",
@@ -83442,6 +86977,31 @@
 [
 "com.wynauto.wyn",
 "ShindouAris",
+"WYN Share Alerts"
+],
+[
+"com.wynauto.wyn",
+"Svenit",
+"Add microG-RE support for WYN"
+],
+[
+"com.wynauto.wyn",
+"Svenit",
+"Add original microG support for WYN"
+],
+[
+"com.wynauto.wyn",
+"Svenit",
+"WYN Allow Mock GPS"
+],
+[
+"com.wynauto.wyn",
+"Svenit",
+"WYN No Ads"
+],
+[
+"com.wynauto.wyn",
+"Svenit",
 "WYN Share Alerts"
 ],
 [
@@ -84210,6 +87770,16 @@
 "Ski Safari \u2013 Unlock All Items"
 ],
 [
+"com.yoosee",
+"Wagg13Patch",
+"Yoosee Remove Ads"
+],
+[
+"com.yoosee",
+"Wagg13Patch",
+"Yoosee Remove Pop-ups"
+],
+[
 "com.youdao.hindict",
 "Hxreborn",
 "Unlock premium"
@@ -84218,6 +87788,11 @@
 "com.youneedabudget.ynab.app.market",
 "Ysosrsss",
 "Account suggestions and payee rules"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"App shortcuts"
 ],
 [
 "com.youneedabudget.ynab.app.market",
@@ -84273,6 +87848,11 @@
 "com.youneedabudget.ynab.app.market",
 "Ysosrsss",
 "Notification profiles"
+],
+[
+"com.youneedabudget.ynab.app.market",
+"Ysosrsss",
+"Original app crash fixes"
 ],
 [
 "com.youneedabudget.ynab.app.market",
@@ -86702,6 +90282,11 @@
 [
 "com.zing.zalo",
 "Anhtuan1402",
+"Custom Google Maps API key"
+],
+[
+"com.zing.zalo",
+"Anhtuan1402",
 "Disable update popups"
 ],
 [
@@ -87647,6 +91232,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Export chat history"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Fix video call volume"
 ],
 [
@@ -87712,6 +91302,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Lock chats"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Mark as read from notifications"
 ],
 [
@@ -87763,6 +91358,11 @@
 "com.zing.zalo",
 "Nezumi-2711",
 "Send photos in original quality"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"Share sheet pinned chats"
 ],
 [
 "com.zing.zalo",
@@ -87887,7 +91487,17 @@
 [
 "com.zing.zalo",
 "Segfawlt",
+"Block Official Accounts"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
 "Bypass native signature check"
+],
+[
+"com.zing.zalo",
+"Segfawlt",
+"Hide Me tab promo items"
 ],
 [
 "com.zing.zalo",
@@ -88580,6 +92190,711 @@
 "\u1ea8n zBusiness, zCloud v\u00e0 zStyle"
 ],
 [
+"com.zing.zalo",
+"k4z3x0r",
+"Adaptive launcher icon packs"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Allow non-friend message alerts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Auto save chat drafts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Auto-hide keyboard on scroll"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Biometric app lock"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Block Zalo tracking endpoints"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Block background trackers"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Block rating prompts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Boost call volume"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Bypass Drive Contacts permission"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Call network quality HUD"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Change Photos picker package"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Change app name"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat avatar comet"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat entity extractor"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat focus reader"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat media cache breakdown"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat screen glass"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Clean Global Search"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Clean text quick copy"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Compact sticker picker bar"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Configurable backup interval"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Configurable passcode relock delay"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Confirm before call"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Confirm before sending stickers"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Confirm send guard"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Confirm unfriend leave group"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Contact notes"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Conversation glass menu"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Custom alert & ringtone sounds"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Custom app font scale"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Custom chat & UI typeface"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Custom chat text color"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Custom chat wallpaper"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Custom disappearing TTL"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Declutter conversation list"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable Timeline precache and reload"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable Timeline video autoplay"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable animated sticker autoplay"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable auto-share profile updates"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable built-in DoH"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable chat effects"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable sponsored and offline ads"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Disable telemetry & Ad ID"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Drive backup via microG"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Dynamic chat & UI accent color"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"ELF64 native signature verifier fix"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Enable E2EE everywhere"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Enable group nicknames"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Enhance video calls"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Exact message timestamps"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Expand multi-select limit"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Expandable chat composer height"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Fast notifications"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Filter Official Accounts from inbox"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Floating Mini Chat heads"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Force high refresh rate"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Google Maps via microG"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Birthday hub"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Business inbox folder"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Discovery red dots"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Media inbox folder"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Stories bar"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Timeline ZVideo tab"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide Zalo update prompts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide call ended toast"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide chat list call button"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide chat tooltips"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide friend suggestions in Messages"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide preview in Recents"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide sticker suggestions"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide story views"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide video section in Timeline"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide zCloud prompts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hide zStyle and zBusiness"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"High contrast chat timestamps"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"High-quality voice messages"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Hold stories at end"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Inbox filter chips"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Inline message translator"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Instant delete effect"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Keep screen on in chat"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Local chat attachment keeper"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Local message reminders"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Lockscreen message preview shield"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Lossless full-resolution photo sender"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Markdown & rich text message toolbar"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Media info"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Message bookmarks"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Message shield"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Mini Chat bounds rotation guard"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Minimal top bar"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Mute promotional push alerts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Notification burst cooldown"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Notification history"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Notification rules"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"OLED night dimmer"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Offline chat exporter"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"On-device image OCR"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"One-tap Ghost Mode"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"One-tap photo, video & HLS saver"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Per-chat read-only composer lock"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Per-contact sounds"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Phishing and punycode link guard"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Preserve access to expired media"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"PrismGlass AGSL navigation dock"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Pure-Java call recorder"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Quick jump pinned messages"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Quick mark-read notification action"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Quick rename in chat header"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Reaction controls"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Rearrange bottom navigation tabs"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Remove Timeline sponsored cards"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Remove ZVideo feed ads"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Remove inline inbox ads"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Restore Dev Tools menu"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Restore Google Drive backup"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Restore profile music"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Restore video call audio volume"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Route chat links to external browser"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Save sticker/GIF"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Search recent contacts grid"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Selectable partial text copy"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Share hidden sticker packs"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Side-by-side app clone"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Silence group @All mentions"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Smart auto-reply"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Stealth online presence viewer"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Strip photo EXIF"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Suppress delivered status receipts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Suppress live typing indicator"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Suppress read status receipts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"True-black OLED theme"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Uncapped quick-reply templates"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Uncompressed HD video uploads"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Unlimited cloud backup media age"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Unlock My Cloud hide and pinning"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Unlock chat labels"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Voice note tools"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Wall comment Google Photos picker"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Zalo X0R diagnostic log"
+],
+[
 "com.zombodroid.MemeGenerator",
 "Hoodles",
 "Enable Pro"
@@ -88906,6 +93221,26 @@
 ],
 [
 "com.zumobi.msnbc",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"com.zumobi.msnbc",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"com.zumobi.msnbc",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"com.zumobi.msnbc",
+"Gittermaster",
+"Skip ads"
+],
+[
+"com.zumobi.msnbc",
 "Semicoloncolonel",
 "Block analytics & tracking"
 ],
@@ -89083,6 +93418,16 @@
 "customstickermaker.whatsappstickers.personalstickersforwhatsapp",
 "0xBaselessProjects",
 "Remove Advertisements"
+],
+[
+"customstickermaker.whatsappstickers.personalstickersforwhatsapp",
+"Wagg13Patch",
+"StickerMaker Remove Ads"
+],
+[
+"customstickermaker.whatsappstickers.personalstickersforwhatsapp",
+"Wagg13Patch",
+"StickerMaker Unlock Pro"
 ],
 [
 "cz.ackee.ventusky",
@@ -89725,6 +94070,11 @@
 "Unison bridge"
 ],
 [
+"deezer.android.app",
+"Sqzass",
+"Enable full streaming"
+],
+[
 "defense.roguelike.cell.shoot.survivor",
 "Totto357",
 "Bypass Force Update"
@@ -90180,6 +94530,16 @@
 "Hide sponsored content"
 ],
 [
+"en.hyperosdownloader",
+"Wagg13Patch",
+"Skip onboarding"
+],
+[
+"en.hyperosdownloader",
+"Wagg13Patch",
+"Unlock Premium"
+],
+[
 "eu.darken.sdmse",
 "FyfixCOM FYFIX",
 "Unlock Pro"
@@ -90542,6 +94902,11 @@
 [
 "fr.doctolib.www",
 "Smtgpm",
+"Allow Doctolib assistant"
+],
+[
+"fr.doctolib.www",
+"Smtgpm",
 "Availability service"
 ],
 [
@@ -90593,6 +94958,16 @@
 "fr.leboncoin",
 "Yann-Soliman",
 "Leboncoin : supprimer les publicit\u00e9s"
+],
+[
+"fr.meteo",
+"PionicLithium",
+"Fix M\u00e9t\u00e9o-France CCT destination initialization"
+],
+[
+"fr.meteo",
+"PionicLithium",
+"Fix M\u00e9t\u00e9o-France Firebase startup"
 ],
 [
 "fr.meteo",
@@ -91108,6 +95483,21 @@
 "hidratenow.com.hidrate.hidrateandroid",
 "Kirby1997",
 "Disable payment check"
+],
+[
+"hu.spar.mobile",
+"TabbyEgg",
+"Auto activate MySPAR coupons"
+],
+[
+"hu.spar.mobile",
+"TabbyEgg",
+"MySPAR AMOLED dark mode"
+],
+[
+"hu.spar.mobile",
+"TabbyEgg",
+"MySPAR telemetry controls"
 ],
 [
 "id.anon.android",
@@ -91795,6 +96185,16 @@
 "Unlock premium"
 ],
 [
+"io.onelightapps.inpreview",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"io.onelightapps.inpreview",
+"Wagg13Patch",
+"Unlock Premium"
+],
+[
 "io.raindrop.raindropio",
 "Hxreborn",
 "Accent color"
@@ -92077,6 +96477,36 @@
 [
 "ir.ilmili.telegraph",
 "Wagg13Patch",
+"Anti-delete messages"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Block Graph servers"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Bypass channel restrictions"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Download speed boost"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Ghost mode"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Hide typing indicator"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
 "Keep timed media"
 ],
 [
@@ -92113,6 +96543,16 @@
 "ir.ilmili.telegraph",
 "Wagg13Patch",
 "Unlock Telegraph Premium"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Use normal paste"
+],
+[
+"ir.ilmili.telegraph",
+"Wagg13Patch",
+"Voice to music"
 ],
 [
 "ir.nasim",
@@ -96845,6 +101285,11 @@
 "Subreddit filter options"
 ],
 [
+"omegle.tv",
+"Wagg13Patch",
+"Disable telemetry"
+],
+[
 "one.cricket.app",
 "Heval",
 "Disable ads"
@@ -97223,6 +101668,56 @@
 "org.leetzone.android.yatsewidgetfree",
 "Shuhaibnc",
 "Unlock Yatse Pro"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Fix file and folder picker"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Keep screen on during transfers"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Notify on received files"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Overwrite files with same name"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Patches menu in Settings"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Receive with screen off"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Share over hotspot"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Share text and clipboard"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Show all network addresses"
+],
+[
+"org.localsend.localsend_app",
+"Hxreborn",
+"Show full IP addresses"
 ],
 [
 "org.malwarebytes.antimalware",
@@ -98452,6 +102947,16 @@
 [
 "org.telegram.messenger",
 "Rahul9999xda",
+"Morphe background automation connection"
+],
+[
+"org.telegram.messenger",
+"Rahul9999xda",
+"Prefer in-app login codes"
+],
+[
+"org.telegram.messenger",
+"Rahul9999xda",
 "Remove ads"
 ],
 [
@@ -98467,6 +102972,11 @@
 [
 "org.telegram.messenger",
 "Rahul9999xda",
+"Use registered Telegram API credentials"
+],
+[
+"org.telegram.messenger",
+"Rahul9999xda",
 "Voice to music"
 ],
 [
@@ -98478,6 +102988,86 @@
 "org.telegram.messenger",
 "Stylus",
 "Force system font (Telegram)"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Anti-delete messages"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Anti-disappearing media"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Anti-screenshot notification"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Bypass channel restrictions"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Bypass content restrictions"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Bypass integrity check"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Disable auto-update"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Disable channel switching"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Disable telemetry and analytics"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Download speed boost"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Hide Stories read status"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Hide typing indicator"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Morphe Settings"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Remove ads"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Unlock Premium"
+],
+[
+"org.telegram.messenger",
+"Umo84",
+"Voice to music"
 ],
 [
 "org.telegram.messenger",
@@ -99162,6 +103752,16 @@
 [
 "org.telegram.messenger.web",
 "Rahul9999xda",
+"Morphe background automation connection"
+],
+[
+"org.telegram.messenger.web",
+"Rahul9999xda",
+"Prefer in-app login codes"
+],
+[
+"org.telegram.messenger.web",
+"Rahul9999xda",
 "Remove ads"
 ],
 [
@@ -99173,6 +103773,11 @@
 "org.telegram.messenger.web",
 "Rahul9999xda",
 "Use normal paste for Rich HTML clipboard content"
+],
+[
+"org.telegram.messenger.web",
+"Rahul9999xda",
+"Use registered Telegram API credentials"
 ],
 [
 "org.telegram.messenger.web",
@@ -99193,6 +103798,86 @@
 "org.telegram.messenger.web",
 "Sudeepcapri",
 "Anti-disappearing media"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Anti-delete messages"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Anti-disappearing media"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Anti-screenshot notification"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Bypass channel restrictions"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Bypass content restrictions"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Bypass integrity check"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Disable auto-update"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Disable channel switching"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Disable telemetry and analytics"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Download speed boost"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Hide Stories read status"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Hide typing indicator"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Morphe Settings"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Remove ads"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Unlock Premium"
+],
+[
+"org.telegram.messenger.web",
+"Umo84",
+"Voice to music"
 ],
 [
 "org.telegram.messenger.web",
@@ -100211,6 +104896,81 @@
 ],
 [
 "org.telegram.plus",
+"Umo84",
+"Anti-delete messages"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Anti-disappearing media"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Anti-screenshot notification"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Bypass channel restrictions"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Bypass content restrictions"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Bypass integrity check"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Disable auto-update"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Disable channel switching"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Disable telemetry and analytics"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Download speed boost"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Hide Stories read status"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Hide typing indicator"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Remove ads"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Unlock Premium"
+],
+[
+"org.telegram.plus",
+"Umo84",
+"Voice to music"
+],
+[
+"org.telegram.plus",
 "newuser7171",
 "Anti-delete messages"
 ],
@@ -100678,6 +105438,16 @@
 "photo.editor.polarr",
 "MightyMich",
 "Unlock Premium (Experimental)"
+],
+[
+"photoeditor.cutout.backgrounderaser",
+"Wagg13Patch",
+"Remove BG Remove Ads"
+],
+[
+"photoeditor.cutout.backgrounderaser",
+"Wagg13Patch",
+"Remove BG Unlock Premium"
 ],
 [
 "pl.edu.vulcan.hebe.ce",
@@ -102515,6 +107285,26 @@
 "Unlock Premium Features"
 ],
 [
+"ru.zdevs.zarchiver",
+"Wagg13Patch",
+"AMOLED theme Extended"
+],
+[
+"ru.zdevs.zarchiver",
+"Wagg13Patch",
+"Disable app backup"
+],
+[
+"ru.zdevs.zarchiver",
+"Wagg13Patch",
+"Unlock archive thumbnails"
+],
+[
+"ru.zdevs.zarchiver",
+"Wagg13Patch",
+"Unlock themes"
+],
+[
 "ru.zen.android",
 "Gomelbelarus Zen",
 "AntiSplash"
@@ -102747,6 +107537,16 @@
 [
 "se.pepperdeals",
 "Hxreborn",
+"Exact times"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Filter deals"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
 "Floating navigation bar"
 ],
 [
@@ -102798,6 +107598,11 @@
 "se.pepperdeals",
 "Hxreborn",
 "Show event icons"
+],
+[
+"se.pepperdeals",
+"Hxreborn",
+"Show price with shipping"
 ],
 [
 "se.pepperdeals",
@@ -103068,6 +107873,41 @@
 "tv.pluto.android",
 "Android TV",
 "Skip ads (v17)"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Block analytics & tracking"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Disable auto-updates"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Hide device identifiers"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Hide rating prompt"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Mask live ad breaks"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Skip ads"
+],
+[
+"tv.pluto.android",
+"Gittermaster",
+"Skip launch video"
 ],
 [
 "tv.pluto.android",
@@ -103853,6 +108693,11 @@
 "tv.twitch.android.app",
 "Overhypedcat",
 "Highest quality"
+],
+[
+"tv.twitch.android.app",
+"Overhypedcat",
+"Interface"
 ],
 [
 "tv.twitch.android.app",
@@ -104653,6 +109498,36 @@
 "video.downloader.videodownloader",
 "FTL",
 "Use Your Own Host File For Stronger AdBlock"
+],
+[
+"video.downloader.videodownloader",
+"Wagg13Patch",
+"Video Downloader Disable downloader from download menu"
+],
+[
+"video.downloader.videodownloader",
+"Wagg13Patch",
+"Video Downloader Popup blocker"
+],
+[
+"video.downloader.videodownloader",
+"Wagg13Patch",
+"Video Downloader Remove Ads"
+],
+[
+"video.downloader.videodownloader",
+"Wagg13Patch",
+"Video Downloader Remove from default browser list"
+],
+[
+"video.downloader.videodownloader",
+"Wagg13Patch",
+"Video Downloader Skip splash screen"
+],
+[
+"video.downloader.videodownloader",
+"Wagg13Patch",
+"Video Downloader Unlock Premium"
 ],
 [
 "video.downloader.videodownloader.tube",
