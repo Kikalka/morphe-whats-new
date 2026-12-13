@@ -4491,6 +4491,26 @@
 ],
 [
 "__universal__",
+"Umo84",
+"Fix Firebase after re-signing"
+],
+[
+"__universal__",
+"Umo84",
+"Provide Original app certificate"
+],
+[
+"__universal__",
+"Umo84",
+"Spoof app signature"
+],
+[
+"__universal__",
+"Umo84",
+"Spoof install source"
+],
+[
+"__universal__",
 "Universal Custom",
 "Bypass automatic time and time zone check"
 ],
@@ -4508,6 +4528,16 @@
 "__universal__",
 "Universal Custom",
 "Hide mock location"
+],
+[
+"__universal__",
+"Wagg13Patch",
+"Bypass screenshot restrictions"
+],
+[
+"__universal__",
+"Wagg13Patch",
+"MicroG integration"
 ],
 [
 "__universal__",
@@ -7422,6 +7452,11 @@
 [
 "com.Slack",
 "3kh0",
+"Huddle noise suppression"
+],
+[
+"com.Slack",
+"3kh0",
 "Last seen"
 ],
 [
@@ -8851,6 +8886,11 @@
 ],
 [
 "com.amazon.amazonvideo.livingroom",
+"Android TV",
+"Prime Video live commercial-break slate"
+],
+[
+"com.amazon.amazonvideo.livingroom",
 "Gittermaster",
 "Force highest quality"
 ],
@@ -9940,6 +9980,26 @@
 "Enable non-HyperOS ROM support"
 ],
 [
+"com.androxus.batterymeter",
+"Rimixyz",
+"Disable PairIP license check"
+],
+[
+"com.androxus.batterymeter",
+"Rimixyz",
+"Unlock premium"
+],
+[
+"com.androxus.touchthenotch",
+"Rimixyz",
+"Disable PairIP license check"
+],
+[
+"com.androxus.touchthenotch",
+"Rimixyz",
+"Unlock Pro"
+],
+[
 "com.anetcapture.mock",
 "Toidicakhia",
 "Unlock VIP"
@@ -10802,6 +10862,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Fix playlist header metadata"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Fix search history download icon flicker"
 ],
 [
@@ -10842,7 +10907,17 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Lyrics frame rate limit"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Material You accent"
+],
+[
+"com.apple.android.music",
+"Nich87",
+"Mini-player previous button"
 ],
 [
 "com.apple.android.music",
@@ -12128,6 +12203,216 @@
 "com.bah.r1smobile",
 "Semicoloncolonel Mobile",
 "Spoof carrier"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Fix Signature Compatibility"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide AI Tab"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Home Event Entry"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Home Feed"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Home Search Hot Words"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Home Yellow Banner"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Message Center Banner"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Banner"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Campaigns"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Car"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Car Logos"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Contribution"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Customer Service"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Daily Rewards"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Finance"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Footprint"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Level"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Promotional Badges"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Promotions"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Sign-in"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Sports"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Mine Voice Recommendations"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Nearby Corner Badges"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Nearby Floating Ad"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search AI Tab"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search Corner Badges"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search Detail AI Tab"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search Detail Taxi Promotions"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search Detail Toolbar Buttons"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search Trending Rank"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Search Voice Bar"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Splash Ads"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Corner Badges"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Feed"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Floating Ad"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Hot Pickup Label"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi My Promotions"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Notice Banner"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Promotion Popup"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi Security Center Icon"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Taxi VIP Avatar Frame"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Version Update Dialog"
 ],
 [
 "com.bambuna.podcastaddict",
@@ -16241,6 +16526,11 @@
 ],
 [
 "com.chess",
+"Prathxm",
+"Unlock chat emojis"
+],
+[
+"com.chess",
 "Quwi26",
 "AMOLED black"
 ],
@@ -17688,6 +17978,41 @@
 "com.crazygames.crazygamesapp",
 "byehi98",
 "Remove ads and unlock ad rewards"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Allow single-earbud controls"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Bypass Sound Personalization sign-in"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Disable sign-in prompt"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Disable telemetry and analytics"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Disable update dialogs"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Enable app data backup"
+],
+[
+"com.creative.apps.creative",
+"Adrianoowo",
+"Force enable ANC controls"
 ],
 [
 "com.creditkarma.mobile",
@@ -25412,6 +25737,11 @@
 [
 "com.duolingo",
 "Hxreborn",
+"Prevent screenshot detection"
+],
+[
+"com.duolingo",
+"Hxreborn",
 "Unlimited RampUp time"
 ],
 [
@@ -25533,6 +25863,11 @@
 "com.duplila.screenshare",
 "Heval",
 "Enable Premium"
+],
+[
+"com.dv.adm",
+"Ayanrajpoot10",
+"Unlock Pro"
 ],
 [
 "com.dv.adm",
@@ -30665,6 +31000,421 @@
 "Liquid glass tab bar"
 ],
 [
+"com.facebook.orca",
+"k4z3x0r",
+"Accidental call confirmation prompt"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Anti-expiry version code guard"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Auto-archive played voice notes"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Auto-collapse bottom bar on scroll"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Biometric & PIN app lock"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Block Meta AI thread initiation"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Block Meta Audience Network SDK"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Block Meta client analytics telemetry"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Blur behind menus (Android 12+)"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Bypass forced passkey login nag"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Clean tracking URLs"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Clear unread tab badge counters"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Clone package authority & IPC shim"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Coexist beside official Meta suite"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Custom home header"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Declutter Friend Request prompts"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Declutter People You May Know cards"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Declutter Search suggestion rows"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Direct Story media saver"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Direct external Gallery picker bridge"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Disable disappearing messages swipe-up"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Enable chat heads & split screen"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Expanded full-height peek preview"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Extended character limit for Notes"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Fix videos that won't send (xHE-AAC)"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Fluid horizontal chat slide transitions"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Ghost read-receipt shield"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide AI unread summaries"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide Create story tile"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide Facebook buttons & shortcuts"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide Instants + button"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide chosen chats from list"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide growth & notes upsell prompts"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide stories and notes tray"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Hide strangers in Search"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Icon-only bottom navigation bar"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Incognito Story viewer mode"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Invisible online presence mode"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Keep taps in chat preview"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Launch chat URLs in external browser"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Local consent-based call audio recorder"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Long-press peek thread preview"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Lossless original-quality photo uploader"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Lossless zero-reencode video passthrough"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Mark as read button in chat"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Mark chats read locally when opened"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Markdown bold & italic chat composer"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Material You dynamic theme"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger 120Hz display refresh lock"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger True Black OLED Surface"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger X0R Aurora Settings Hub"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger side-by-side clone package"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Mini Chat rotation & detach guard"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Multi-select batch message unsend"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Native Android system emoji renderer"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Native floating tab bar"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"On-device local read-state sync"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Open settings from logo & menu"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Pin inbox search bar permanently"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Pin more chats locally"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Preserve classic floating chat heads"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Purge Meta AI surfaces & KillSwitches"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Re-signed Meta trust & family link bridge"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Recalled message vault (keep all unsent messages)"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Repair chat-head inline video playback"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Secure chat & hide in Recents"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"See-through floating tab bar"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Show 40-character recovery code"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Silent delivery receipt blocker"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Stealth typing status blocker"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Stop MQTT telemetry"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Stop Meta PhoneID sync"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Strip AI sticker creation tools"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Strip Messenger inbox sponsor units"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Strip Stories bottom navigation tab"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Strip in-thread sponsor promos"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Strip inbox promo banners"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Strip photo GPS & EXIF before send"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Swipe between bottom tabs"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Translucent blurred chat bars"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Typing indicator in chat list"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Use system or custom font"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Voice message quick-save button"
+],
+[
 "com.fantalab.app",
 "FantaLab",
 "Block promotional popups"
@@ -31693,6 +32443,21 @@
 "com.foxdebug.acode",
 "ZevroGD",
 "Make Paste a default quick-tool"
+],
+[
+"com.foxit.mobile.pdf.lite",
+"HaiGH-Space",
+"Bypass Security Warning"
+],
+[
+"com.foxit.mobile.pdf.lite",
+"HaiGH-Space",
+"Fix AppComponentFactory"
+],
+[
+"com.foxit.mobile.pdf.lite",
+"HaiGH-Space",
+"Unlock Foxit PDF Editor+"
 ],
 [
 "com.foxnews.android",
@@ -32742,6 +33507,16 @@
 [
 "com.github.android",
 "Amfakh",
+"Open issue forms in the app"
+],
+[
+"com.github.android",
+"Amfakh",
+"Open pull request from review links"
+],
+[
+"com.github.android",
+"Amfakh",
 "Override tab width"
 ],
 [
@@ -33288,6 +34063,11 @@
 "com.google.android.GoogleCamera",
 "Kekimurus",
 "Video Boost startup state"
+],
+[
+"com.google.android.GoogleCamera",
+"Leoo0x1",
+"Open photos in your gallery"
 ],
 [
 "com.google.android.GoogleCamera",
@@ -34002,7 +34782,37 @@
 [
 "com.google.android.apps.maps",
 "Darkfakinaway69",
+"Android 10 support"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
 "Assistant button"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"BYD GPS stability"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"BYD navigation voice volume"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"Display size"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"Live card: Now playing"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"MicroG-RE support"
 ],
 [
 "com.google.android.apps.maps",
@@ -35486,6 +36296,21 @@
 ],
 [
 "com.google.android.apps.maps",
+"Thititongumpun",
+"Density override"
+],
+[
+"com.google.android.apps.maps",
+"Thititongumpun",
+"Google Maps for MicroG-RE"
+],
+[
+"com.google.android.apps.maps",
+"Thititongumpun",
+"Navigation info to C5 App"
+],
+[
+"com.google.android.apps.maps",
 "k4z3x0r",
 "1-Tap Emergency SOS GPS Location Card"
 ],
@@ -35493,6 +36318,21 @@
 "com.google.android.apps.maps",
 "k4z3x0r",
 "120Hz Refresh Rate Lock & Keep Screen Awake"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"AMOLED Black, Light Map & Mono Power-Saving Filter"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"Ad, Ask Maps & Sign-In Prompt Declutter + Debug Export"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"Any Android Auto / Open Car Host & EV Telemetry"
 ],
 [
 "com.google.android.apps.maps",
@@ -35507,12 +36347,27 @@
 [
 "com.google.android.apps.maps",
 "k4z3x0r",
+"Blue Pin Precision Center Reticle"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
 "Cockpit Night-Vision, Auto Dimmer & OLED Comfort Veil"
 ],
 [
 "com.google.android.apps.maps",
 "k4z3x0r",
+"Crisp Rectangular Card Corners"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
 "Custom Map UI Font Scale & DPI Density Tuner"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"Deep Outbound Telemetry & Analytics Blocker"
 ],
 [
 "com.google.android.apps.maps",
@@ -35533,6 +36388,11 @@
 "com.google.android.apps.maps",
 "k4z3x0r",
 "GNSS Satellite Skyplot Radar, Anti-Spoof & Tunnel Dead-Reckoning"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"Hardware GPS-Only / Network Location Switcher"
 ],
 [
 "com.google.android.apps.maps",
@@ -35592,6 +36452,11 @@
 [
 "com.google.android.apps.maps",
 "k4z3x0r",
+"Multi-Touch Navigation Zoom Controls (+/-)"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
 "Mute Map Touch & Navigation UI Haptics"
 ],
 [
@@ -35603,6 +36468,11 @@
 "com.google.android.apps.maps",
 "k4z3x0r",
 "Offline GPX Trip Recorder & Waypoint Importer"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"Offline Map Cache Expiry Guard"
 ],
 [
 "com.google.android.apps.maps",
@@ -35637,6 +36507,11 @@
 [
 "com.google.android.apps.maps",
 "k4z3x0r",
+"Third-Party Speed & Camera Alert Receiver"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
 "Tracking-Free Clean Share, Link Expander & External Maps"
 ],
 [
@@ -35658,6 +36533,11 @@
 "com.google.android.apps.maps",
 "k4z3x0r",
 "Virtual GPS Mask & Location Privacy Jitter Shield"
+],
+[
+"com.google.android.apps.maps",
+"k4z3x0r",
+"Waze-Format Live Alerts & Flock Camera Detour"
 ],
 [
 "com.google.android.apps.maps",
@@ -35920,6 +36800,11 @@
 "Icon pack"
 ],
 [
+"com.google.android.apps.nexuslauncher",
+"Wagg13Patch",
+"ROM compatibility layer"
+],
+[
 "com.google.android.apps.photos",
 "Akash Sriram",
 "AMOLED dark theme"
@@ -35978,6 +36863,11 @@
 "com.google.android.apps.photos",
 "Akash Sriram",
 "Enable Photos Library Toolkit"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"External storage & USB media scanner"
 ],
 [
 "com.google.android.apps.photos",
@@ -36047,7 +36937,17 @@
 [
 "com.google.android.apps.photos",
 "Akash Sriram",
+"Remove telemetry & analytics"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
 "Restore Made for You & creation downloads"
+],
+[
+"com.google.android.apps.photos",
+"Akash Sriram",
+"Share privacy & EXIF scrubber"
 ],
 [
 "com.google.android.apps.photos",
@@ -36537,6 +37437,11 @@
 [
 "com.google.android.apps.photos",
 "k4z3x0r",
+"Custom Photos timeline folder filter"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
 "Custom app name"
 ],
 [
@@ -36692,7 +37597,17 @@
 [
 "com.google.android.apps.photos",
 "k4z3x0r",
+"Photos Play Store update shield"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
 "Photos X0R settings hub"
+],
+[
+"com.google.android.apps.photos",
+"k4z3x0r",
+"Photos zero-telemetry privacy shield"
 ],
 [
 "com.google.android.apps.photos",
@@ -36928,6 +37843,11 @@
 "com.google.android.apps.youtube.music",
 "Darkfakinaway69",
 "Assistant autoplay"
+],
+[
+"com.google.android.apps.youtube.music",
+"Darkfakinaway69",
+"Live card: Now playing support"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -38083,6 +39003,11 @@
 "com.google.android.googlequicksearchbox",
 "Ryuya0124 Gemini",
 "Conversation update warning compatibility"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Enable assistant overlay"
 ],
 [
 "com.google.android.googlequicksearchbox",
@@ -40086,6 +41011,236 @@
 ],
 [
 "com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"AI Writing Tools"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Add Gboard Signature Bypass"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Advanced Voice Typing"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Backup & Restore"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Clipboard Custom Character Limit"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Clipboard Enhancements"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Close Proactive Suggestions"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Custom Symbols"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Custom Theme"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Developer options"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Dictionaries & Predictions"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Emoji Kitchen Browse"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Emojis, stickers & GIFs Tab Order"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Enable Inline Autofill Suggestions"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Enable OCR / Scan Text"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Enable accessibility layout"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Enable cursor trackpad mode"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Enable split keyboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"English QWERTY Up-Flick Uppercase"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"FTP Server"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Floating Web Search"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Frosted Glass"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"G Logo on Spacebar"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Grammar Checker"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Hide Long-Press Accents"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Incognito Mode Toggle"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Inline Suggestions"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Key Shape Selection"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Keypress Vibration Intensity Control"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Latin Globe Key Ignore Interval"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Long-Press Editing Shortcuts"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Package Rename"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Rounded Keyboard Panel"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Second Toolbar Row"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Settings Homepage Override"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Shift + Backspace Forward Delete"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Simple Calculator"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Snippets & Scripts"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Swipe Down to Dismiss Keyboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Toolbar Editing Buttons"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Top Toolbar Item Count"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Use Bluetooth Microphone"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Web Clipboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Zhuyin Bottom Row Key Sizes"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Zhuyin Quick Traditional/Simplified Toggle"
+],
+[
+"com.google.android.inputmethod.latin",
+"Penguin Gboard",
+"Zhuyin Slide Input"
+],
+[
+"com.google.android.inputmethod.latin",
 "Pixel Board",
 "AI Writing Tools"
 ],
@@ -40867,6 +42022,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Custom Settings"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Custom Symbols"
 ],
 [
@@ -40902,7 +42062,22 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Disable GIFs & Stickers"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Disable Play Services"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Edge-to-Edge Keyboard Padding"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Emoji Frequent Enhancements"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -40913,6 +42088,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Emoji Kitchen Browse"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Emoji Search Fallback"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -41042,6 +42222,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Inline Suggestions Override Layer"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Install a Copy"
 ],
 [
@@ -41092,6 +42277,16 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Material 3 Expressive Look"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Mic During Call"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "MultiGlide"
 ],
 [
@@ -41133,6 +42328,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Quick Insert"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Rambler AI Write & Saved Prompts"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -41227,6 +42427,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Restart Indicator Counter & Teal Highlight Dots"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Rounded Keyboard Panel"
 ],
 [
@@ -41238,6 +42443,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Second Toolbar Row"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Selection Caps Cycling"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -41328,6 +42538,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Swipeable Custom Top Row"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Text Shortcut Quick-Add Return to App"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -41438,6 +42653,11 @@
 "com.google.android.projection.gearhead",
 "ccloud-admin",
 "Allow apps from any installer"
+],
+[
+"com.google.android.tts",
+"Thititongumpun",
+"Google TTS for MicroG-RE"
 ],
 [
 "com.google.android.vr.home",
@@ -41858,6 +43078,11 @@
 "com.google.android.youtube",
 "iAmGodKiller",
 "Tablet landscape watch layout"
+],
+[
+"com.google.android.youtube",
+"iAmGodKiller",
+"Tablet video action bar layout"
 ],
 [
 "com.google.android.youtube",
@@ -48942,6 +50167,11 @@
 [
 "com.instagram.barcelona",
 "HushThreads",
+"Hide notification prompts"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
 "Hide post buttons"
 ],
 [
@@ -50783,6 +52013,11 @@
 "com.kick.mobile",
 "JordanWoodson",
 "Fill screen"
+],
+[
+"com.kick.mobile",
+"JordanWoodson",
+"Fix Back on Home"
 ],
 [
 "com.kick.mobile",
@@ -55587,6 +56822,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Account data export"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Avoid duplicate camera capture"
 ],
 [
@@ -55608,6 +56848,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Bypass SSL pinning"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Bypass reCAPTCHA gates"
 ],
 [
 "com.locket.Locket",
@@ -55662,6 +56907,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Disable haptic feedback"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Enable unsend message"
 ],
 [
@@ -55707,6 +56957,21 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Hide Locket in recents"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Hide UI clutter & prompts"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"High refresh rate (120Hz)"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Keep Gold badge toggle state local"
 ],
 [
@@ -55737,12 +57002,22 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Longer video recording"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Microphone toggle"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
 "Mirror front camera"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Monthly Rewind 24/7"
 ],
 [
 "com.locket.Locket",
@@ -55807,7 +57082,17 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Streak & nudge silencer"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Unlimited captions"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Unlock Groups, Rollcall & Birthday"
 ],
 [
 "com.locket.Locket",
@@ -55983,6 +57268,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Boomerang & Photo-to-Video Reel Studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Bypass Play Integrity & SSL Pinning"
 ],
 [
 "com.locket.Locket",
@@ -56347,6 +57637,11 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Keep Deleted Lockets, Unsent Chat & Screenshot"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Keep seasonal & holiday captions"
 ],
 [
@@ -56412,12 +57707,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Play Store update shield"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Wrapped & activity analytics"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
 "Locket X0R Core & Aurora Hub"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket custom app name"
 ],
 [
 "com.locket.Locket",
@@ -56703,6 +58008,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Unlock Groups chat, creation & Rollcall"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Unlock Locket Gold & Anytime Unsend"
 ],
 [
 "com.locket.Locket",
@@ -58450,6 +59760,26 @@
 "Import from Xiaomi Cloud"
 ],
 [
+"com.miui.notes",
+"Wagg13Patch",
+"Install alongside original (com.miui.notes.morphe)"
+],
+[
+"com.miui.notes",
+"Wagg13Patch",
+"Non-MIUI support"
+],
+[
+"com.miui.notes",
+"Wagg13Patch",
+"Xiaomi account login"
+],
+[
+"com.miui.notes",
+"Wagg13Patch",
+"Xiaomi cloud sync"
+],
+[
 "com.miui.player",
 "Sjshb57",
 "Block Membership Web Pages"
@@ -60132,6 +61462,16 @@
 [
 "com.nekki.shadowfight",
 "byehi98",
+"Force Enchant Button"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Free Enchanting (Shadow Orbs)"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
 "Remove Ads"
 ],
 [
@@ -60168,6 +61508,11 @@
 "com.nekki.shadowfight",
 "byehi98",
 "Unlimited Gems"
+],
+[
+"com.nekki.shadowfight",
+"byehi98",
+"Unlimited Shadow Orbs (Display)"
 ],
 [
 "com.nekki.shadowfight",
@@ -60762,7 +62107,17 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"1-Tap Child Player Touch Lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "120Hz Refresh Lock, Thermal Governor & Browse Font"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"120Hz Refresh Rate Lock"
 ],
 [
 "com.netflix.mediaclient",
@@ -60772,12 +62127,32 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"382 Hidden Genre Codes & IMDb/TMDB"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "AV1, HDR10 & Dolby Vision Codec Unlocker"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"AV1, HDR10 & Dolby Vision Unlocker"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Ad-Free Video & Ad Break Skipper"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Ad-Free Video, Pause Ads & UMA Upsell Blocker"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Always-On Picture-in-Picture (PiP)"
 ],
 [
 "com.netflix.mediaclient",
@@ -60792,7 +62167,22 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Artwork Cache Cleaner & Error 12001 Fix"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Audio volume boost (Loudness Enhancer)"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Aurora X0R v5.1 Settings Hub"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Auto-Select Default Profile"
 ],
 [
 "com.netflix.mediaclient",
@@ -60822,12 +62212,27 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Background Audio Playback"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Background Playback, Always-PiP & Split-Screen"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Biometric & PIN app lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Block Promotional Push Alerts"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Block UMA Promo & Upsell Popups"
 ],
 [
 "com.netflix.mediaclient",
@@ -60847,6 +62252,11 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Bypass Forced Version Updates"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Bypass forced update"
 ],
 [
@@ -60862,6 +62272,16 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Cinema Loudness Boost & 5-Band EQ"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Cinema Night Filter & Dark-Scene Lift"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Cinema night filter, Extra-Dim & OLED Blackout"
 ],
 [
@@ -60873,6 +62293,36 @@
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Control trailer & next-episode autoplay"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom Browse Typography Scale"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom Double-Tap Seek Duration"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom Player Controls Timeout"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom Player Orientation Lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom Press-and-Hold Speed"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Custom Subtitle Studio & Dual Subs"
 ],
 [
 "com.netflix.mediaclient",
@@ -60917,12 +62367,22 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Declutter Home Feed & Anti-Spoiler Blur"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Declutter Home feed rows"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Default Audio/Sub Language & Unlock Catalog Regions"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Default Fill-Screen Video Zoom"
 ],
 [
 "com.netflix.mediaclient",
@@ -60937,7 +62397,17 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Disable Haptic & Vibration Feedback"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Disable Play Store auto-updates"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Disable Player Pause Timeout"
 ],
 [
 "com.netflix.mediaclient",
@@ -60947,12 +62417,27 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Disable Smart Downloads"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Disable Smart Downloads & Downloads For You"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Disable Trailer & Episode Autoplay"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Disable pause timeout"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Double-Back to Exit App"
 ],
 [
 "com.netflix.mediaclient",
@@ -60963,6 +62448,11 @@
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Ear health & safe listening guard"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Enable Split-Screen Multi-Window"
 ],
 [
 "com.netflix.mediaclient",
@@ -60987,6 +62477,11 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Fail-Closed Biometric & PIN Lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Forced-Update Bypass & Artwork Cache Cleaner"
 ],
 [
@@ -60997,7 +62492,37 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Headphone Disconnect Auto-Pause"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Hidden categories & Surprise Me"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide Cluttered Player Buttons"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide Content Advisory Overlays"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide Netflix Games Rows"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide Pause-Screen Ads"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Hide Play Store Rating Prompts"
 ],
 [
 "com.netflix.mediaclient",
@@ -61037,6 +62562,11 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Horizontal Swipe-to-Seek Scrubbing"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Horizontal swipe-to-seek gesture"
 ],
 [
@@ -61047,12 +62577,27 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Keep End Credits Full-Screen"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Keep Screen Awake & Sleep Timer"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Keep playing in background"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Keep screen awake & Sleep timer"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Late-Night Grayscale Browse Filter"
 ],
 [
 "com.netflix.mediaclient",
@@ -61072,7 +62617,27 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"MX Vertical Brightness & Volume Swipes"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Mask Device IDs, VPN & Bluetooth"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Mute Browse & Home Trailers"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Mute browse & feed trailers"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Netflix Play Store update shield"
 ],
 [
 "com.netflix.mediaclient",
@@ -61087,12 +62652,37 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Netflix custom app name"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Offline Download & Surround Tweaks"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Offline Watchlist & Episode Notes"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Offline Watchlist & Episode Notes Vault"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Offline download & surround tweaks"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"On-Device Scene Timestamp Bookmarks"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Per-Device Audio DSP Profiles"
 ],
 [
 "com.netflix.mediaclient",
@@ -61108,6 +62698,11 @@
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Per-device audio profiles"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Persistent 3.0x Playback Speed"
 ],
 [
 "com.netflix.mediaclient",
@@ -61132,12 +62727,27 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Player X0R Toolbox, A-B Loop & Anki"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Player scene bookmarks"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Player screen touch lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Preferred Audio & Clean Non-SDH Subs"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Preserve System Screen Brightness"
 ],
 [
 "com.netflix.mediaclient",
@@ -61152,12 +62762,32 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Remove Unwanted Bottom Nav Tabs"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Remove bottom navigation tabs"
 ],
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
 "Remove cellular bitrate cap"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Respect System Rotation Lock"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Safe-Listening Ear Health Guard"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Sanitize Shared Tracking Links"
 ],
 [
 "com.netflix.mediaclient",
@@ -61177,6 +62807,16 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Skip 'Are You Still Watching?'"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Skip Startup Splash & Tudum"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Skip startup splash & Tudum sound"
 ],
 [
@@ -61187,7 +62827,17 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Smart Auto-Skip Intros & Recaps"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Smart Auto-Skip Intros, Recaps & Still-Watching"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Stereo Left/Right Channel Balance"
 ],
 [
 "com.netflix.mediaclient",
@@ -61207,7 +62857,17 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Thermal Playback Refresh Governor"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Thermal-aware UI refresh governor during playback"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"True-Black OLED Cinema Theme"
 ],
 [
 "com.netflix.mediaclient",
@@ -61227,7 +62887,17 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Uncapped Cellular Streaming Bitrate"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Unlock AV1 / HDR10 / Dolby Vision"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Unlock Regional Catalog Languages"
 ],
 [
 "com.netflix.mediaclient",
@@ -61237,7 +62907,22 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Volume-Key Long-Press Seeking"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Volume-key long-press seek"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"WCAG AA Subtitle Backdrop Box"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"Watch-Time Binge Guard & Sparkline"
 ],
 [
 "com.netflix.mediaclient",
@@ -61247,7 +62932,17 @@
 [
 "com.netflix.mediaclient",
 "k4z3x0r",
+"Zero-Telemetry & Analytics Blocker"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
 "Zero-Telemetry, Hide Device IDs & Clean Share Links"
+],
+[
+"com.netflix.mediaclient",
+"k4z3x0r",
+"libkxguard.so Native Launch Guard"
 ],
 [
 "com.netflix.ninja",
@@ -62118,6 +63813,11 @@
 "com.nordiskfilmplus.android",
 "Heval",
 "Disable telemetry"
+],
+[
+"com.northcube.sleepcycle",
+"Rimixyz",
+"Unlock premium"
 ],
 [
 "com.nostalgiatv",
@@ -65865,6 +67565,16 @@
 "Unlock all DLC"
 ],
 [
+"com.popularapp.periodcalendar",
+"Rimixyz",
+"Remove ads"
+],
+[
+"com.popularapp.periodcalendar",
+"Rimixyz",
+"Unlock premium"
+],
+[
 "com.preisjaeger",
 "HagiaHaya",
 "Add deals to calendar"
@@ -67673,6 +69383,16 @@
 "com.reddit.frontpage",
 "Henr1klmb",
 "Hide AutoModerator comments"
+],
+[
+"com.reddit.frontpage",
+"Ilko-Nikolov",
+"Fix Phone Link notifications"
+],
+[
+"com.reddit.frontpage",
+"Ilko-Nikolov",
+"High-importance notifications channel"
 ],
 [
 "com.reddit.frontpage",
@@ -71870,6 +73590,21 @@
 "Remove from default browser list"
 ],
 [
+"com.snaptube.premium",
+"Wagg13Patch",
+"Block tracking"
+],
+[
+"com.snaptube.premium",
+"Wagg13Patch",
+"Remove ads"
+],
+[
+"com.snaptube.premium",
+"Wagg13Patch",
+"Stop background activity"
+],
+[
 "com.snorelab.app",
 "Hoodles",
 "Enable Premium"
@@ -72282,6 +74017,11 @@
 [
 "com.soundcloud.android",
 "2kshoka",
+"Download tracks from anywhere"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
 "Enable SoundCloud Go"
 ],
 [
@@ -72308,6 +74048,11 @@
 "com.soundcloud.android",
 "2kshoka",
 "Liquid glass tab bar"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
+"Realtime miniplayer audio visualizer"
 ],
 [
 "com.soundcloud.android",
@@ -73693,6 +75438,206 @@
 "com.spotify.music",
 "Tomi38",
 "Spotify branding"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"120Hz smooth scroll refresh lock"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Audio Clarity EQ & Loudness Studio"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Auto-pause on disconnect & car auto-play shield"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Block video ad pre-caching"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Clean Spotify tracking share URLs"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Custom Spotify app name"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Disable Canvas video loops"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Disable Smart Shuffle defaults & upsells"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Double-Back exit guard"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Driving & Desk high-contrast HUD with landscape lock"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Ear Health safe volume ceiling & session guard"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Enable third-party & MIUI launcher widgets"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Force internal audio capture policy (DSP / EQ)"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Hide Create (+) navigation entry"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Hide Home & Browse brand ads and promo shelves"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Hide Watch Feed, Stories & video carousels"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Hide audiobooks upsell & podcast hero shelves"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Hide concerts, merch & live-event clutter"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Keep screen awake on Lyrics & enhanced lyrics flags"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Local Quick-Pins launcher dock"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Mute heart & UI touch haptics"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Native Home feed pull-to-refresh"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Now Playing touch lock & volume-key track skip"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"OLED bedtime comfort veil & extra-dim filter"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"On-device listening time stats & bedtime curfew"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Per-app HTTP & SOCKS5 proxy router"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Per-device Bluetooth & wired audio volume profiles"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Personal track notes & podcast timestamp vault"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Recents thumbnail privacy shield"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Smart Sleep Timer Pro with fade-out & shake extend"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Spotify Biometric & PBKDF2 PIN lock"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Spotify X0R Settings Hub"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Spotify clone package"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Strip Premium tab & upgrade banners"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Suppress Spotify in-app promo modals"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Suppress player & context upsell indicators"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"True Black OLED Audio Surface"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Unlock Library 20-pin capacity"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Zero Advertising ID & telemetry hygiene"
+],
+[
+"com.spotify.music",
+"k4z3x0r",
+"Zero-wait Esperanto ad slot interceptor"
 ],
 [
 "com.spyou.watch_app",
@@ -76933,6 +78878,11 @@
 "com.ticktick.task",
 "XBadFellaX",
 "Disable analytics collection"
+],
+[
+"com.ticktick.task",
+"XBadFellaX",
+"GmsCore support"
 ],
 [
 "com.ticktick.task",
@@ -81792,6 +83742,11 @@
 [
 "com.twitter.android",
 "Piko",
+"NewX: Hide profile Grok button"
+],
+[
+"com.twitter.android",
+"Piko",
 "NewX: Hide timeline tabs bar"
 ],
 [
@@ -81803,6 +83758,11 @@
 "com.twitter.android",
 "Piko",
 "NewX: Inline download button"
+],
+[
+"com.twitter.android",
+"Piko",
+"NewX: Native text selection menu"
 ],
 [
 "com.twitter.android",
@@ -85755,6 +87715,161 @@
 "Unlock curriculum map"
 ],
 [
+"com.w3schools.app.prod",
+"Toidicakhia",
+"AMOLED dark theme"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Allow screen rotation"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Bypass forced updates"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Clean top bar"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Code syntax theme"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Copy code button"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Custom font"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Custom text size"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Customize navigation bar"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Default start tab"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Disable Play Store auto-updates"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Disable push notification prompts"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Disable tracking and analytics"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Enable developer tools"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Enable pinch-to-zoom"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Fast startup"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Hide upgrade prompts"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"High refresh rate"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Instant dialogue"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Keep screen awake"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"MicroG-RE support"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Mute Code Duel music"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Quiz study helper"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Reduce motion"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Remember lesson position"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Skip completion screens"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Skip onboarding tours"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Unlimited energy"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Unlock Lynx Advent calendar"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Unlock curriculum map"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"W3Schools patches menu"
+],
+[
 "com.waccliu.taiwanrail",
 "Pigfoot",
 "Change package name"
@@ -88036,6 +90151,11 @@
 ],
 [
 "com.whatsapp",
+"Leoo0x1",
+"MicroG support"
+],
+[
+"com.whatsapp",
 "MightyMich",
 "App icon"
 ],
@@ -88418,6 +90538,26 @@
 "com.wishabi.flipp",
 "Semicoloncolonel Mobile",
 "Strip affiliate links"
+],
+[
+"com.wispr.flowapp",
+"XBadFellaX",
+"Dark mode"
+],
+[
+"com.wispr.flowapp",
+"XBadFellaX",
+"Play Store install source"
+],
+[
+"com.wispr.flowapp",
+"XBadFellaX",
+"Unlimited words"
+],
+[
+"com.wispr.flowapp",
+"XBadFellaX",
+"Unlock Pro status"
 ],
 [
 "com.wispr.flowapp",
@@ -89403,6 +91543,16 @@
 "com.yoyo.snake.rush",
 "FyfixCOM FYFIX",
 "VPhoneOS Reduce Tracking (manifest opt-outs)"
+],
+[
+"com.ysy.app.firewall",
+"Brokenn",
+"Bypass integrity checks"
+],
+[
+"com.ysy.app.firewall",
+"Brokenn",
+"Enable Premium"
 ],
 [
 "com.ytheekshana.apkextractor",
@@ -92832,6 +94982,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Modern UI"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Mute @All notifications"
 ],
 [
@@ -94132,6 +96287,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Hidden Zalo Client Features Lab (Undo, HTTP/3, CameraX, PDF)"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Hide Birthday hub"
 ],
 [
@@ -94698,6 +96858,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Zalo X0R diagnostic log"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Zalo custom app name"
 ],
 [
 "com.zing.zalo",
@@ -96088,6 +98253,16 @@
 "dev.vodik7.tvquickactions",
 "6zev",
 "Unlock native engine"
+],
+[
+"dev.vodik7.tvquickactions",
+"6zev",
+"Unlock native engine (3.9)"
+],
+[
+"dev.vodik7.tvquickactions",
+"6zev",
+"Unlock native engine (any version)"
 ],
 [
 "dev.vodik7.tvquickactions",
@@ -101608,6 +103783,16 @@
 "net.myanimelist.app",
 "0-BlackSpectrum-0",
 "Open links in app"
+],
+[
+"net.noople.autotransfer.lite",
+"Wagg13Patch",
+"Enable premium"
+],
+[
+"net.noople.autotransfer.lite",
+"Wagg13Patch",
+"Remove ads"
 ],
 [
 "net.omobio.dialogsc",
@@ -108192,6 +110377,11 @@
 [
 "ru.iiec.pydroid3",
 "Hxreborn",
+"Multi-select files in Open"
+],
+[
+"ru.iiec.pydroid3",
+"Hxreborn",
 "Unlock premium"
 ],
 [
@@ -108873,6 +111063,11 @@
 "ru.yandex.androidkeyboard",
 "Ser1-1y",
 "\u0423\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u0442\u0435\u043c"
+],
+[
+"ru.yandex.androidkeyboard",
+"Ser1-1y",
+"\u0423\u043b\u0443\u0447\u0448\u0435\u043d\u043d\u044b\u0439 \u043d\u0430\u0431\u043e\u0440"
 ],
 [
 "ru.yandex.mail",
@@ -111773,6 +113968,66 @@
 "voicechanger.voiceeffects.soundeffects.voiceavatar",
 "MightyMich",
 "Unlock Premium Features"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Clean APK Files"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Clean Manifest"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Disable Ads"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Disable Advertising ID"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Disable Analytics"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Disable Reading Ad Dialog"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Disable Weibo Integration"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Hide Profile Ad Entry"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Hide Reading Ads"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Hide Screenshot Feedback"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Remove Unused Languages"
+],
+[
+"vomic.v1",
+"Sjshb57",
+"Remove Unused SDKs"
 ],
 [
 "vpn.usa_tap2free",
