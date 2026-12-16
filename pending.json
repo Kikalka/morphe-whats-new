@@ -1,9 +1,4 @@
 {
- "[\"__universal__\", \"Leoo0x1\", \"MicroG support\"]": "2026-12-15T07:30:07.047395+00:00",
- "[\"com.aurora.store\", \"Better-Patched\", \"MicroG-RE & GmsCore support\"]": "2026-12-15T07:30:07.047395+00:00",
- "[\"moe.rukamori.archivetune\", \"Timtkdb\", \"Always show playlist shuffle\"]": "2026-12-15T07:30:07.047395+00:00",
- "[\"moe.rukamori.archivetune\", \"Timtkdb\", \"Disable forced updates\"]": "2026-12-15T07:30:07.047395+00:00",
- "[\"moe.rukamori.archivetune\", \"Timtkdb\", \"Disable gatekeeper\"]": "2026-12-15T07:30:07.047395+00:00",
  "[\"__universal__\", \"Hxreborn\", \"Disable Play Store updates\"]": "2026-12-16T04:42:20.482707+00:00",
  "[\"app.seb3thehacker.gearslip\", \"DutchPharaoh\", \"24-hour arrival time\"]": "2026-12-16T04:42:20.482707+00:00",
  "[\"app.seb3thehacker.gearslip\", \"DutchPharaoh\", \"Audio with a locked phone\"]": "2026-12-16T04:42:20.482707+00:00",
@@ -21,5 +16,21 @@
  "[\"com.abdelmoataztrans.app\", \"Mwbra130\", \"Disable PairIP license check\"]": "2026-12-16T04:42:20.482707+00:00",
  "[\"com.abdelmoataztrans.app\", \"Mwbra130\", \"Remove ads\"]": "2026-12-16T04:42:20.482707+00:00",
  "[\"com.abdelmoataztrans.app\", \"Mwbra130\", \"Remove telemetry\"]": "2026-12-16T04:42:20.482707+00:00",
- "[\"com.oplus.keyboard\", \"Ra1nify\", \"RealOS Feature Inject\"]": "2026-12-16T04:42:20.482707+00:00"
+ "[\"com.oplus.keyboard\", \"Ra1nify\", \"RealOS Feature Inject\"]": "2026-12-16T04:42:20.482707+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"AppsFlyer advertising identifier opt-out (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Complete themed app icon support (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Custom app icon (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Default to system appearance (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Disable optional update reminders (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Fix maps (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Fixed Order Again tab (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Force highest refresh rate (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Hide District shortcut (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Hide app-rating dialog (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Hide post-delivery review prompt (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"In-app patch settings (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Reduce app haptic feedback (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Reduce nonessential analytics (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show live cart value (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show spending dashboard (Lit)\"]": "2026-12-16T19:51:13.033919+00:00"
 }
