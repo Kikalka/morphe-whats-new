@@ -341,6 +341,11 @@
 ],
 [
 "__universal__",
+"Hxreborn",
+"Disable Play Store updates"
+],
+[
+"__universal__",
 "Ineednotitle",
 "Change package name (clone app)"
 ],
@@ -5145,6 +5150,11 @@
 "Remove telemetry"
 ],
 [
+"app.dawarich.Dawarich",
+"Wouter0100",
+"Client certificate (mTLS)"
+],
+[
 "app.expert.player",
 "Heval",
 "Disable ads"
@@ -5163,6 +5173,11 @@
 "app.expressiveisland",
 "HaiGH-Space",
 "Unlock Pro"
+],
+[
+"app.getmoshi.android",
+"Yosarso",
+"Force Pro plan"
 ],
 [
 "app.goatlas.mobile",
@@ -5478,6 +5493,56 @@
 "app.revera",
 "Tomi38 Revera",
 "Spotify branding"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Audio with a locked phone"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Directions on the car's dashboard"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Keep music player entries"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Lanes image"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Nav bar pin limit"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"No route auto-start"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Notifications button"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Waze hide sound button"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Waze map buttons"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"Waze pinch to zoom"
 ],
 [
 "app.seb3thehacker.gearslip",
@@ -8198,6 +8263,21 @@
 "com.abc.abcnews",
 "Semicoloncolonel TV",
 "Skip ads"
+],
+[
+"com.abdelmoataztrans.app",
+"Mwbra130",
+"Disable PairIP license check"
+],
+[
+"com.abdelmoataztrans.app",
+"Mwbra130",
+"Remove ads"
+],
+[
+"com.abdelmoataztrans.app",
+"Mwbra130",
+"Remove telemetry"
 ],
 [
 "com.abi.colony.flow",
@@ -27425,6 +27505,16 @@
 "Skip ads"
 ],
 [
+"com.drama.mp4",
+"OscarTV",
+"Oscar TV SmartTV: TDM guard bypass + no ads"
+],
+[
+"com.drama.mp4",
+"OscarTV",
+"Oscar TV: TDM guard bypass + no ads"
+],
+[
 "com.dramafever.docclub",
 "Semicoloncolonel",
 "Block analytics & tracking"
@@ -29727,12 +29817,22 @@
 [
 "com.facebook.katana",
 "Anhtuan1402",
+"Hide Facebook ads, suggestions & Reels"
+],
+[
+"com.facebook.katana",
+"Anhtuan1402",
 "Hide Meta AI"
 ],
 [
 "com.facebook.katana",
 "Anhtuan1402",
 "Hide navigation tabs"
+],
+[
+"com.facebook.katana",
+"Anhtuan1402",
+"Hold Stories at the end"
 ],
 [
 "com.facebook.katana",
@@ -32007,6 +32107,11 @@
 [
 "com.facebook.orca",
 "Anhtuan1402",
+"Appear offline"
+],
+[
+"com.facebook.orca",
+"Anhtuan1402",
 "Bigger chat preview"
 ],
 [
@@ -32062,7 +32167,17 @@
 [
 "com.facebook.orca",
 "Anhtuan1402",
+"Hold stories at the end"
+],
+[
+"com.facebook.orca",
+"Anhtuan1402",
 "Keep recalled messages"
+],
+[
+"com.facebook.orca",
+"Anhtuan1402",
+"Keep unsent messages"
 ],
 [
 "com.facebook.orca",
@@ -32073,6 +32188,11 @@
 "com.facebook.orca",
 "Anhtuan1402",
 "Preview chat on long press"
+],
+[
+"com.facebook.orca",
+"Anhtuan1402",
+"Send original quality videos"
 ],
 [
 "com.facebook.orca",
@@ -35615,6 +35735,16 @@
 "Enable Pro"
 ],
 [
+"com.fluidtouch.noteshelf3",
+"Yosarso",
+"Force Premium"
+],
+[
+"com.fluidtouch.noteshelf3",
+"Yosarso",
+"Restore PairIP-protected code"
+],
+[
 "com.flyersoft.moonreader",
 "Heval",
 "Disable ads"
@@ -36293,6 +36423,11 @@
 "com.free.vpn.super.hotspot.open",
 "Hxreborn",
 "Disconnect from notification"
+],
+[
+"com.free.vpn.super.hotspot.open",
+"Hxreborn",
+"GmsCore support"
 ],
 [
 "com.free.vpn.super.hotspot.open",
@@ -37003,6 +37138,16 @@
 "com.giamping.sevpn",
 "V1b3Harshal",
 "Remove anti-robot prompt"
+],
+[
+"com.gingerlabs.notability",
+"Yosarso",
+"Force Pro tier"
+],
+[
+"com.gingerlabs.notability",
+"Yosarso",
+"Use local guest session"
 ],
 [
 "com.git.agriconnect",
@@ -43487,12 +43632,37 @@
 [
 "com.google.android.inputmethod.latin",
 "Encarnian",
+"Custom Keyboard Colors"
+],
+[
+"com.google.android.inputmethod.latin",
+"Encarnian",
+"Disable One-Handed Mode on Long-Press Enter"
+],
+[
+"com.google.android.inputmethod.latin",
+"Encarnian",
+"Encarnian Frosted Glass"
+],
+[
+"com.google.android.inputmethod.latin",
+"Encarnian",
 "Enter Key Tasker Event"
 ],
 [
 "com.google.android.inputmethod.latin",
 "Encarnian",
 "Glide Trail Customization"
+],
+[
+"com.google.android.inputmethod.latin",
+"Encarnian",
+"Modern Keypress Haptics"
+],
+[
+"com.google.android.inputmethod.latin",
+"Encarnian",
+"Rounded Keyboard Panel + Toolbar Clearance"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -45181,6 +45351,16 @@
 ],
 [
 "com.google.android.inputmethod.latin",
+"Lunar-os",
+"ColorOS 17 UI & Glass"
+],
+[
+"com.google.android.inputmethod.latin",
+"Lunar-os",
+"Package Rename"
+],
+[
+"com.google.android.inputmethod.latin",
 "Markpaul099",
 "Change app name"
 ],
@@ -46497,6 +46677,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Disable One-Handed Mode on Long-Press Enter"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Disable Play Services"
 ],
 [
@@ -46543,6 +46728,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Enable accessibility layout"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Enable cursor trackpad mode"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -46738,6 +46928,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Mic During Call"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Modern Keypress Haptics"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -49638,6 +49833,41 @@
 "com.hulu.plus",
 "Semicoloncolonel Mobile",
 "Spoof carrier"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Complete offline mode"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Custom save file location"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Enable split-screen / multi-window"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Extend text & seed input length"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Forward BetaLog to Logcat"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Offline Daily Climb"
+],
+[
+"com.humble.SlayTheSpire",
+"S8M1T",
+"Remove PDALIFE bloat"
 ],
 [
 "com.hungrybolo.remotemouseandroid",
@@ -53471,6 +53701,436 @@
 ],
 [
 "com.instagram.android",
+"Melo",
+"Add settings"
+],
+[
+"com.instagram.android",
+"Melo",
+"App lock"
+],
+[
+"com.instagram.android",
+"Melo",
+"Change app icon"
+],
+[
+"com.instagram.android",
+"Melo",
+"Change like animation"
+],
+[
+"com.instagram.android",
+"Melo",
+"Clone"
+],
+[
+"com.instagram.android",
+"Melo",
+"Copy comment"
+],
+[
+"com.instagram.android",
+"Melo",
+"Custom color for Notes text & bubble"
+],
+[
+"com.instagram.android",
+"Melo",
+"Custom emoji font"
+],
+[
+"com.instagram.android",
+"Melo",
+"Custom font"
+],
+[
+"com.instagram.android",
+"Melo",
+"Custom sharing domain"
+],
+[
+"com.instagram.android",
+"Melo",
+"Customise story ring size"
+],
+[
+"com.instagram.android",
+"Melo",
+"Customise story timestamp"
+],
+[
+"com.instagram.android",
+"Melo",
+"Customize navigation bar"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable Play Store updates"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable Reels scrolling"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable ads"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable comments"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable disappearing messages swipe"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable discover people"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable double tap like"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable explore"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable highlights"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable screenshot detection"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable stories"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable story flipping"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable swipe to create"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable swipe-up quick reactions"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable typing status"
+],
+[
+"com.instagram.android",
+"Melo",
+"Disable video autoplay"
+],
+[
+"com.instagram.android",
+"Melo",
+"Don't reply on comment tap"
+],
+[
+"com.instagram.android",
+"Melo",
+"Download media"
+],
+[
+"com.instagram.android",
+"Melo",
+"Download voice message"
+],
+[
+"com.instagram.android",
+"Melo",
+"External downloader"
+],
+[
+"com.instagram.android",
+"Melo",
+"Filter stories"
+],
+[
+"com.instagram.android",
+"Melo",
+"Find the reel you came from"
+],
+[
+"com.instagram.android",
+"Melo",
+"Fix story position"
+],
+[
+"com.instagram.android",
+"Melo",
+"Focus Lock"
+],
+[
+"com.instagram.android",
+"Melo",
+"Friendship status indicator"
+],
+[
+"com.instagram.android",
+"Melo",
+"Glass navigation bar"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hidden chats"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide Meta AI"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide Reels comment bar"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide Reels follow button"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide feed posts"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide group creation button on sharesheet"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide hidden requests"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide like buttons"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide notes tray"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide reshare button"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide save buttons"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide share button"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide stories tray"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide story follow button"
+],
+[
+"com.instagram.android",
+"Melo",
+"Hide suggested content"
+],
+[
+"com.instagram.android",
+"Melo",
+"Improve image viewing"
+],
+[
+"com.instagram.android",
+"Melo",
+"Inbox lock"
+],
+[
+"com.instagram.android",
+"Melo",
+"Keep a seek bar on Reels"
+],
+[
+"com.instagram.android",
+"Melo",
+"Limit feed to following profiles"
+],
+[
+"com.instagram.android",
+"Melo",
+"Loop story"
+],
+[
+"com.instagram.android",
+"Melo",
+"Make ephemeral media permanent"
+],
+[
+"com.instagram.android",
+"Melo",
+"Mark as read after reply"
+],
+[
+"com.instagram.android",
+"Melo",
+"Mark chat as read manually"
+],
+[
+"com.instagram.android",
+"Melo",
+"More options on post"
+],
+[
+"com.instagram.android",
+"Melo",
+"More options on profile"
+],
+[
+"com.instagram.android",
+"Melo",
+"No menu on a long press"
+],
+[
+"com.instagram.android",
+"Melo",
+"Open links externally"
+],
+[
+"com.instagram.android",
+"Melo",
+"Pause Reels watch history"
+],
+[
+"com.instagram.android",
+"Melo",
+"Recommended flags"
+],
+[
+"com.instagram.android",
+"Melo",
+"Remove empty bottom space"
+],
+[
+"com.instagram.android",
+"Melo",
+"Resume Reels after scrolling"
+],
+[
+"com.instagram.android",
+"Melo",
+"Rounded media corners in feed and story"
+],
+[
+"com.instagram.android",
+"Melo",
+"Sanitize share links"
+],
+[
+"com.instagram.android",
+"Melo",
+"Save Instants"
+],
+[
+"com.instagram.android",
+"Melo",
+"Save chat photos and videos"
+],
+[
+"com.instagram.android",
+"Melo",
+"Save deleted messages"
+],
+[
+"com.instagram.android",
+"Melo",
+"Save media comment"
+],
+[
+"com.instagram.android",
+"Melo",
+"Send keyboard GIFs"
+],
+[
+"com.instagram.android",
+"Melo",
+"Swipe through a chat's photos and posts"
+],
+[
+"com.instagram.android",
+"Melo",
+"Swipe through a chat's reels"
+],
+[
+"com.instagram.android",
+"Melo",
+"Theme"
+],
+[
+"com.instagram.android",
+"Melo",
+"Unlock developer options"
+],
+[
+"com.instagram.android",
+"Melo",
+"Upload instants from gallery"
+],
+[
+"com.instagram.android",
+"Melo",
+"View DMs anonymously"
+],
+[
+"com.instagram.android",
+"Melo",
+"View live anonymously"
+],
+[
+"com.instagram.android",
+"Melo",
+"View stories anonymously"
+],
+[
+"com.instagram.android",
+"Melo",
+"View story mentions"
+],
+[
+"com.instagram.android",
 "Oxbow",
 "Content response filtering"
 ],
@@ -56663,6 +57323,36 @@
 "com.instagram.barcelona",
 "k4z3x0r",
 "Threads Video Playback & HD Quality Studio"
+],
+[
+"com.instagram.basel",
+"SupSugam",
+"Disable telemetry"
+],
+[
+"com.instagram.basel",
+"SupSugam",
+"Export Instagram fonts"
+],
+[
+"com.instagram.basel",
+"SupSugam",
+"Hide update banner"
+],
+[
+"com.instagram.basel",
+"SupSugam",
+"Restore Meta signature trust"
+],
+[
+"com.instagram.basel",
+"SupSugam",
+"Unlock custom font import and gated fonts"
+],
+[
+"com.instagram.basel",
+"SupSugam",
+"Unrestricted audio export"
 ],
 [
 "com.instagram.lite",
@@ -66511,6 +67201,11 @@
 ],
 [
 "com.microsoft.teams",
+"Abadi718",
+"Teams incoming call silence fix"
+],
+[
+"com.microsoft.teams",
 "BuzzCraft",
 "Desktop User-Agent for Login"
 ],
@@ -66813,6 +67508,11 @@
 "com.miui.player",
 "Sjshb57",
 "Remove Unused Languages"
+],
+[
+"com.miui.player",
+"Sjshb57",
+"Support Non-Xiaomi Devices"
 ],
 [
 "com.miui.screenrecorder",
@@ -67343,6 +68043,11 @@
 "com.moving.movinglife",
 "Nibih",
 "Better plans & body insights"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Body Composition Companion UI"
 ],
 [
 "com.moving.movinglife",
@@ -72400,6 +73105,11 @@
 "Enable Inline Autofill"
 ],
 [
+"com.oplus.keyboard",
+"Ra1nify",
+"RealOS Feature Inject"
+],
+[
 "com.oplus.screenrecorder",
 "Bearinmind",
 "Enable non-ColorOS ROM support"
@@ -76677,6 +77387,11 @@
 [
 "com.reddit.frontpage",
 "Bin0culars",
+"Swipe posts"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
 "Swipe up for comments"
 ],
 [
@@ -80910,6 +81625,26 @@
 "Unlock Client Restrictions"
 ],
 [
+"com.scatterlab.messenger",
+"Yosarso",
+"Force Pro tier"
+],
+[
+"com.scatterlab.messenger",
+"Yosarso",
+"Remove ads"
+],
+[
+"com.scatterlab.messenger",
+"Yosarso",
+"Restore Google sign-in via MicroG-RE"
+],
+[
+"com.scatterlab.messenger",
+"Yosarso",
+"Restore PairIP-protected code"
+],
+[
 "com.scmp.newspulse",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
@@ -84012,6 +84747,11 @@
 [
 "com.spotify.music",
 "Otonieru",
+"Disable Canvas"
+],
+[
+"com.spotify.music",
+"Otonieru",
 "UI density from MyLauncher"
 ],
 [
@@ -86073,6 +86813,81 @@
 "com.stremio.one",
 "Azksama",
 "Stremio AniSkip"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Auto-pick best stream"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Avoid SDH subtitles"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Binge with external players"
+],
+[
+"com.stremio.one",
+"KW1J",
+"External player progress"
+],
+[
+"com.stremio.one",
+"KW1J",
+"External player progress manifest"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Fix ExoPlayer audio with ASS subtitles"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Hide spoilers"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Intro Skip"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Load subtitles from device"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Load subtitles from device manifest"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Mod settings"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Mod settings manifest"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Remember tracks per show"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Side-by-side install"
+],
+[
+"com.stremio.one",
+"KW1J",
+"Smoother playback"
 ],
 [
 "com.stremio.one",
@@ -90481,6 +91296,96 @@
 ],
 [
 "com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0411\u0443\u0444\u0435\u0440 \u043e\u0431\u043c\u0435\u043d\u0430 \u0441 Mac"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0412\u0432\u043e\u0434 \u0434\u0432\u0443\u043c\u044f \u043f\u0430\u043b\u044c\u0446\u0430\u043c\u0438"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0412\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0440\u0435\u0437\u0435\u0440\u0432\u043d\u043e\u0435 \u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0412\u043e\u0434\u044f\u043d\u044b\u0435 \u0437\u043d\u0430\u043a\u0438 \u043f\u043e\u0434\u0441\u043a\u0430\u0437\u043e\u043a"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0413\u043e\u043b\u043e\u0441\u043e\u0432\u043e\u0439 \u0432\u0432\u043e\u0434 GigaAM v4 \u0431\u0435\u0437 \u0441\u0435\u0442\u0438"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0417\u0430\u0433\u043b\u0430\u0432\u043d\u0430\u044f I"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0417\u0430\u043a\u0440\u0435\u043f\u043b\u0451\u043d\u043d\u043e\u0435 \u0438\u0437 \u0431\u0443\u0444\u0435\u0440\u0430 \u2014 \u0441\u0432\u0435\u0440\u0445\u0443"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430 \u043f\u0430\u043d\u0435\u043b\u0438 \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u043e\u0432"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0437\u0430\u043f\u0440\u043e\u0441 \u0432\u0445\u043e\u0434\u0430 \u0432 \u043e\u0431\u043b\u0430\u043a\u043e"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u043e\u0442\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u043d\u0438\u0435"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0442\u0435\u043b\u0435\u043c\u0435\u0442\u0440\u0438\u044e"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0420\u0430\u0434\u0443\u0436\u043d\u044b\u0439 \u0441\u043b\u0435\u0434 \u0441\u0432\u0430\u0439\u043f\u0430"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0420\u044f\u0431\u044c \u043f\u0440\u0438 \u043d\u0430\u0436\u0430\u0442\u0438\u0438 \u043a\u043b\u0430\u0432\u0438\u0448"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0421\u043a\u0440\u044b\u0442\u044c \u043b\u043e\u0433\u043e\u0442\u0438\u043f \u043d\u0430 \u043f\u0440\u043e\u0431\u0435\u043b\u0435"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0421\u0442\u0430\u0440\u0430\u044f \u0440\u0430\u0441\u043a\u043b\u0430\u0434\u043a\u0430 \u0430\u0440\u0430\u0431\u0441\u043a\u0438\u0445 \u0446\u0438\u0444\u0440 123"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0440\u044f\u0434\u043e\u043c \u0441 \u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b\u043e\u043c"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0425\u0440\u0430\u043d\u0438\u0442\u044c \u0438\u0441\u0442\u043e\u0440\u0438\u044e \u0431\u0443\u0444\u0435\u0440\u0430 \u043e\u0431\u043c\u0435\u043d\u0430 \u0432\u0441\u0435\u0433\u0434\u0430"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u042d\u043a\u0440\u0430\u043d \u043d\u0430\u0441\u0442\u0440\u043e\u0435\u043a \u043c\u043e\u0434\u0430"
+],
+[
+"com.touchtype.swiftkey",
 "Kaysera",
 "Gesture input: Disabled"
 ],
@@ -93548,6 +94453,11 @@
 "com.twitter.android",
 "Richomeless",
 "Keep audio playing"
+],
+[
+"com.twitter.android",
+"Richomeless",
+"PiP for short videos"
 ],
 [
 "com.twitter.android",
@@ -98627,6 +99537,11 @@
 [
 "com.waze",
 "ShindouAris",
+"Patched YouTube Music"
+],
+[
+"com.waze",
+"ShindouAris",
 "Waze Mod"
 ],
 [
@@ -100448,6 +101363,26 @@
 "com.xiaomi.scanner",
 "Bearinmind",
 "Enable non-HyperOS ROM support"
+],
+[
+"com.xiaomi.wearable",
+"D3vv3",
+"Enable calendar sync"
+],
+[
+"com.xiaomi.wearable",
+"D3vv3",
+"Enable camera settings"
+],
+[
+"com.xiaomi.wearable",
+"D3vv3",
+"Fix login"
+],
+[
+"com.xiaomi.wearable",
+"D3vv3",
+"Force English locale"
 ],
 [
 "com.xiaomo.lastextract",
@@ -107865,6 +108800,31 @@
 "Hide match betting odds"
 ],
 [
+"de.orrs.deliveries",
+"Pogman-Code",
+"Fix Amazon sign in"
+],
+[
+"de.orrs.deliveries",
+"Pogman-Code",
+"Fix Amazon tracking"
+],
+[
+"de.orrs.deliveries",
+"Pogman-Code",
+"Fix Colis Priv\u00e9 tracking"
+],
+[
+"de.orrs.deliveries",
+"Pogman-Code",
+"Fix DPD France tracking"
+],
+[
+"de.orrs.deliveries",
+"Pogman-Code",
+"Fix settings lost on restart"
+],
+[
 "de.pixelhouse",
 "0x0day-0wl",
 "Remove ads"
@@ -110615,6 +111575,11 @@
 "Unlock Pro"
 ],
 [
+"io.voodoo.paper2",
+"Summitfox",
+"Free Store"
+],
+[
 "io.yuka.android",
 "Alaeddinefaouzi",
 "Yuka PairIP Anti-Tamper Bypass"
@@ -112740,6 +113705,71 @@
 "Force Native Keyboard"
 ],
 [
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Copy text"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Hide Loop"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Library tab"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Long press speed"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Moment trim buttons"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Patch settings"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Playback bookmarks"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Playback speeds"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Player bottom buttons"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Quality and speed buttons"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Seek buttons"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Subtitle button"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Tab order"
+],
+[
 "lequipe.fr",
 "Heval",
 "Disable ads"
@@ -113725,6 +114755,11 @@
 "Sign in with microG"
 ],
 [
+"moe.shizuku.privileged.api",
+"Yosarso",
+"Fix Android 17 app discovery"
+],
+[
 "mp3videoconverter.videotomp3.videotomp3converter",
 "Shuhaibnc",
 "Unlock Premium of Video to MP3"
@@ -113868,6 +114903,41 @@
 "net.easypark.android",
 "JohnInNL",
 "Allow custom Android Auto hosts"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"Addon subtitles in subtitle menu (Vimu)"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"External player result (Vimu)"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"Intro Skip (Vimu)"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"Intro Skip native fix (Vimu)"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"Intro Skip settings row (Vimu)"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"Progress journal provider (Vimu)"
+],
+[
+"net.gtvbox.videoplayer",
+"KW1J",
+"Re-sign check (Vimu)"
 ],
 [
 "net.gtvbox.videoplayer",
@@ -115623,6 +116693,16 @@
 "org.barebrowser",
 "Brave",
 "Keep Bare Extensions Child Processes Alive"
+],
+[
+"org.barebrowser",
+"Ireetul",
+"Floating frosted address bar"
+],
+[
+"org.barebrowser",
+"Ireetul",
+"Hide status bar by default"
 ],
 [
 "org.barebrowser",
@@ -118717,6 +119797,11 @@
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"11 Premium"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "11 Remove VideoAds"
 ],
 [
@@ -119523,6 +120608,31 @@
 "org.telegram.plus",
 "newuser7171",
 "Voice to music"
+],
+[
+"org.thoughtcrime.securesms",
+"Atharvsshete",
+"Pure Black dark mode"
+],
+[
+"org.thoughtcrime.securesms",
+"Yosarso",
+"Anti-delete messages"
+],
+[
+"org.thoughtcrime.securesms",
+"Yosarso",
+"Deleted message indicator"
+],
+[
+"org.thoughtcrime.securesms",
+"Yosarso",
+"Hide donation prompts"
+],
+[
+"org.thoughtcrime.securesms",
+"Yosarso",
+"Hide stories tab"
 ],
 [
 "org.thunderdog.challegram",
