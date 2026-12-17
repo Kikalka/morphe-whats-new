@@ -32,5 +32,15 @@
  "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Reduce app haptic feedback (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
  "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Reduce nonessential analytics (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
  "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show live cart value (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show spending dashboard (Lit)\"]": "2026-12-16T19:51:13.033919+00:00"
+ "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show spending dashboard (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
+ "[\"com.aurora.store\", \"Better-Patched\", \"Custom accent color\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.livxow.tv\", \"GinDoki19\", \"Hide playback controls at stream open\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.livxow.tv\", \"GinDoki19\", \"Improve Android TV playback controls\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.livxow.tv\", \"GinDoki19\", \"Pin favourite categories to the top\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.livxow.tv\", \"GinDoki19\", \"Remove ads & restrictions\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.movielab.mobile\", \"PerfLite MovieLab\", \"\\u041e\\u0442\\u043a\\u043b\\u044e\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0430\\u0432\\u0442\\u043e\\u043e\\u0431\\u043d\\u043e\\u0432\\u043b\\u0435\\u043d\\u0438\\u044f\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.movielab.tv\", \"PerfLite MovieLab\", \"\\u041e\\u0442\\u043a\\u043b\\u044e\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0430\\u0432\\u0442\\u043e\\u043e\\u0431\\u043d\\u043e\\u0432\\u043b\\u0435\\u043d\\u0438\\u044f\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.movielab.tv\", \"PerfLite MovieLab\", \"\\u041e\\u0442\\u043a\\u043b\\u044e\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0440\\u0435\\u043a\\u043b\\u0430\\u043c\\u044b\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.movielab.tv\", \"PerfLite MovieLab\", \"\\u041e\\u0442\\u043a\\u043b\\u044e\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0442\\u0435\\u043b\\u0435\\u043c\\u0435\\u0442\\u0440\\u0438\\u0438\"]": "2026-12-17T02:09:41.611682+00:00",
+ "[\"com.movielab.tv\", \"PerfLite MovieLab\", \"\\u0423\\u0441\\u0442\\u0430\\u043d\\u043e\\u0432\\u043a\\u0430 \\u043e\\u0442\\u0434\\u0435\\u043b\\u044c\\u043d\\u044b\\u043c \\u043f\\u0440\\u0438\\u043b\\u043e\\u0436\\u0435\\u043d\\u0438\\u0435\\u043c (\\u043a\\u043b\\u043e\\u043d)\"]": "2026-12-17T02:09:41.611682+00:00"
 }

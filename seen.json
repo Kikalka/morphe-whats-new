@@ -5155,6 +5155,16 @@
 "Enable Premium"
 ],
 [
+"app.expressiveisland",
+"HaiGH-Space",
+"Remove PairIP Protection"
+],
+[
+"app.expressiveisland",
+"HaiGH-Space",
+"Unlock Pro"
+],
+[
 "app.goatlas.mobile",
 "Mwbra130",
 "Disable PairIP license check"
@@ -11588,6 +11598,11 @@
 "com.apple.android.music",
 "Nich87",
 "On-device vocal separation"
+],
+[
+"com.apple.android.music",
+"Nich87",
+"Playback history"
 ],
 [
 "com.apple.android.music",
@@ -36281,6 +36296,11 @@
 ],
 [
 "com.free.vpn.super.hotspot.open",
+"Hxreborn",
+"Hide setup banner"
+],
+[
+"com.free.vpn.super.hotspot.open",
 "Sqzass",
 "Unlock Premium"
 ],
@@ -47497,12 +47517,22 @@
 [
 "com.google.android.youtube",
 "iAmGodKiller",
+"Fullscreen player layout"
+],
+[
+"com.google.android.youtube",
+"iAmGodKiller",
 "Glass navigation bar blur"
 ],
 [
 "com.google.android.youtube",
 "iAmGodKiller",
 "Navigation bar icon outline shadow"
+],
+[
+"com.google.android.youtube",
+"iAmGodKiller",
+"Portrait player aspect ratio"
 ],
 [
 "com.google.android.youtube",
@@ -54717,6 +54747,16 @@
 [
 "com.instagram.android",
 "iAmGodKiller",
+"Move Reels handle to top"
+],
+[
+"com.instagram.android",
+"iAmGodKiller",
+"Replace profile photo with icon"
+],
+[
+"com.instagram.android",
+"iAmGodKiller",
 "Saved tab on tab bar"
 ],
 [
@@ -56848,6 +56888,16 @@
 "com.intsig.camscanner",
 "Heval",
 "Remove PDF watermark"
+],
+[
+"com.intsig.camscanner",
+"Heval",
+"Spoof install source"
+],
+[
+"com.intsig.camscanner",
+"Heval",
+"Spoof signature"
 ],
 [
 "com.intsig.camscanner",
@@ -59597,6 +59647,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Colorful viewer backgrounds everywhere"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Continue on another device"
 ],
 [
@@ -59702,6 +59757,16 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Floating bottom bar"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Fonts"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Gather this bundle's settings in one place"
 ],
 [
@@ -59712,7 +59777,17 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Glass look"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Haptic feedback (Experimental)"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Icon sets"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -59978,6 +60053,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Use /user/ endpoint"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Views per feed"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -64057,6 +64137,11 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Gradient & Glass Caption Pill Studio"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Granular caption overlay filters"
 ],
 [
@@ -64422,12 +64507,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"On This Day Offline Memory Deck"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "On-viewfinder video mic mute toggle"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
 "One-Handed Reachability Shutter Shift"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"One-Tap Close-Friend Send Circles"
 ],
 [
 "com.locket.Locket",
@@ -64632,12 +64727,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Smart Quick-Fill Caption Chips"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Smart Widget Night & Low-Battery Guard"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
 "Smooth Camera UI & Photo Resolution Cap"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Soft-Skin & Portrait Glow Enhancer"
 ],
 [
 "com.locket.Locket",
@@ -67223,6 +67328,46 @@
 "com.moviesanywhere.goo",
 "Semicoloncolonel TV",
 "Hide device identifiers"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Accurate body composition"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Better charts"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Better plans & body insights"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Disable telemetry & trackers"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Full Health Connect body-comp sync"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"MovingLife 2.0 Fitness Lab UI"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Skip onboarding & nags"
+],
+[
+"com.moving.movinglife",
+"Nibih",
+"Weight & trend widgets"
 ],
 [
 "com.mt.mtxx.mtxx",
@@ -92751,6 +92896,11 @@
 ],
 [
 "com.twitter.android",
+"Leoo0x1",
+"Remove promoted posts and ads"
+],
+[
+"com.twitter.android",
 "Nai64",
 "Bring back twitter"
 ],
@@ -95902,6 +96052,11 @@
 [
 "com.viber.voip",
 "Hxreborn",
+"Show who called in groups"
+],
+[
+"com.viber.voip",
+"Hxreborn",
 "Spoof signature"
 ],
 [
@@ -96678,6 +96833,11 @@
 "com.vng.g6.a.zombie",
 "byehi98",
 "Unlimited currency"
+],
+[
+"com.voltasit.obdeleven",
+"Parideboy",
+"Unlock PRO"
 ],
 [
 "com.vpn.free.hotspot.secure.vpnify",
@@ -108962,6 +109122,11 @@
 [
 "free.zona",
 "PerfLite Zona",
+"Disable updates"
+],
+[
+"free.zona",
+"PerfLite Zona",
 "Force landscape player"
 ],
 [
@@ -108978,6 +109143,11 @@
 "free.zona",
 "PerfLite Zona",
 "Video buffer"
+],
+[
+"free.zona",
+"PerfLite Zona",
+"Voiceover filter"
 ],
 [
 "fyi.slot.konkr",
@@ -111113,6 +111283,11 @@
 "jp.hamitv.hamiand1",
 "Yuubinnkyoku",
 "TVer: Nico comment overlay prototype (7.2.1/7.4.1)"
+],
+[
+"jp.hamitv.hamiand1",
+"Yuubinnkyoku",
+"TVer: back gesture leaves fullscreen, not the player (7.2.1/7.4.1)"
 ],
 [
 "jp.hamitv.hamiand1",
