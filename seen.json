@@ -4867,6 +4867,11 @@
 [
 "ai.x.grok",
 "XXLC",
+"Retry moderated generations"
+],
+[
+"ai.x.grok",
+"XXLC",
 "Share file"
 ],
 [
@@ -8516,6 +8521,11 @@
 ],
 [
 "com.adguard.android",
+"Heval",
+"Log filter update errors"
+],
+[
+"com.adguard.android",
 "Hoodles",
 "Enable Premium"
 ],
@@ -8992,6 +9002,11 @@
 [
 "com.alibaba.aliexpresshd",
 "Hxreborn",
+"Pay in USD at checkout"
+],
+[
+"com.alibaba.aliexpresshd",
+"Hxreborn",
 "Remove bundle deals"
 ],
 [
@@ -9388,6 +9403,26 @@
 "com.alphainventor.filemanager",
 "Dieroboter",
 "Unlock premium"
+],
+[
+"com.alphainventor.filemanager",
+"k4z3x0r",
+"File Manager Plus Display, Wake & Double-Back Studio"
+],
+[
+"com.alphainventor.filemanager",
+"k4z3x0r",
+"File Manager Plus Organizer Mode & Aurora Hub"
+],
+[
+"com.alphainventor.filemanager",
+"k4z3x0r",
+"File Manager Plus Privacy & Recents Shield"
+],
+[
+"com.alphainventor.filemanager",
+"k4z3x0r",
+"File Manager Plus Side-by-Side Clone Package"
 ],
 [
 "com.alphaprogression.alphaprogression",
@@ -9933,6 +9968,36 @@
 "com.amazon.mp3",
 "Lalaggi",
 "Unlock Unlimited"
+],
+[
+"com.amazon.mp3",
+"k4z3x0r",
+"Amazon Music Audio DSP & Power Tools"
+],
+[
+"com.amazon.mp3",
+"k4z3x0r",
+"Amazon Music Command Hub & Declutter Suite"
+],
+[
+"com.amazon.mp3",
+"k4z3x0r",
+"Amazon Music Custom App Label & Update Lock"
+],
+[
+"com.amazon.mp3",
+"k4z3x0r",
+"Amazon Music OLED Display & Hardware Studio"
+],
+[
+"com.amazon.mp3",
+"k4z3x0r",
+"Amazon Music Privacy, Telemetry & Ad Shield"
+],
+[
+"com.amazon.mp3",
+"k4z3x0r",
+"Amazon Music Side-by-Side Clone Package"
 ],
 [
 "com.amazon.spiderpork",
@@ -14857,6 +14922,11 @@
 [
 "com.booking",
 "k4z3x0r",
+"Booking Geo-Pricing & Country Privacy Shield"
+],
+[
+"com.booking",
+"k4z3x0r",
 "Booking Media, Browser & Power Tools"
 ],
 [
@@ -15208,6 +15278,11 @@
 "com.brave.browser",
 "Heval",
 "Force picture-in-picture"
+],
+[
+"com.brave.browser",
+"Heval",
+"Fullscreen mode"
 ],
 [
 "com.brave.browser",
@@ -28052,6 +28127,11 @@
 [
 "com.duolingo",
 "k4z3x0r",
+"Duolingo Hidden Features & Internal Lab Suite"
+],
+[
+"com.duolingo",
+"k4z3x0r",
 "Duolingo League & Video Call Declutter"
 ],
 [
@@ -28093,6 +28173,11 @@
 "com.duolingo",
 "k4z3x0r",
 "Duolingo Static Icon, Debug & Screenshot Shield"
+],
+[
+"com.duolingo",
+"k4z3x0r",
+"Duolingo Super & Max Tier Unlocker"
 ],
 [
 "com.duolingo",
@@ -33841,6 +33926,46 @@
 ],
 [
 "com.facebook.orca",
+"MobilKincst\u00e1r",
+"Disable typing indicator"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Hide Facebook buttons"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Hide inbox ads"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Hide inbox stories and notes tray"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Hide inbox subtabs"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Open links externally"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Remove Meta AI"
+],
+[
+"com.facebook.orca",
+"MobilKincst\u00e1r",
+"Spoof package version"
+],
+[
+"com.facebook.orca",
 "Prophet1218 Facebook",
 "Liquid glass tab bar"
 ],
@@ -37828,6 +37953,51 @@
 "com.gmail.makasewicz.maciej",
 "Santodan",
 "Simple Weight Tracker - Unlock premium"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Disable app & watch update prompts"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Disable signature & license verification"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Disable telemetry & traffic traces"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Ignore single-device forced sign-out"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"MicroG-RE support"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Navigation & UX tweaks"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Unlock G Navigation Premium"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Unlock Huawei Health host"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Unlock Mi Fitness host & watch models"
 ],
 [
 "com.gombosdev.ampere",
@@ -43812,6 +43982,11 @@
 [
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
+"Circle to Search Enter Key"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
 "Clipboard Custom Character Limit"
 ],
 [
@@ -43823,6 +43998,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Close Proactive Suggestions"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Cursor Magnifier"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -43907,6 +44087,16 @@
 [
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
+"Hide Long-Press Accents"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Hide Top Row Number Hints"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
 "Incognito Mode Toggle"
 ],
 [
@@ -43928,6 +44118,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Keypress Vibration Intensity Control"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Liquid Glass Keys"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -43963,6 +44158,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Settings Homepage Override"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Shift Case Cycling"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -48537,6 +48737,11 @@
 [
 "com.grinch.rivo4",
 "MobilKincst\u00e1r",
+"Clear View call controls"
+],
+[
+"com.grinch.rivo4",
+"MobilKincst\u00e1r",
 "Remove ads"
 ],
 [
@@ -48648,6 +48853,86 @@
 "com.grofers.customerapp",
 "Vtsalparmar",
 "Show spending dashboard"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"AppsFlyer advertising identifier opt-out (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Complete themed app icon support (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Custom app icon (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Default to system appearance (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Disable optional update reminders (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Fix maps (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Fixed Order Again tab (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Force highest refresh rate (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Hide District shortcut (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Hide app-rating dialog (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Hide post-delivery review prompt (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"In-app patch settings (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Reduce app haptic feedback (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Reduce nonessential analytics (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Show live cart value (Lit)"
+],
+[
+"com.grofers.customerapp.lit",
+"Vtsalparmar",
+"Show spending dashboard (Lit)"
 ],
 [
 "com.groundspeak.geocaching.intro",
@@ -59257,6 +59542,11 @@
 [
 "com.king.candycrushsaga",
 "Hxreborn",
+"Toggle events"
+],
+[
+"com.king.candycrushsaga",
+"Hxreborn",
 "Unlimited lives"
 ],
 [
@@ -62475,6 +62765,11 @@
 "Unlock premium"
 ],
 [
+"com.liteup.getgains",
+"CallMeBeyonder",
+"Unlock Gravl Pro"
+],
+[
 "com.liuzh.deviceinfo",
 "MightyMich",
 "Unlock Pro Features"
@@ -63857,6 +64152,16 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Camera Pro Mode"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Camera Styles"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Camera brightness boost"
 ],
 [
@@ -63872,12 +64177,22 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Camera timer"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Camera zoom picker"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
 "Cap camera photo resolution"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Chat long-press preview"
 ],
 [
 "com.locket.Locket",
@@ -63912,6 +64227,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Custom friend nicknames"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Custom home screen widget"
 ],
 [
@@ -63923,6 +64243,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Custom zoom tap stops"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Data saver"
 ],
 [
 "com.locket.Locket",
@@ -64012,6 +64337,16 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Friend last locket timestamp"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Friend list username, UID & user info"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Friends-of-friends suggestions"
 ],
 [
@@ -64053,6 +64388,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Hide UI clutter & prompts"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Hide email & phone in settings"
 ],
 [
 "com.locket.Locket",
@@ -64157,12 +64497,22 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Pure black for OLED screens"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "QR code scanner"
 ],
 [
 "com.locket.Locket",
 "Toidicakhia",
 "Quick Settings tile"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Quick snap"
 ],
 [
 "com.locket.Locket",
@@ -64217,6 +64567,21 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Spoof location (weather)"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Spoof streak"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Spoof time"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Spoofer server"
 ],
 [
@@ -64228,6 +64593,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Strip upload metadata"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Thumbnail and cache cleaner"
 ],
 [
 "com.locket.Locket",
@@ -64278,6 +64648,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Upload failure notifications"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Upload motion photos as videos"
 ],
 [
 "com.locket.Locket",
@@ -72597,6 +72972,11 @@
 [
 "com.onelouder.baconreader",
 "JoanComasFdz",
+"Keep replies to blocked users"
+],
+[
+"com.onelouder.baconreader",
+"JoanComasFdz",
 "Load more comments"
 ],
 [
@@ -73443,6 +73823,16 @@
 "com.palmatech.kettlebells_client",
 "CallMeBeyonder",
 "Unlock Premium"
+],
+[
+"com.palmtronix.shreddit.v1",
+"Hxreborn",
+"Unlock Pro"
+],
+[
+"com.palmtronix.shreddit.v1",
+"Hxreborn",
+"Work offline"
 ],
 [
 "com.panasonic.in.miraie",
@@ -91297,6 +91687,11 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead",
+"English (US) \u043f\u043e \u0443\u043c\u043e\u043b\u0447\u0430\u043d\u0438\u044e"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
 "\u0411\u0443\u0444\u0435\u0440 \u043e\u0431\u043c\u0435\u043d\u0430 \u0441 Mac"
 ],
 [
@@ -91317,7 +91712,22 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead",
+"\u0412\u0445\u043e\u0434 \u0432 Microsoft \u0431\u0435\u0437 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0430"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
 "\u0413\u043e\u043b\u043e\u0441\u043e\u0432\u043e\u0439 \u0432\u0432\u043e\u0434 GigaAM v4 \u0431\u0435\u0437 \u0441\u0435\u0442\u0438"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0414\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0435 \u0441\u0438\u043c\u0432\u043e\u043b\u044b \u043d\u0430 \u0440\u0430\u0441\u043a\u043b\u0430\u0434\u043a\u0430\u0445"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0414\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0435 \u0442\u0435\u043c\u044b \u043a\u043b\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u044b"
 ],
 [
 "com.touchtype.swiftkey",
@@ -91328,6 +91738,16 @@
 "com.touchtype.swiftkey",
 "ElectroUndead",
 "\u0417\u0430\u043a\u0440\u0435\u043f\u043b\u0451\u043d\u043d\u043e\u0435 \u0438\u0437 \u0431\u0443\u0444\u0435\u0440\u0430 \u2014 \u0441\u0432\u0435\u0440\u0445\u0443"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0417\u0432\u0443\u043a \u043a\u043b\u0430\u0432\u0438\u0448 iOS"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u041a\u0430\u0441\u0442\u043e\u043c\u043d\u044b\u0435 \u0440\u0430\u0441\u043a\u043b\u0430\u0434\u043a\u0438 (Tanh / Kirhe / \u0441\u0442\u0440\u0435\u043b\u043a\u0438 \u0443 \u043f\u0440\u043e\u0431\u0435\u043b\u0430)"
 ],
 [
 "com.touchtype.swiftkey",
@@ -91378,6 +91798,11 @@
 "com.touchtype.swiftkey",
 "ElectroUndead",
 "\u0425\u0440\u0430\u043d\u0438\u0442\u044c \u0438\u0441\u0442\u043e\u0440\u0438\u044e \u0431\u0443\u0444\u0435\u0440\u0430 \u043e\u0431\u043c\u0435\u043d\u0430 \u0432\u0441\u0435\u0433\u0434\u0430"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead",
+"\u0426\u0438\u0444\u0440\u043e\u0432\u0430\u044f \u043f\u0430\u043d\u0435\u043b\u044c 123 (\u0442\u0438\u043f\u043e\u0433\u0440\u0430\u0444\u0438\u043a\u0430, \u0443\u0434\u0430\u0440\u0435\u043d\u0438\u0435, BB-\u043a\u043e\u0434\u044b)"
 ],
 [
 "com.touchtype.swiftkey",
@@ -92047,12 +92472,22 @@
 [
 "com.truecaller",
 "Heval",
+"Hide Search in Truecaller"
+],
+[
+"com.truecaller",
+"Heval",
 "Hide Wear OS settings"
 ],
 [
 "com.truecaller",
 "Heval",
 "Hide You tab"
+],
+[
+"com.truecaller",
+"Heval",
+"Hide ad controls in Privacy Center"
 ],
 [
 "com.truecaller",
@@ -94448,6 +94883,11 @@
 "com.twitter.android",
 "Richomeless",
 "Follow device rotation"
+],
+[
+"com.twitter.android",
+"Richomeless",
+"Import/Export login token"
 ],
 [
 "com.twitter.android",
@@ -99153,6 +99593,11 @@
 "com.waze",
 "Forsigh",
 "Stay awake in the background"
+],
+[
+"com.waze",
+"Forsigh",
+"Stop signs on the map"
 ],
 [
 "com.waze",
@@ -106732,7 +107177,17 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"1-Tap Master Ghost Mode & Stealth Receipts"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "1-Tap Master Ghost Mode, Stealth Receipts & Peek"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"1-Tap Media, Story Saver & Expired Media"
 ],
 [
 "com.zing.zalo",
@@ -106802,6 +107257,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Biometric Chat & App Lock"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Biometric app lock"
 ],
 [
@@ -106847,6 +107307,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Call, Send & Sticker Confirmation Guards"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Change Photos picker package"
 ],
 [
@@ -106863,6 +107328,16 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Chat Ergonomics, External Links, Copy & Exact Time"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat Ergonomics, Multi-Select & Pin Jump"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Chat File Keeper & Bulk Media Purge"
 ],
 [
 "com.zing.zalo",
@@ -107142,6 +107617,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"External Link Opener, Partial Copy & Exact Time"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Fast notifications"
 ],
 [
@@ -107178,6 +107658,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Google Photos Picker Redirect"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Group Member Nicknames & Quick Header Rename"
 ],
 [
 "com.zing.zalo",
@@ -107297,6 +107782,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Inbox Privacy Declutter & Compact Layout"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Inbox filter chips"
 ],
 [
@@ -107353,6 +107843,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Lossless Full-Res Photos & 1080p/60fps Video Upload"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Lossless Original Photos & Wall Picker"
 ],
 [
 "com.zing.zalo",
@@ -107417,7 +107912,17 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"My Cloud PIN Lock, 10-Chat & Share Pinning"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Non-Root Fast Push Accelerator & Keep-Alive"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Notification Burst Cooldown & History Log"
 ],
 [
 "com.zing.zalo",
@@ -107448,6 +107953,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "OLED night dimmer"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Official Accounts & zStyle Blocker"
 ],
 [
 "com.zing.zalo",
@@ -107492,7 +108002,17 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Passcode Relock Grace Timer"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Per-Chat Read-Only Composer Lock"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Per-Contact Call Auto-Record & Auto-Mute"
 ],
 [
 "com.zing.zalo",
@@ -107532,7 +108052,17 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Pro Camera & 1080p Video Capture"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Pro Camera, Lossless Photos, 1080p Video & Picker"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Protected Chat Screenshot & Copy Freedom"
 ],
 [
 "com.zing.zalo",
@@ -107637,6 +108167,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Scheduled Message Queue & Birthday Auto-Sender"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Search recent contacts grid"
 ],
 [
@@ -107662,12 +108197,27 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Smart Media & Cache Auto-Purge"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Smart auto-reply"
 ],
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Stealth Hidden Chat Search & Biometric Shield"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Stealth Read, Delivery & Typing Receipt Shields"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Stealth Story Viewer, Online Status & Peek"
 ],
 [
 "com.zing.zalo",
@@ -107732,6 +108282,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Unfriend & Group Leave Protection"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Unlimited cloud backup media age"
 ],
 [
@@ -107743,6 +108298,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Unlock chat labels"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"VN Notification Keyword Rules & @All Mute"
 ],
 [
 "com.zing.zalo",
@@ -107763,6 +108323,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Video Call Speaker Volume Fix"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Voice Note Mic Gain & Noise Gate DSP"
 ],
 [
 "com.zing.zalo",
@@ -112262,7 +112827,17 @@
 [
 "jp.hamitv.hamiand1",
 "Yuubinnkyoku",
+"TVer: keep live playback in background (7.2.1/7.4.1/7.8.0)"
+],
+[
+"jp.hamitv.hamiand1",
+"Yuubinnkyoku",
 "TVer: live pre-roll and companion ad suppression (7.2.1/7.4.1)"
+],
+[
+"jp.hamitv.hamiand1",
+"Yuubinnkyoku",
+"TVer: live pre-roll and companion ad suppression (7.2.1/7.4.1/7.8.0)"
 ],
 [
 "jp.hamitv.hamiand1",
@@ -112273,6 +112848,11 @@
 "jp.hamitv.hamiand1",
 "Yuubinnkyoku",
 "TVer: live stream 1080p ceiling (7.2.1/7.4.1)"
+],
+[
+"jp.hamitv.hamiand1",
+"Yuubinnkyoku",
+"TVer: live stream 1080p ceiling (7.2.1/7.4.1/7.8.0)"
 ],
 [
 "jp.hamitv.hamiand1",
@@ -116703,6 +117283,16 @@
 "org.barebrowser",
 "Ireetul",
 "Hide status bar by default"
+],
+[
+"org.barebrowser",
+"Ireetul",
+"Remove bottom address bar block"
+],
+[
+"org.barebrowser",
+"Ireetul",
+"Swipe to hide bottom address bar"
 ],
 [
 "org.barebrowser",
@@ -123543,6 +124133,11 @@
 "tech.simha.androidtvremote",
 "XBadFellaX",
 "Remote ATV ad-free"
+],
+[
+"tk.toolkeys.mtools",
+"Logm1lo",
+"Pro Unlock"
 ],
 [
 "to.freedom.android2",

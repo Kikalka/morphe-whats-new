@@ -1,20 +1,4 @@
 {
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"AppsFlyer advertising identifier opt-out (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Complete themed app icon support (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Custom app icon (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Default to system appearance (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Disable optional update reminders (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Fix maps (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Fixed Order Again tab (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Force highest refresh rate (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Hide District shortcut (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Hide app-rating dialog (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Hide post-delivery review prompt (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"In-app patch settings (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Reduce app haptic feedback (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Reduce nonessential analytics (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show live cart value (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
- "[\"com.grofers.customerapp.lit\", \"Vtsalparmar\", \"Show spending dashboard (Lit)\"]": "2026-12-16T19:51:13.033919+00:00",
  "[\"com.aurora.store\", \"Better-Patched\", \"Custom accent color\"]": "2026-12-17T02:09:41.611682+00:00",
  "[\"com.livxow.tv\", \"GinDoki19\", \"Hide playback controls at stream open\"]": "2026-12-17T02:09:41.611682+00:00",
  "[\"com.livxow.tv\", \"GinDoki19\", \"Improve Android TV playback controls\"]": "2026-12-17T02:09:41.611682+00:00",
@@ -28,5 +12,6 @@
  "[\"__universal__\", \"Ireetul\", \"Change app icon\"]": "2026-12-17T16:24:39.986127+00:00",
  "[\"__universal__\", \"Ireetul\", \"Change app name\"]": "2026-12-17T16:24:39.986127+00:00",
  "[\"__universal__\", \"Yosarso\", \"Disable Pairip license check\"]": "2026-12-17T16:24:39.986127+00:00",
- "[\"app.seb3thehacker.gearslip\", \"DutchPharaoh\", \"Sharper video\"]": "2026-12-17T16:24:39.986127+00:00"
+ "[\"app.seb3thehacker.gearslip\", \"DutchPharaoh\", \"Sharper video\"]": "2026-12-17T16:24:39.986127+00:00",
+ "[\"com.grinch.rivorecorder\", \"MobilKincst\\u00e1r\", \"Rivo Recorder signer compatibility\"]": "2026-12-18T01:20:04.660542+00:00"
 }
