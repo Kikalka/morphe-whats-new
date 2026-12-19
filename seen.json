@@ -7577,7 +7577,17 @@
 [
 "cn.wps.moffice_eng",
 "GinDoki19",
+"Google sign-in through MicroG RE"
+],
+[
+"cn.wps.moffice_eng",
+"GinDoki19",
 "Google sign-in via MicroG RE"
+],
+[
+"cn.wps.moffice_eng",
+"GinDoki19",
+"Reduce WPS ad and promo clutter"
 ],
 [
 "cn.wps.moffice_eng",
@@ -39425,6 +39435,11 @@
 "Compatible Play Store Update Blocking"
 ],
 [
+"com.google.android.apps.bard",
+"Ryuya0124 Gemini",
+"Gemini launcher icon"
+],
+[
 "com.google.android.apps.books",
 "Sevenzip2",
 "Attributed copy fallback"
@@ -40208,6 +40223,11 @@
 "com.google.android.apps.maps",
 "Darkfakinaway69",
 "BYD GPS stability"
+],
+[
+"com.google.android.apps.maps",
+"Darkfakinaway69",
+"BYD battery planner"
 ],
 [
 "com.google.android.apps.maps",
@@ -45018,6 +45038,11 @@
 "com.google.android.googlequicksearchbox",
 "Ryuya0124 Gemini",
 "Gemini location fallback"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Google and Gemini icons"
 ],
 [
 "com.google.android.googlequicksearchbox",
@@ -50553,6 +50578,11 @@
 "com.grinch.rivo4",
 "MobilKincst\u00e1r",
 "Unlock Pro"
+],
+[
+"com.grinch.rivorecorder",
+"MobilKincst\u00e1r",
+"Rivo Recorder signer compatibility"
 ],
 [
 "com.grindrapp.android",
@@ -62682,6 +62712,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Fix running out of memory"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Fix searching for a picture"
 ],
 [
@@ -70140,6 +70175,36 @@
 "Remove HTTP/HTTPS intent filters"
 ],
 [
+"com.mm.android.smartlifeiot",
+"V1b3Harshal",
+"Block telemetry and promo pushes"
+],
+[
+"com.mm.android.smartlifeiot",
+"V1b3Harshal",
+"Capture raw .dav evidence"
+],
+[
+"com.mm.android.smartlifeiot",
+"V1b3Harshal",
+"Disable tracker providers and register evidence receiver"
+],
+[
+"com.mm.android.smartlifeiot",
+"V1b3Harshal",
+"Disable trackers"
+],
+[
+"com.mm.android.smartlifeiot",
+"V1b3Harshal",
+"Enable Imou premium"
+],
+[
+"com.mm.android.smartlifeiot",
+"V1b3Harshal",
+"Lock main stream and UHD quality"
+],
+[
 "com.mobile.airexplorer",
 "Hxreborn",
 "Remove Pro promotion"
@@ -75950,6 +76015,16 @@
 "Unlock Pro"
 ],
 [
+"com.oumi.utility.media.hub",
+"6zev",
+"Bypass native install-source check"
+],
+[
+"com.oumi.utility.media.hub",
+"6zev",
+"Unlock premium"
+],
+[
 "com.outdooractive.Outdooractive",
 "Edoardo9708",
 "Outdooractive - Test getter abbonamento"
@@ -80962,6 +81037,11 @@
 [
 "com.reddit.frontpage",
 "Kryptobolt07",
+"Patch diagnostics"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
 "Recover hidden and deleted content"
 ],
 [
@@ -81338,6 +81418,16 @@
 "com.rhmsoft.edit",
 "Ashishsri2018",
 "Remove telemetry"
+],
+[
+"com.rhmsoft.edit",
+"Toidicakhia",
+"Disable analytics / telemetry"
+],
+[
+"com.rhmsoft.edit",
+"Toidicakhia",
+"Remove ads"
 ],
 [
 "com.ringapp",
@@ -83260,6 +83350,16 @@
 "Video info while paused"
 ],
 [
+"com.rummikubfree",
+"GhostKnow",
+"Boost rewarded video reward"
+],
+[
+"com.rummikubfree",
+"GhostKnow",
+"Remove ads"
+],
+[
 "com.runbuddy.prod",
 "CallMeBeyonder",
 "Unlock Premium"
@@ -84763,6 +84863,11 @@
 "com.scores365",
 "Heval",
 "Spoof signature"
+],
+[
+"com.scores365",
+"Heval",
+"Themed icon"
 ],
 [
 "com.scores365",
@@ -90393,6 +90498,11 @@
 "com.stronglifts.app",
 "CallMeBeyonder",
 "Unlock Pro (Root)"
+],
+[
+"com.stronglifts.app",
+"CallMeBeyonder",
+"Unlock Pro (Sideload)"
 ],
 [
 "com.studiosol.afinadorlite",
@@ -96582,7 +96692,17 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Hide the dashboard tab row"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Hide the diamond and TumblrMart"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Hide the followed tags row"
 ],
 [
 "com.tumblr",
@@ -101495,6 +101615,16 @@
 "Magic Survival Remove Ads"
 ],
 [
+"com.vm.shadowsocks.sockhome",
+"GhostKnow",
+"Always high-speed member"
+],
+[
+"com.vm.shadowsocks.sockhome",
+"GhostKnow",
+"Skip ads"
+],
+[
 "com.vmi.apneo.android",
 "CallMeBeyonder",
 "Unlock Apneo Pro (Root)"
@@ -101553,6 +101683,21 @@
 "com.vpn.free.hotspot.secure.vpnify",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.vpncat.master.safesecure",
+"GhostKnow",
+"Disable ads"
+],
+[
+"com.vpncat.master.safesecure",
+"GhostKnow",
+"Skip Google Play license check"
+],
+[
+"com.vpncat.master.safesecure",
+"GhostKnow",
+"Unlock pro servers"
 ],
 [
 "com.vpnproxymd.mdproxyvpn",
@@ -109787,6 +109932,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Confirm before calling"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Conversation folders"
 ],
 [
@@ -109853,6 +110003,11 @@
 "com.zing.zalo",
 "Nezumi-2711",
 "Fix video call volume"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"Group notifications by conversation"
 ],
 [
 "com.zing.zalo",
@@ -109988,6 +110143,11 @@
 "com.zing.zalo",
 "Nezumi-2711",
 "Save media"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"Send long text as file"
 ],
 [
 "com.zing.zalo",
@@ -110452,6 +110612,11 @@
 [
 "com.zing.zalo",
 "Zensetting",
+"Gi\u1eef loa ngo\u00e0i khi c\u00f3 \u0111\u1ed3ng h\u1ed3 Bluetooth"
+],
+[
+"com.zing.zalo",
+"Zensetting",
 "Gi\u1eef quy\u1ec1n m\u1edf media h\u1ebft h\u1ea1n"
 ],
 [
@@ -110523,6 +110688,11 @@
 "com.zing.zalo",
 "Zensetting",
 "Hide zStyle conversation"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Hi\u1ec7n cu\u1ed9c g\u1ecdi l\u00ean \u0111\u1ed3ng h\u1ed3"
 ],
 [
 "com.zing.zalo",
@@ -110728,6 +110898,11 @@
 "com.zing.zalo",
 "Zensetting",
 "Xem tr\u1ea1ng th\u00e1i ho\u1ea1t \u0111\u1ed9ng ri\u00eang t\u01b0"
+],
+[
+"com.zing.zalo",
+"Zensetting",
+"Zen Backup & Restore"
 ],
 [
 "com.zing.zalo",
@@ -114980,6 +115155,21 @@
 "Disable payment check"
 ],
 [
+"ht.nct",
+"Toidicakhia",
+"Disable analytics / telemetry"
+],
+[
+"ht.nct",
+"Toidicakhia",
+"Remove ads"
+],
+[
+"ht.nct",
+"Toidicakhia",
+"Unlock VIP"
+],
+[
 "hu.spar.mobile",
 "TabbyEgg",
 "Auto activate MySPAR coupons"
@@ -115308,6 +115498,21 @@
 "in.amazon.mShop.android.shopping",
 "semi-column",
 "Tap-to-play shopping web videos"
+],
+[
+"in.cricketexchange.app.cricketexchange",
+"Ayanrajpoot10",
+"Disable Dynamic Splash"
+],
+[
+"in.cricketexchange.app.cricketexchange",
+"Ayanrajpoot10",
+"Unlock FanCode"
+],
+[
+"in.cricketexchange.app.cricketexchange",
+"Ayanrajpoot10",
+"Unlock Premium"
 ],
 [
 "in.cricketexchange.app.cricketexchange",
@@ -118228,6 +118433,11 @@
 "kr.eggbun.eggconvo",
 "Hoodles",
 "Force Native Keyboard"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Clone app"
 ],
 [
 "laftel.net.laftel",
@@ -121230,6 +121440,11 @@
 "Disable ads"
 ],
 [
+"one.cricket.app",
+"Heval",
+"Themed icon"
+],
+[
 "one4studio.wallpaper.one4wall",
 "Adish08",
 "Disable update check"
@@ -121248,6 +121463,11 @@
 "org.barebrowser",
 "Brave",
 "Keep Bare Extensions Child Processes Alive"
+],
+[
+"org.barebrowser",
+"Ireetul",
+"Fix Bare menu bottom bar backdrop"
 ],
 [
 "org.barebrowser",
@@ -127777,6 +127997,11 @@
 [
 "ru.zen.android",
 "Gomelbelarus Zen",
+"Auto clear cache"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
 "Clean"
 ],
 [
@@ -127808,6 +128033,11 @@
 "ru.zen.android",
 "Gomelbelarus Zen",
 "Remove advertising ID permission"
+],
+[
+"ru.zen.android",
+"Gomelbelarus Zen",
+"TV mode"
 ],
 [
 "ru.zen.android",
@@ -127878,6 +128108,11 @@
 "se.footballaddicts.livescore",
 "Heval",
 "Spoof signature"
+],
+[
+"se.footballaddicts.livescore",
+"Heval",
+"Themed icon"
 ],
 [
 "se.hedekonsult.sparkle",
@@ -130278,6 +130513,11 @@
 "uk.gov.metoffice.weather.android",
 "Kirby1997",
 "Remove ads"
+],
+[
+"us.ultrasurf.mobile.ultrasurf",
+"GhostKnow",
+"Paid version"
 ],
 [
 "us.zoom.videomeetings",
