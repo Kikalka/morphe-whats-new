@@ -141,6 +141,11 @@
 ],
 [
 "__universal__",
+"3d33p",
+"Moto Launcher support"
+],
+[
+"__universal__",
 "AJcubes",
 "GmsCore support (MicroG)"
 ],
@@ -203,6 +208,11 @@
 "__universal__",
 "Abdulrahhmann",
 "Universal frosted glass"
+],
+[
+"__universal__",
+"Abdulrahhmann",
+"Universal iOS Liquid Glass"
 ],
 [
 "__universal__",
@@ -393,6 +403,16 @@
 "__universal__",
 "Ireetul",
 "Change app name"
+],
+[
+"__universal__",
+"Jigar",
+"Change package name"
+],
+[
+"__universal__",
+"Jigar",
+"Remove ads and trackers"
 ],
 [
 "__universal__",
@@ -10845,6 +10865,21 @@
 "Enable non-HyperOS ROM support"
 ],
 [
+"com.android.camera",
+"Wagg13Patch",
+"Disable analytics"
+],
+[
+"com.android.camera",
+"Wagg13Patch",
+"Run on any phone"
+],
+[
+"com.android.camera",
+"Wagg13Patch",
+"Unlock hidden features"
+],
+[
 "com.android.chrome",
 "Matthewclso",
 "Android autofill"
@@ -13200,6 +13235,16 @@
 "MicroG-RE & GmsCore support"
 ],
 [
+"com.avalon.rpg",
+"HagiaHaya",
+"GigaAethric"
+],
+[
+"com.avalon.rpg",
+"HagiaHaya",
+"PairIP bypass"
+],
+[
 "com.avinside",
 "Aidan",
 "Display Cutout Adaptation"
@@ -14498,6 +14543,46 @@
 "com.bimiboo.kids.doctor.games",
 "Sabrina-Moonlight",
 "Unlock subscription (IL2CPP native)"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Android 16+ compatibility"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Clone package"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Enhanced widget appearance"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Modern Android compatibility"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Modern UI"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Remove ads"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Secure WebView"
+],
+[
+"com.binarysmith.webclipwidget.ad",
+"Widgetify",
+"Start screen cleanup"
 ],
 [
 "com.biobird.exvee",
@@ -19748,6 +19833,11 @@
 "com.consumedbycode.slopes",
 "Gunhol",
 "Unlock premium"
+],
+[
+"com.consumedbycode.slopes",
+"Romphe",
+"Remove notification pause action"
 ],
 [
 "com.consumedbycode.slopes",
@@ -30133,6 +30223,16 @@
 "com.eup.todaiisuper",
 "Amfakh",
 "Themed icon"
+],
+[
+"com.europosit.pixelcoloring",
+"HagiaHaya",
+"Remove ads"
+],
+[
+"com.europosit.pixelcoloring",
+"HagiaHaya",
+"Unlock premium"
 ],
 [
 "com.eurosport",
@@ -44830,6 +44930,21 @@
 "Auto unblock microphone"
 ],
 [
+"com.google.android.dialer",
+"Woyken",
+"Enable call recording"
+],
+[
+"com.google.android.dialer",
+"Woyken",
+"Fix cloned DroidGuard crash"
+],
+[
+"com.google.android.dialer",
+"Woyken",
+"Remove call recording announcements"
+],
+[
 "com.google.android.gm",
 "Bearinmind",
 "Add microG-RE support"
@@ -45118,6 +45233,26 @@
 "com.google.android.inputmethod.latin",
 "Adobo",
 "Hide incognito icon"
+],
+[
+"com.google.android.inputmethod.latin",
+"Anhtuan1402",
+"Clipboard Custom Character Limit"
+],
+[
+"com.google.android.inputmethod.latin",
+"Anhtuan1402",
+"ColorOS 17 UI & Glass"
+],
+[
+"com.google.android.inputmethod.latin",
+"Anhtuan1402",
+"Gboard Signature Bypass"
+],
+[
+"com.google.android.inputmethod.latin",
+"Anhtuan1402",
+"Package Rename"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -63965,6 +64100,11 @@
 "Hide store header"
 ],
 [
+"com.lidl.eci.lidlplus",
+"RikoDEV",
+"Spoof signing certificate"
+],
+[
 "com.life360.android.safetymapd",
 "Doom",
 "Material You themed icon"
@@ -66257,6 +66397,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Always-on flash (hold icon)"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "App biometric lock"
 ],
 [
@@ -66442,6 +66587,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Extended zoom tap stops"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Extra caption presets"
 ],
 [
@@ -66458,6 +66608,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Fit photos uncropped"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Fix history swipe stall"
 ],
 [
 "com.locket.Locket",
@@ -66537,6 +66692,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Hide birthday prompt"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Hide email & phone in settings"
 ],
 [
@@ -66558,6 +66718,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "High-quality JPEG thumbnails"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"History search, filters & bookmarks"
 ],
 [
 "com.locket.Locket",
@@ -66813,6 +66978,16 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Username suggestions"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"VIP auto-save"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Viewfinder tool drawer"
 ],
 [
 "com.locket.Locket",
@@ -75920,6 +76095,11 @@
 "Remove telemetry"
 ],
 [
+"com.oplus.consumerIRApp",
+"Saleh536000",
+"Enable non-ColorOS ROM support"
+],
+[
 "com.oplus.keyboard",
 "Ra1nify",
 "Alert"
@@ -78272,6 +78452,16 @@
 [
 "com.piyush.music",
 "SimpleDevPerson",
+"Icona app personalizzata"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Notifica di riproduzione in pausa"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
 "Personalizzazione tema Glow"
 ],
 [
@@ -78348,6 +78538,31 @@
 "com.playrix.gardenscapes",
 "Dudek",
 "Repair negative stars once"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"Fast-forward scoring"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"Play offline without Google sign-in"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"Remove AN1 additions"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"Sandbox (no network, no permissions)"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"Skip intro animation"
 ],
 [
 "com.playz.tv",
@@ -80343,6 +80558,11 @@
 "com.reddit.frontpage",
 "Bin0culars",
 "Tablet grid feed"
+],
+[
+"com.reddit.frontpage",
+"Bin0culars",
+"Theme editor"
 ],
 [
 "com.reddit.frontpage",
@@ -85357,6 +85577,11 @@
 [
 "com.shabakaty.cinemana",
 "iSoFe",
+"Astra identity"
+],
+[
+"com.shabakaty.cinemana",
+"iSoFe",
 "Categories grid for landscape tablets"
 ],
 [
@@ -86597,6 +86822,11 @@
 [
 "com.soundcloud.android",
 "2kshoka",
+"Japanese language"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
 "Liquid glass tab bar"
 ],
 [
@@ -86628,6 +86858,11 @@
 "com.soundcloud.android",
 "2kshoka",
 "Synced Lyrics Overlay"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
+"Vietnamese language"
 ],
 [
 "com.soundcloud.android",
@@ -87538,6 +87773,16 @@
 "com.spotify.music",
 "Farbener",
 "Shuffle+"
+],
+[
+"com.spotify.music",
+"FilmCraft",
+"Built-in song downloads via Mornye"
+],
+[
+"com.spotify.music",
+"FilmCraft",
+"SongCraft Spotify Dev clone"
 ],
 [
 "com.spotify.music",
@@ -103127,6 +103372,16 @@
 [
 "com.waze",
 "Forsigh",
+"Google Maps traffic"
+],
+[
+"com.waze",
+"Forsigh",
+"Hide car info button"
+],
+[
+"com.waze",
+"Forsigh",
 "Hide recent destinations"
 ],
 [
@@ -105348,6 +105603,16 @@
 "com.wispr.flowapp",
 "v4inwald",
 "Unlimited words"
+],
+[
+"com.wissemspeed",
+"Wagg13Patch",
+"Make it work on new Android"
+],
+[
+"com.wissemspeed",
+"Wagg13Patch",
+"Stop sending phone data"
 ],
 [
 "com.withopal.opal",
@@ -112932,6 +113197,11 @@
 [
 "daldev.android.gradehelper",
 "Bensonheimer992",
+"Local and WebDAV backups"
+],
+[
+"daldev.android.gradehelper",
+"Bensonheimer992",
 "Prevent Play Store redirect"
 ],
 [
@@ -113228,6 +113498,11 @@
 "de.motain.iliga",
 "TorbenStriegel",
 "Hide match betting odds"
+],
+[
+"de.orrs.deliveries",
+"Pogman-Code",
+"Add Vinted Go"
 ],
 [
 "de.orrs.deliveries",
@@ -121492,6 +121767,11 @@
 [
 "org.barebrowser",
 "Ireetul",
+"Redesign address bar"
+],
+[
+"org.barebrowser",
+"Ireetul",
 "Remove bottom address bar block"
 ],
 [
@@ -125860,6 +126140,11 @@
 "Speedtest Unlock Ad-Free"
 ],
 [
+"org.zwanoo.android.speedtest",
+"Xtra",
+"Hide Main View Cards"
+],
+[
 "paperknife.plus",
 "Brokenn",
 "Bypass PairIP License check"
@@ -128505,6 +128790,91 @@
 "Remote ATV ad-free"
 ],
 [
+"test.omobio.dialogsc",
+"Madushas",
+"Data viewer capture"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Disable AppsFlyer"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Disable CleverTap"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Disable Firebase Performance + installer check"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Disable SSL pinning"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Disable security checks"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Disable trackers"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Fix SIM identifier access"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Inspect HTTPS traffic (adb reverse proxy)"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Kill residual beacon traffic"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Morphe settings"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Preview Power Plan offers"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Remove AI assistant FAB (+ footer patch id)"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Remove unnecessary permissions"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Runtime theme colours (Morphe settings)"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Spoof stock signing cert hash"
+],
+[
+"test.omobio.dialogsc",
+"Madushas",
+"Unlock hidden feature flags"
+],
+[
 "thirty.six.dev.underworld",
 "Sevoni",
 "Free purchases (gold and emeralds)"
@@ -128608,6 +128978,11 @@
 "tunein.player",
 "FyfixCOM FYFIX",
 "TuneIn Reduce Tracking (manifest opt-outs)"
+],
+[
+"tunein.player",
+"Slyakot",
+"Block telemetry & tracking"
 ],
 [
 "tunein.player",
