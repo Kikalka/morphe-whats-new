@@ -326,6 +326,11 @@
 ],
 [
 "__universal__",
+"Heval",
+"Change version code"
+],
+[
+"__universal__",
 "Hoodles",
 "Change package name"
 ],
@@ -4721,6 +4726,11 @@
 ],
 [
 "__universal__",
+"Tsshrwbl",
+"Launch delay"
+],
+[
+"__universal__",
 "Umo84",
 "Fix Firebase after re-signing"
 ],
@@ -4860,6 +4870,86 @@
 "Pro user unlock"
 ],
 [
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Disable AWS analytics"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Disable Firebase analytics"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Disable push notifications"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Disable trackers"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Morphe settings"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Strip ad identifiers"
+],
+[
+"ai.sider.ChatGPT.android",
+"Madushas",
+"Suppress upgrade prompts"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Bypass PairIP license check"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Disable Imagine watermark"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Disable trackers"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Enable debug menu"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Morphe settings"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Suppress paywall pop-ups"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Suppress premium promotions"
+],
+[
 "ai.x.grok",
 "XXLC",
 "Auto retry busy generations"
@@ -4943,6 +5033,16 @@
 "ai.x.grok",
 "XXLC",
 "Skip delete confirmation"
+],
+[
+"ai.x.grok.build",
+"Madushas",
+"Bypass PairIP license check"
+],
+[
+"ai.x.grok.build",
+"Madushas",
+"Morphe settings"
 ],
 [
 "air.WRCareer",
@@ -5973,6 +6073,31 @@
 "autoclicker.clicker.autoclickerapp.autoclickerforgames",
 "Rimixyz",
 "Remove Ads"
+],
+[
+"azt.azt",
+"Toidicakhia",
+"Allow screenshots"
+],
+[
+"azt.azt",
+"Toidicakhia",
+"MicroG-RE support"
+],
+[
+"azt.azt",
+"Toidicakhia",
+"Patches settings"
+],
+[
+"azt.azt",
+"Toidicakhia",
+"Remove app-leave watcher"
+],
+[
+"azt.azt",
+"Toidicakhia",
+"Spoof Firebase signing certificate"
 ],
 [
 "bbc.iplayer.android",
@@ -8940,6 +9065,11 @@
 "Unlock premium"
 ],
 [
+"com.aeriumbrowser.android",
+"ShreeyansB",
+"Restore tab groups"
+],
+[
 "com.aeroloom.fylofilemanager",
 "Santodan",
 "Fylo - Enable Pro"
@@ -11042,7 +11172,32 @@
 [
 "com.anetcapture.mock",
 "Toidicakhia",
+"Disable ads"
+],
+[
+"com.anetcapture.mock",
+"Toidicakhia",
+"Extra panel"
+],
+[
+"com.anetcapture.mock",
+"Toidicakhia",
+"Remove feature restrictions"
+],
+[
+"com.anetcapture.mock",
+"Toidicakhia",
+"Unlock AI Professional"
+],
+[
+"com.anetcapture.mock",
+"Toidicakhia",
 "Unlock VIP"
+],
+[
+"com.anetcapture.mock",
+"Toidicakhia",
+"Unlock themes"
 ],
 [
 "com.angel.klikk",
@@ -21890,6 +22045,46 @@
 "Voice input timing and bitrate"
 ],
 [
+"com.deepseek.chat",
+"Madushas",
+"Bypass PairIP license check"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Disable update prompts"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Local settings knobs"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Morphe settings entry"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Show Expert and Vision models"
+],
+[
 "com.deepseek.chat.nov",
 "Hxreborn",
 "AMOLED dark theme"
@@ -28260,6 +28455,26 @@
 "discovery+ - Store Country Override"
 ],
 [
+"com.disk.linkex.and",
+"Totto357",
+"Allow Screenshots & Screen Recording"
+],
+[
+"com.disk.linkex.and",
+"Totto357",
+"Bypass PairIP License Check"
+],
+[
+"com.disk.linkex.and",
+"Totto357",
+"Disable Ads"
+],
+[
+"com.disk.linkex.and",
+"Totto357",
+"Disable In-App Update & Review Prompts"
+],
+[
 "com.diskwalaapp",
 "Mwbra130",
 "Bypass PairIP VM and signature check"
@@ -29238,6 +29453,11 @@
 "com.duolingo",
 "Hxreborn",
 "Disable dynamic app icon"
+],
+[
+"com.duolingo",
+"Hxreborn",
+"Disable tracking"
 ],
 [
 "com.duolingo",
@@ -31032,6 +31252,11 @@
 [
 "com.ezviz",
 "Toidicakhia",
+"Block firmware upgrade prompts"
+],
+[
+"com.ezviz",
+"Toidicakhia",
 "Bypass SSL pinning"
 ],
 [
@@ -31047,12 +31272,47 @@
 [
 "com.ezviz",
 "Toidicakhia",
+"Disable app update prompt"
+],
+[
+"com.ezviz",
+"Toidicakhia",
+"Disable telemetry & analytics"
+],
+[
+"com.ezviz",
+"Toidicakhia",
+"Hide Mall tab"
+],
+[
+"com.ezviz",
+"Toidicakhia",
+"Hide ShortPlay tab"
+],
+[
+"com.ezviz",
+"Toidicakhia",
+"Hide promos & upsells"
+],
+[
+"com.ezviz",
+"Toidicakhia",
 "Remove Ads"
 ],
 [
 "com.ezviz",
 "Toidicakhia",
 "Remove ads"
+],
+[
+"com.ezviz",
+"Toidicakhia",
+"Remove video watermark (experimental)"
+],
+[
+"com.ezviz",
+"Toidicakhia",
+"Suppress battery optimization prompt"
 ],
 [
 "com.fabora.steeltools",
@@ -36610,6 +36870,26 @@
 "iOS Liquid Glass incoming call island"
 ],
 [
+"com.falconnew.live",
+"GinDoki19",
+"Hide FalconCast logo in player"
+],
+[
+"com.falconnew.live",
+"GinDoki19",
+"Hide playback controls at stream open"
+],
+[
+"com.falconnew.live",
+"GinDoki19",
+"Pin FalconCast categories"
+],
+[
+"com.falconnew.live",
+"GinDoki19",
+"Remove ads & restrictions"
+],
+[
 "com.fantalab.app",
 "FantaLab",
 "Block promotional popups"
@@ -38548,6 +38828,41 @@
 "com.getaloa.app",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Block JavaScript analytics upload"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Bypass PairIP license check"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Disable Velocity ads"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.getliner.liner",
+"Madushas",
+"Strip ad identifiers"
 ],
 [
 "com.getmimo",
@@ -42102,6 +42417,11 @@
 [
 "com.google.android.apps.maps",
 "ShindouAris",
+"Navigation turn preview"
+],
+[
+"com.google.android.apps.maps",
+"ShindouAris",
 "Offline saved places"
 ],
 [
@@ -44138,6 +44458,36 @@
 "com.google.android.apps.photos",
 "k4z3x0r",
 "Viewer brightness, OLED night dimmer & Ultra HDR SDR"
+],
+[
+"com.google.android.apps.pixel.creativeassistant",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.google.android.apps.pixel.creativeassistant",
+"Madushas",
+"Enable external editing"
+],
+[
+"com.google.android.apps.pixel.creativeassistant",
+"Madushas",
+"Enable on non-Pixel devices"
+],
+[
+"com.google.android.apps.pixel.creativeassistant",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.google.android.apps.pixel.creativeassistant",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.google.android.apps.pixel.creativeassistant",
+"Madushas",
+"Override Phenotype flags"
 ],
 [
 "com.google.android.apps.pixel.nowplaying",
@@ -46282,6 +46632,11 @@
 [
 "com.google.android.inputmethod.latin",
 "ElectroUndead Gboard",
+"Emoji Kitchen Browse"
+],
+[
+"com.google.android.inputmethod.latin",
+"ElectroUndead Gboard",
 "Emojis, stickers & GIFs Tab Order"
 ],
 [
@@ -46703,6 +47058,11 @@
 "com.google.android.inputmethod.latin",
 "GboardSamsung",
 "Disable Play Store updates"
+],
+[
+"com.google.android.inputmethod.latin",
+"GboardSamsung",
+"Emoji Kitchen Browse"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -52262,6 +52622,16 @@
 [
 "com.halo.wifikey.wifilocating",
 "Toidicakhia",
+"Block Wi-Fi password upload"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Block installed-app list upload"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
 "Bypass SSL pinning"
 ],
 [
@@ -52272,7 +52642,42 @@
 [
 "com.halo.wifikey.wifilocating",
 "Toidicakhia",
+"Disable ad SDK components"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
 "Disable analytics / telemetry"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Disable background daemon"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Disable in-app update check"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Disable push notifications"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Follow system dark mode"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Harden exported components"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Hide root status"
 ],
 [
 "com.halo.wifikey.wifilocating",
@@ -52287,7 +52692,27 @@
 [
 "com.halo.wifikey.wifilocating",
 "Toidicakhia",
+"Skip foreground splash screen"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Skip rating and in-app review prompts"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Skip region check"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
 "Spoof Firebase signing certificate"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
+"Spoof device identifiers"
 ],
 [
 "com.halo.wifikey.wifilocating",
@@ -63392,6 +63817,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "Mix",
+"Fix comment submission status"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
 "Fix image link detection"
 ],
 [
@@ -64908,6 +65338,11 @@
 "com.letterboxd.letterboxd",
 "Mvaishak",
 "Adult posters"
+],
+[
+"com.letterboxd.letterboxd",
+"Mvaishak",
+"Automatic translation"
 ],
 [
 "com.letterboxd.letterboxd",
@@ -67848,6 +68283,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Screenshot privacy"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Show Locket Gold badge"
 ],
 [
 "com.locket.Locket",
@@ -70800,6 +71240,31 @@
 "Remove wallpaper watermark"
 ],
 [
+"com.microsoft.bing",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.microsoft.bing",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.microsoft.bing",
+"Madushas",
+"Remove ads"
+],
+[
+"com.microsoft.bing",
+"Madushas",
+"Show hidden debug tools"
+],
+[
+"com.microsoft.bing",
+"Madushas",
+"Show paid-tier features (UI only)"
+],
+[
 "com.microsoft.office.excel",
 "Ineednotitle",
 "Unlock Excel"
@@ -70833,6 +71298,61 @@
 "com.microsoft.office.officehubrow",
 "Kveld9 Extra",
 "Disable Login Requirement"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Bypass code transparency check"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Debloat manifest"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Disable update prompts"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Fix Microsoft account sign-in"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Hide upgrade nudges"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Show hidden developer settings"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Skip Copilot onboarding"
+],
+[
+"com.microsoft.office.officehubrow",
+"Madushas",
+"Strip ad identifiers"
 ],
 [
 "com.microsoft.office.officelens",
@@ -71108,6 +71628,46 @@
 "com.miniclip.plagueinc",
 "byehi98",
 "Plague Inc. Unlock All Scenarios"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Bypass boot checks"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Show gated models (UI only)"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Strip ad identifiers"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Suppress premium promotions"
+],
+[
+"com.minimax.ai",
+"Madushas",
+"Use bundled web assets"
 ],
 [
 "com.mirinae.mirinae",
@@ -71708,6 +72268,56 @@
 "com.moodle.moodlemobile",
 "AlonResearch",
 "Add browser login option"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Bypass PairIP license check"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Enable debug panels"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Morphe settings"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Morphe settings entry"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Show gated models (UI only)"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Strip ad identifiers"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Suppress premium promotions"
+],
+[
+"com.moonshot.kimichat",
+"Madushas",
+"Unlock AB features (UI only)"
 ],
 [
 "com.moonsift.wish.list.maker.christmas.birthday.baby.shopping.gift.list",
@@ -82407,12 +83017,27 @@
 [
 "com.reddit.frontpage",
 "Kryptobolt07",
+"Customize profile and Search tabs"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
 "Faster chats"
 ],
 [
 "com.reddit.frontpage",
 "Kryptobolt07",
 "Hide app update prompts"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
+"Hide chat typing indicator"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
+"Mark chat messages unread"
 ],
 [
 "com.reddit.frontpage",
@@ -82427,7 +83052,22 @@
 [
 "com.reddit.frontpage",
 "Kryptobolt07",
+"Profile and list filters"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
+"Profile comment cards"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
 "Recover hidden and deleted content"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
+"Saved, History and personal lists"
 ],
 [
 "com.reddit.frontpage",
@@ -87157,6 +87797,16 @@
 [
 "com.shopee.vn",
 "Toidicakhia",
+"Daily Farm schedule"
+],
+[
+"com.shopee.vn",
+"Toidicakhia",
+"Daily check-in"
+],
+[
+"com.shopee.vn",
+"Toidicakhia",
 "Disable analytics / telemetry"
 ],
 [
@@ -87172,6 +87822,16 @@
 [
 "com.shopee.vn",
 "Toidicakhia",
+"Farm rainwater"
+],
+[
+"com.shopee.vn",
+"Toidicakhia",
+"Farm visible friends"
+],
+[
+"com.shopee.vn",
+"Toidicakhia",
 "Fix Facebook login"
 ],
 [
@@ -87183,6 +87843,11 @@
 "com.shopee.vn",
 "Toidicakhia",
 "Remove ads"
+],
+[
+"com.shopee.vn",
+"Toidicakhia",
+"Shopee Farm assistant"
 ],
 [
 "com.shopify.arrive",
@@ -91822,6 +92487,11 @@
 [
 "com.strava",
 "Madushas",
+"Google Sign-In support"
+],
+[
+"com.strava",
+"Madushas",
 "Morphe Settings resources"
 ],
 [
@@ -93613,6 +94283,21 @@
 "com.textra",
 "Heval",
 "Enable Pro"
+],
+[
+"com.tflix.rebuilt",
+"GinDoki19",
+"Hide playback controls at stream open"
+],
+[
+"com.tflix.rebuilt",
+"GinDoki19",
+"Improve favorites navigation"
+],
+[
+"com.tflix.rebuilt",
+"GinDoki19",
+"Remove sponsor ads"
 ],
 [
 "com.thaidigitalplatform.tagthai",
@@ -97176,6 +97861,26 @@
 ],
 [
 "com.tranzmate",
+"Amfakh",
+"Disable analytics"
+],
+[
+"com.tranzmate",
+"Amfakh",
+"Hide Moovit+ upsell"
+],
+[
+"com.tranzmate",
+"Amfakh",
+"Hide menu web links"
+],
+[
+"com.tranzmate",
+"Amfakh",
+"Premium unlock"
+],
+[
+"com.tranzmate",
 "Ben-111",
 "Change Moovit display name"
 ],
@@ -99281,6 +99986,21 @@
 ],
 [
 "com.twitter.android",
+"Hexain99",
+"NewX: Custom account order"
+],
+[
+"com.twitter.android",
+"Hexain99",
+"NewX: Example patch"
+],
+[
+"com.twitter.android",
+"Hexain99",
+"NewX: Fix composer account switcher"
+],
+[
+"com.twitter.android",
 "Kirby1997",
 "Bypass PairIP integrity"
 ],
@@ -100248,6 +100968,11 @@
 "com.twitter.android",
 "RicHomeless X",
 "Translate in text selection"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
+"Unlock app icons"
 ],
 [
 "com.twitter.android",
@@ -101553,6 +102278,11 @@
 "com.umberlab.local.tts",
 "Rudrakshrajpurohit417",
 "Local TTS Pro"
+],
+[
+"com.unbrokensoftware.launchbox",
+"Hxreborn",
+"Disable tracking"
 ],
 [
 "com.unbrokensoftware.launchbox",
@@ -105396,6 +106126,221 @@
 ],
 [
 "com.waze",
+"Hfbauman",
+"Accept AARE as car host"
+],
+[
+"com.waze",
+"Hfbauman",
+"Alert distances"
+],
+[
+"com.waze",
+"Hfbauman",
+"Allow high refresh rate"
+],
+[
+"com.waze",
+"Hfbauman",
+"Any audio app as a Waze audio partner"
+],
+[
+"com.waze",
+"Hfbauman",
+"Auto zoom"
+],
+[
+"com.waze",
+"Hfbauman",
+"Bigger alert pins"
+],
+[
+"com.waze",
+"Hfbauman",
+"Brief voice guidance"
+],
+[
+"com.waze",
+"Hfbauman",
+"Cameras & hazards"
+],
+[
+"com.waze",
+"Hfbauman",
+"Car map zoom"
+],
+[
+"com.waze",
+"Hfbauman",
+"Car trip screen text"
+],
+[
+"com.waze",
+"Hfbauman",
+"Change Waze icon"
+],
+[
+"com.waze",
+"Hfbauman",
+"Change package name"
+],
+[
+"com.waze",
+"Hfbauman",
+"Disable Play Store updates"
+],
+[
+"com.waze",
+"Hfbauman",
+"Driving assistant"
+],
+[
+"com.waze",
+"Hfbauman",
+"Enable police & enforcement alerts"
+],
+[
+"com.waze",
+"Hfbauman",
+"Extra map info"
+],
+[
+"com.waze",
+"Hfbauman",
+"Forsigh Waze Settings"
+],
+[
+"com.waze",
+"Hfbauman",
+"Hide recent destinations"
+],
+[
+"com.waze",
+"Hfbauman",
+"Instrument cluster support"
+],
+[
+"com.waze",
+"Hfbauman",
+"Keep Waze alive"
+],
+[
+"com.waze",
+"Hfbauman",
+"Lane guidance"
+],
+[
+"com.waze",
+"Hfbauman",
+"Launch screen background colour"
+],
+[
+"com.waze",
+"Hfbauman",
+"Live drive sharing"
+],
+[
+"com.waze",
+"Hfbauman",
+"New alert icons"
+],
+[
+"com.waze",
+"Hfbauman",
+"No duplicate car alerts"
+],
+[
+"com.waze",
+"Hfbauman",
+"No usage stats"
+],
+[
+"com.waze",
+"Hfbauman",
+"Picture-in-picture"
+],
+[
+"com.waze",
+"Hfbauman",
+"Remove ads"
+],
+[
+"com.waze",
+"Hfbauman",
+"Remove telemetry"
+],
+[
+"com.waze",
+"Hfbauman",
+"Rename app"
+],
+[
+"com.waze",
+"Hfbauman",
+"Resume drive prompt"
+],
+[
+"com.waze",
+"Hfbauman",
+"Show FPS counter"
+],
+[
+"com.waze",
+"Hfbauman",
+"Skip sign-in"
+],
+[
+"com.waze",
+"Hfbauman",
+"Smoother Android Auto map"
+],
+[
+"com.waze",
+"Hfbauman",
+"Speed cameras"
+],
+[
+"com.waze",
+"Hfbauman",
+"Speed limits"
+],
+[
+"com.waze",
+"Hfbauman",
+"Speedometer & limit sign"
+],
+[
+"com.waze",
+"Hfbauman",
+"Stop signs on the map"
+],
+[
+"com.waze",
+"Hfbauman",
+"Theme"
+],
+[
+"com.waze",
+"Hfbauman",
+"Traffic meter"
+],
+[
+"com.waze",
+"Hfbauman",
+"UI Themes"
+],
+[
+"com.waze",
+"Hfbauman",
+"Unlock driver moods"
+],
+[
+"com.waze",
+"Hfbauman",
+"YouTube Music as a Waze audio partner"
+],
+[
+"com.waze",
 "JohnInNL",
 "Alert distances"
 ],
@@ -107438,6 +108383,96 @@
 "com.wowsoftware.hidemyandroid",
 "Arsylk",
 "Unlock premium"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Collapsible code blocks"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Disable hot updates"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Extract chat text"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Extract native libraries"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Fill cut-off footers"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Hide adult story chats in Recents"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Hyperthymesia"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Inject JavaScript"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Install plugins from URLs"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Lore injector"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"My works tab instead of Kuji"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"No seasonal app icons"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Number chat turns"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Pin last-known-good bundle"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Redirect Cracker shop to web"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Show developer tools"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Spoof package name"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"User note AI"
 ],
 [
 "com.wunderground.android.weather",
@@ -112027,6 +113062,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Collapse chat header buttons"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Confirm before calling"
 ],
 [
@@ -112113,6 +113153,11 @@
 "com.zing.zalo",
 "Nezumi-2711",
 "Hide Discovery tab"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"Hide Me tab promotions"
 ],
 [
 "com.zing.zalo",
@@ -115977,6 +117022,11 @@
 [
 "dev.vodik7.atvtools",
 "GhostKnow",
+"Fix startup crash"
+],
+[
+"dev.vodik7.atvtools",
+"GhostKnow",
 "Remove data collection"
 ],
 [
@@ -116770,6 +117820,16 @@
 "Unlock Premium features"
 ],
 [
+"fr.chargeprice.app",
+"V4n1X",
+"Disable analytics and Crashlytics"
+],
+[
+"fr.chargeprice.app",
+"V4n1X",
+"Unlock Premium features"
+],
+[
 "fr.cityway.android.creaastuce",
 "Mubelotix",
 "Offline Validation Fix"
@@ -117513,6 +118573,11 @@
 "idm.internet.download.manager",
 "GinDoki19",
 "Remove ads and promotions"
+],
+[
+"idm.internet.download.manager",
+"GinDoki19",
+"Suppress browser setup prompts"
 ],
 [
 "idm.internet.download.manager",
@@ -120167,6 +121232,21 @@
 [
 "jp.naver.line.android",
 "Uta-a Linimal",
+"Font settings CMS popup"
+],
+[
+"jp.naver.line.android",
+"Uta-a Linimal",
+"Font settings entry"
+],
+[
+"jp.naver.line.android",
+"Uta-a Linimal",
+"Font subscription dialog"
+],
+[
+"jp.naver.line.android",
+"Uta-a Linimal",
 "Google sign-in via MicroG-RE"
 ],
 [
@@ -120327,6 +121407,11 @@
 [
 "jp.naver.line.android",
 "Uta-a Linimal",
+"Premium promotion in font settings"
+],
+[
+"jp.naver.line.android",
+"Uta-a Linimal",
 "Premium prompt in scroll preview"
 ],
 [
@@ -120412,6 +121497,11 @@
 [
 "jp.nicovideo.android",
 "AioiLight",
+"Block display ads"
+],
+[
+"jp.nicovideo.android",
+"AioiLight",
 "Block video ads"
 ],
 [
@@ -120423,6 +121513,11 @@
 "jp.nicovideo.android",
 "AioiLight",
 "Force PiP mode"
+],
+[
+"jp.nicovideo.android",
+"AioiLight",
+"Hide Shorts section"
 ],
 [
 "jp.nicovideo.android",
@@ -122003,6 +123098,36 @@
 "net.gtvbox.videoplayer",
 "Tikkamasalla",
 "Re-sign check (Vimu)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"All perks unlocked (own every perk)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Fort mod loader (JSON mods)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Frozen credits (infinite money)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Max level (unlock all equipment)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Max premium (REDCON 1 + 2 + 3)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Unlimited equipment (uncap ownership)"
 ],
 [
 "net.interpals",
@@ -123748,6 +124873,11 @@
 "org.barebrowser",
 "Brave",
 "Keep Bare Extensions Child Processes Alive"
+],
+[
+"org.barebrowser",
+"Ireetul",
+"Always lock Incognito"
 ],
 [
 "org.barebrowser",
@@ -129926,6 +131056,46 @@
 ],
 [
 "ru.vk.store",
+"PerfLite RuStore",
+"\u0418\u0441\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 Google Play \u0438\u0437 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0430\u043d\u0430\u043b\u0438\u0442\u0438\u043a\u0438 \u0438 \u0442\u0440\u0435\u043a\u0435\u0440\u043e\u0432"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u043e\u043a\u043d\u0430 \u0432\u0445\u043e\u0434\u0430 \u043f\u0440\u0438 \u0441\u043a\u0430\u0447\u0438\u0432\u0430\u043d\u0438\u0438"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0440\u0435\u043a\u043b\u0430\u043c\u044b"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0444\u043e\u043d\u043e\u0432\u043e\u0433\u043e \u0441\u043a\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f Kaspersky"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u0421\u043a\u0440\u044b\u0442\u0438\u0435 \u0438\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0446\u0435\u043d\u0442\u0440\u0430 \u0438 \u0432\u0435\u0431-\u0438\u0433\u0440"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u0421\u043a\u0440\u044b\u0442\u0438\u0435 \u0438\u0441\u0442\u043e\u0440\u0438\u0439"
+],
+[
+"ru.vk.store",
+"PerfLite RuStore",
+"\u0421\u043a\u0440\u044b\u0442\u0438\u0435 \u043f\u0440\u043e\u043c\u043e-\u0431\u0430\u043d\u043d\u0435\u0440\u043e\u0432 \u0438 \u043e\u043f\u0440\u043e\u0441\u043e\u0432"
+],
+[
+"ru.vk.store",
 "RuStore privacy",
 "Block remote network policy"
 ],
@@ -130903,6 +132073,56 @@
 "tageditor.automatictageditor.audiotagging.audioedit.mp3edit",
 "Mwbra130",
 "Enable Lifetime Pro"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Disable Impeller renderer"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Disable Play Store auto-updates"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Disable activity telemetry"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Disable in-app update prompts"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Fix notification channels"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Keep screen awake"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Material 3 Expressive UI"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Patches settings menu"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Remove dead permissions and harden privacy"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Unlock screen rotation and multi-window"
 ],
 [
 "tech.coddy.coddyapp",
@@ -132907,6 +134127,11 @@
 [
 "tv.twitch.android.app",
 "Twitchster",
+"Ask for streams as the Exo player"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
 "Black fullscreen side bars"
 ],
 [
@@ -132918,6 +134143,11 @@
 "tv.twitch.android.app",
 "Twitchster",
 "Compact landscape home"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Decline ad breaks"
 ],
 [
 "tv.twitch.android.app",
@@ -132968,6 +134198,16 @@
 "tv.twitch.android.app",
 "Twitchster",
 "Use full width in landscape"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Volume and brightness swipes"
+],
+[
+"tv.twitch.android.app",
+"Twitchster",
+"Watch streams signed out"
 ],
 [
 "tv.twitch.android.app",
@@ -133753,6 +134993,11 @@
 "wibuku.app.wibuku",
 "Fynnaly",
 "Premium"
+],
+[
+"widget.dd.com.overdrop.free",
+"HaiGH-Space",
+"Unlock Overdrop Pro"
 ],
 [
 "works.jubilee.timetree",
