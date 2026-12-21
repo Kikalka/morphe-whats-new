@@ -5190,6 +5190,26 @@
 "Prevent Play Store updates"
 ],
 [
+"app.aksports.live",
+"GinDoki19",
+"Hide playback controls at stream open"
+],
+[
+"app.aksports.live",
+"GinDoki19",
+"Improve Android TV playback controls"
+],
+[
+"app.aksports.live",
+"GinDoki19",
+"Pin favourite categories to the top"
+],
+[
+"app.aksports.live",
+"GinDoki19",
+"Remove ads & restrictions"
+],
+[
 "app.alextran.immich",
 "Titandrive",
 "Immich Catppuccin"
@@ -5607,6 +5627,11 @@
 [
 "app.seb3thehacker.gearslip",
 "DutchPharaoh",
+"Quiet chats"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
 "Sharper video"
 ],
 [
@@ -5708,6 +5733,11 @@
 "app.sevengrid",
 "AsrOfficialDev",
 "SevenGrid Pro"
+],
+[
+"app.simple.felicity",
+"Heval",
+"Enable Premium"
 ],
 [
 "app.simple.inure.play",
@@ -12142,6 +12172,11 @@
 [
 "com.apple.android.music",
 "Nich87",
+"Local smart playlists"
+],
+[
+"com.apple.android.music",
+"Nich87",
 "Lyrics editor"
 ],
 [
@@ -15822,6 +15857,11 @@
 [
 "com.brave.browser",
 "Heval",
+"External download manager"
+],
+[
+"com.brave.browser",
+"Heval",
 "Force copy and paste"
 ],
 [
@@ -16248,6 +16288,11 @@
 "com.brave.browser",
 "Zimza1abim",
 "Brave enable Origin premium"
+],
+[
+"com.brave.browser",
+"Zimza1abim",
+"Brave external downloader"
 ],
 [
 "com.brave.browser",
@@ -17288,6 +17333,16 @@
 "com.captha.didymoi",
 "Brokenn",
 "Remove ads"
+],
+[
+"com.captha.didymoi",
+"MightyMich",
+"Remove Viewing/Download Restrictions"
+],
+[
+"com.captha.didymoi",
+"MightyMich",
+"Unlock VIP"
 ],
 [
 "com.caracol.streaming",
@@ -19932,6 +19987,11 @@
 [
 "com.community.oneroom",
 "Hxreborn",
+"Copy debug info"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
 "Disable update prompts"
 ],
 [
@@ -20323,6 +20383,71 @@
 "com.crrepa.band.dafit",
 "Sayan201",
 "Remove ads"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"18dp Rounded Posters & Glass Edge Glow"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Account MOD Settings & Profile Glass"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Bottom Bar Downloads Tab"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Browse Default Sort: Newly Added"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Continue Watching Glass Menus & Filter"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Floating Liquid Glass NavBar & Search"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Liquid Glass Core"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Liquid Glass Player Controls & PiP"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Show Page, Episodes, Season Picker & Music Glass"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Skip Intro / Credits Translucent Glass"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Speed (0.25x-4x), Aspect Ratio & Gestures HUD"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Subtitle Drag, Pinch Resize & Auto-Lift"
+],
+[
+"com.crunchyroll.crunchyroid",
+"Awesome-Vaibhav",
+"Watch Screen Portrait Glass Details"
 ],
 [
 "com.crunchyroll.crunchyroid",
@@ -22168,6 +22293,11 @@
 "com.discogs.app",
 "Blurp76",
 "Skip legacy update screen"
+],
+[
+"com.discord",
+"10kx",
+"Lustcord"
 ],
 [
 "com.discord",
@@ -32962,7 +33092,17 @@
 [
 "com.facebook.lite",
 "Hushfacebook",
+"Download videos in Lite"
+],
+[
+"com.facebook.lite",
+"Hushfacebook",
 "Hide sponsored posts in Lite"
+],
+[
+"com.facebook.lite",
+"Hushfacebook",
+"Video controls in Lite"
 ],
 [
 "com.facebook.lite",
@@ -52090,6 +52230,11 @@
 "Skip startup video"
 ],
 [
+"com.halfbrick.fruitninja",
+"WunderWungiel",
+"Fix high refresh rate speed"
+],
+[
 "com.halfbrick.fruitninjafree",
 "byehi98",
 "Free Ad Rewards"
@@ -52658,6 +52803,16 @@
 "com.holandastudios.yourlife",
 "Rimixyz",
 "Unlock premium"
+],
+[
+"com.hotwired.mec",
+"Hfbauman",
+"Android Auto support"
+],
+[
+"com.hotwired.mec",
+"Hfbauman",
+"Change package name"
 ],
 [
 "com.ht.news",
@@ -57758,6 +57913,11 @@
 "com.instagram.android",
 "Sayan201 Instagram",
 "Remove empty bottom space"
+],
+[
+"com.instagram.android",
+"Sayan201 Instagram",
+"Reset refresh pull"
 ],
 [
 "com.instagram.android",
@@ -64665,6 +64825,21 @@
 "Remove ads"
 ],
 [
+"com.lemurbrowser.exts",
+"Heval",
+"Disable ads"
+],
+[
+"com.lemurbrowser.exts",
+"Heval",
+"Disable telemetry"
+],
+[
+"com.lemurbrowser.exts",
+"Heval",
+"External download manager"
+],
+[
 "com.lernr.app",
 "Hxreborn",
 "Disable tracking"
@@ -69127,6 +69302,11 @@
 [
 "com.lonelycatgames.Xplore",
 "Hxreborn",
+"Disable tracking"
+],
+[
+"com.lonelycatgames.Xplore",
+"Hxreborn",
 "GmsCore support"
 ],
 [
@@ -69628,6 +69808,11 @@
 "com.maxgames.stickwarlegacy",
 "AFFiNE",
 "Remove Google Play requirement"
+],
+[
+"com.maxgames.stickwarlegacy",
+"Legendsciber",
+"Stick War: Legacy Remove Google Play Requirement"
 ],
 [
 "com.maxmpz.audioplayer",
@@ -80020,6 +80205,16 @@
 "Unlock tier-locked icons"
 ],
 [
+"com.pro.cricpk",
+"GinDoki19",
+"Hide playback controls at stream open"
+],
+[
+"com.pro.cricpk",
+"GinDoki19",
+"Remove ads & restrictions"
+],
+[
 "com.pro.cricztv",
 "GinDoki19",
 "Hide playback controls at stream open"
@@ -81083,6 +81278,11 @@
 "com.quora.android",
 "JoFSlash Quora",
 "Text size"
+],
+[
+"com.qustodio.family.parental.control.app.screentime",
+"Parideboy",
+"Unlock Premium"
 ],
 [
 "com.quvideo.vivacut",
@@ -82247,6 +82447,16 @@
 [
 "com.reddit.frontpage",
 "NullFieldLoop Reddit",
+"Add/restore r/all feed"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
+"Add/restore r/all in sidebar"
+],
+[
+"com.reddit.frontpage",
+"NullFieldLoop Reddit",
 "Change app name"
 ],
 [
@@ -82358,6 +82568,11 @@
 "com.reddit.frontpage",
 "Warleysr Reddit",
 "Block NSFW content"
+],
+[
+"com.reddit.frontpage",
+"Warleysr Reddit",
+"Remove download option"
 ],
 [
 "com.reddit.frontpage",
@@ -87377,6 +87592,21 @@
 [
 "com.snapchat.android",
 "Josselinonduty",
+"AMOLED dark theme"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
+"Camera selection"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
+"Default tab"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
 "Disable ads"
 ],
 [
@@ -87393,6 +87623,11 @@
 "com.snapchat.android",
 "Josselinonduty",
 "Hide Team Snapchat"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
+"Patch settings"
 ],
 [
 "com.snapchat.android",
@@ -87948,6 +88183,11 @@
 "com.soundcloud.android",
 "2kshoka",
 "Hide Message icon"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
+"Hide plus icon"
 ],
 [
 "com.soundcloud.android",
@@ -88557,6 +88797,11 @@
 [
 "com.soundcloud.android",
 "NQL",
+"Hide player menu items"
+],
+[
+"com.soundcloud.android",
+"NQL",
 "Hide settings items"
 ],
 [
@@ -88583,6 +88828,11 @@
 "com.soundcloud.android",
 "NQL",
 "Realtime miniplayer audio visualizer"
+],
+[
+"com.soundcloud.android",
+"NQL",
+"Reduce UI lag"
 ],
 [
 "com.soundcloud.android",
@@ -92260,6 +92510,11 @@
 "Remove ads"
 ],
 [
+"com.swiftsoft.anixartd",
+"Saneclacibos19",
+"Remove telemetry"
+],
+[
 "com.swiftsofts.rokuremote",
 "Mwbra130",
 "Enable Pro"
@@ -93413,6 +93668,11 @@
 "com.theemulator.citra",
 "Hxreborn",
 "Remove ads"
+],
+[
+"com.theemulator.citra",
+"Hxreborn",
+"Remove startup prompts"
 ],
 [
 "com.thehomedepot",
@@ -97447,6 +97707,11 @@
 [
 "com.truecaller",
 "Heval",
+"Hide typing status"
+],
+[
+"com.truecaller",
+"Heval",
 "Patch settings"
 ],
 [
@@ -97458,6 +97723,11 @@
 "com.truecaller",
 "Heval",
 "Privacy defaults"
+],
+[
+"com.truecaller",
+"Heval",
+"Private read receipts"
 ],
 [
 "com.truecaller",
@@ -103963,6 +104233,11 @@
 "com.waccliu.taiwanrail",
 "Pigfoot",
 "RailsGo: Skip Google Play install check"
+],
+[
+"com.wakeup.howear",
+"MightyMich",
+"Unlock VIP"
 ],
 [
 "com.wakeup.howear",
@@ -115696,6 +115971,21 @@
 ],
 [
 "dev.vodik7.atvtools",
+"GhostKnow",
+"Disable ads"
+],
+[
+"dev.vodik7.atvtools",
+"GhostKnow",
+"Remove data collection"
+],
+[
+"dev.vodik7.atvtools",
+"GhostKnow",
+"Unlock Pro"
+],
+[
+"dev.vodik7.atvtools",
 "Hxreborn",
 "Unlock premium"
 ],
@@ -120382,6 +120672,11 @@
 [
 "kr.co.devstory.vocat",
 "Hxreborn",
+"Disable tracking"
+],
+[
+"kr.co.devstory.vocat",
+"Hxreborn",
 "Unlock premium"
 ],
 [
@@ -120913,6 +121208,11 @@
 "me.ash.reader",
 "Pengusto",
 "Import nested OPML feeds"
+],
+[
+"me.bluemail.mail",
+"Heval",
+"Clean tracking links"
 ],
 [
 "me.bluemail.mail",
@@ -124097,7 +124397,17 @@
 [
 "org.mozilla.firefox",
 "Dusk-Beep",
+"Enable about:config"
+],
+[
+"org.mozilla.firefox",
+"Dusk-Beep",
 "Protect LeechBlock NG"
+],
+[
+"org.mozilla.firefox",
+"Dusk-Beep",
+"Remove bloat"
 ],
 [
 "org.mozilla.firefox",
@@ -124233,6 +124543,11 @@
 "org.mozilla.focus",
 "Heval",
 "Enable about:config"
+],
+[
+"org.mozilla.focus",
+"Heval",
+"External download manager"
 ],
 [
 "org.mozilla.focus",
@@ -128090,6 +128405,16 @@
 "Unlock premium"
 ],
 [
+"pl.edu.vulcan.hebe.ce",
+"WunderWungiel",
+"Load messages from the web portal"
+],
+[
+"pl.edu.vulcan.hebe.ce",
+"WunderWungiel",
+"Unlock premium"
+],
+[
 "pl.guteklabs.phototime",
 "Riky",
 "Unlock Premium"
@@ -129908,6 +130233,11 @@
 "ru.yandex.music",
 "Ser1-1y",
 "\u0421\u043a\u0440\u044b\u0442\u044c \u0440\u0435\u043a\u043b\u0430\u043c\u0443 \u0438 \u043f\u0440\u043e\u043c\u043e"
+],
+[
+"ru.yandex.music",
+"Ser1-1y",
+"\u0421\u0442\u0430\u0442\u0443\u0441 \u0432 Discord"
 ],
 [
 "ru.yandex.music",
