@@ -4842,6 +4842,11 @@
 [
 "ai.perplexity.app.android",
 "Hxreborn",
+"Hide assistant promotions"
+],
+[
+"ai.perplexity.app.android",
+"Hxreborn",
 "Hide composer buttons"
 ],
 [
@@ -7812,6 +7817,11 @@
 [
 "cn.wps.moffice_eng",
 "HaiGH-Space",
+"MicroG Support"
+],
+[
+"cn.wps.moffice_eng",
+"HaiGH-Space",
 "MicroG Support (Manifest)"
 ],
 [
@@ -8893,6 +8903,11 @@
 "com.adguard.android",
 "Heval",
 "Log filter update errors"
+],
+[
+"com.adguard.android",
+"Heval",
+"Retry failed filter downloads"
 ],
 [
 "com.adguard.android",
@@ -12303,6 +12318,11 @@
 "com.apple.android.music",
 "Nich87",
 "Immersive player"
+],
+[
+"com.apple.android.music",
+"Nich87",
+"Keep playback controls visible in lyrics"
 ],
 [
 "com.apple.android.music",
@@ -16797,6 +16817,11 @@
 [
 "com.burockgames.timeclocker",
 "Mben25",
+"Custom icon"
+],
+[
+"com.burockgames.timeclocker",
+"Mben25",
 "Debug QR pairing path"
 ],
 [
@@ -16872,6 +16897,11 @@
 [
 "com.burockgames.timeclocker",
 "Mben25",
+"Remove Tell us about yourself"
+],
+[
+"com.burockgames.timeclocker",
+"Mben25",
 "Remove data collection opt-out"
 ],
 [
@@ -16883,6 +16913,11 @@
 "com.burockgames.timeclocker",
 "Mben25",
 "Remove pair devices banner"
+],
+[
+"com.burockgames.timeclocker",
+"Mben25",
+"Remove rating and survey popups"
 ],
 [
 "com.burockgames.timeclocker",
@@ -18972,6 +19007,11 @@
 [
 "com.chesspatterns.app",
 "HaiGH-Space",
+"MicroG Support"
+],
+[
+"com.chesspatterns.app",
+"HaiGH-Space",
 "Remove PairIP Protection"
 ],
 [
@@ -18998,6 +19038,11 @@
 "com.chineseskill",
 "HaiGH-Space",
 "MicroG Auth & Play Services Bypass"
+],
+[
+"com.chineseskill",
+"HaiGH-Space",
+"MicroG Support"
 ],
 [
 "com.chineseskill",
@@ -19462,6 +19507,16 @@
 [
 "com.cloudflare.onedotonedotonedotone",
 "Toidicakhia",
+"Bypass manage-devices gate"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Custom DNS resolver host"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
 "Disable Analytics / Telemetry"
 ],
 [
@@ -19482,12 +19537,62 @@
 [
 "com.cloudflare.onedotonedotonedotone",
 "Toidicakhia",
+"Disable crash reporting"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Disable update nag"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Endpoint overrides"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Force Families block type"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Hide upsell and referral UI"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Managed device posture bypass"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Post-quantum toggle"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Quiet VPN notification"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
 "Spoof WARP+ Unlimited UI"
 ],
 [
 "com.cloudflare.onedotonedotonedotone",
 "Toidicakhia",
 "Spoof WARP+ unlimited UI"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Tunnel protocol picker"
+],
+[
+"com.cloudflare.onedotonedotonedotone",
+"Toidicakhia",
+"Unlock managed connection modes"
 ],
 [
 "com.cloudflare.onedotonedotonedotone",
@@ -20178,6 +20283,11 @@
 "com.community.oneroom",
 "Hxreborn",
 "Save downloads to phone"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
+"Spoof idle data sharing"
 ],
 [
 "com.community.oneroom",
@@ -22492,7 +22602,1167 @@
 [
 "com.discord",
 "10kx",
+"Account switcher"
+],
+[
+"com.discord",
+"10kx",
+"Alert when you're removed"
+],
+[
+"com.discord",
+"10kx",
+"Always trust links and files"
+],
+[
+"com.discord",
+"10kx",
+"Anonymous file names"
+],
+[
+"com.discord",
+"10kx",
+"Anonymous upload"
+],
+[
+"com.discord",
+"10kx",
+"App lock"
+],
+[
+"com.discord",
+"10kx",
+"Audio player and transcripts"
+],
+[
+"com.discord",
+"10kx",
+"Auto react"
+],
+[
+"com.discord",
+"10kx",
+"Avatar zoom"
+],
+[
+"com.discord",
+"10kx",
+"Avatars in mentions"
+],
+[
+"com.discord",
+"10kx",
+"Badge display"
+],
+[
+"com.discord",
+"10kx",
+"Ban reasons"
+],
+[
+"com.discord",
+"10kx",
+"Banners in Do Not Disturb"
+],
+[
+"com.discord",
+"10kx",
+"Better YouTube embeds"
+],
+[
+"com.discord",
+"10kx",
+"Better forwards"
+],
+[
+"com.discord",
+"10kx",
+"Better poll details"
+],
+[
+"com.discord",
+"10kx",
+"Better search"
+],
+[
+"com.discord",
+"10kx",
+"Better sessions"
+],
+[
+"com.discord",
+"10kx",
+"Bigger voice profile pictures"
+],
+[
+"com.discord",
+"10kx",
+"Blur age-restricted media"
+],
+[
+"com.discord",
+"10kx",
+"Bring back Tenor GIFs"
+],
+[
+"com.discord",
+"10kx",
+"Bulk delete messages"
+],
+[
+"com.discord",
+"10kx",
+"Calculator"
+],
+[
+"com.discord",
+"10kx",
+"Call timer"
+],
+[
+"com.discord",
+"10kx",
+"Character counter"
+],
+[
+"com.discord",
+"10kx",
+"Clean channel names"
+],
+[
+"com.discord",
+"10kx",
+"Clean links"
+],
+[
+"com.discord",
+"10kx",
+"Client diagnostics"
+],
+[
+"com.discord",
+"10kx",
+"Clone emojis and stickers"
+],
+[
+"com.discord",
+"10kx",
+"Clone servers"
+],
+[
+"com.discord",
+"10kx",
+"Colorblind-friendly status"
+],
+[
+"com.discord",
+"10kx",
+"Complete Quests automatically"
+],
+[
+"com.discord",
+"10kx",
+"Complete badges automatically"
+],
+[
+"com.discord",
+"10kx",
+"Compress big files"
+],
+[
+"com.discord",
+"10kx",
+"Content warnings"
+],
+[
+"com.discord",
+"10kx",
+"Copy emoji markdown"
+],
+[
+"com.discord",
+"10kx",
+"Copy file contents"
+],
+[
+"com.discord",
+"10kx",
+"Copy profile bios"
+],
+[
+"com.discord",
+"10kx",
+"Copy profile colors"
+],
+[
+"com.discord",
+"10kx",
+"Copy status links"
+],
+[
+"com.discord",
+"10kx",
+"Copy sticker links"
+],
+[
+"com.discord",
+"10kx",
+"Copy user links"
+],
+[
+"com.discord",
+"10kx",
+"Crash assistant"
+],
+[
+"com.discord",
+"10kx",
+"Custom DNS"
+],
+[
+"com.discord",
+"10kx",
+"Custom activity"
+],
+[
+"com.discord",
+"10kx",
+"Custom branding"
+],
+[
+"com.discord",
+"10kx",
+"Custom idle time"
+],
+[
+"com.discord",
+"10kx",
+"Custom profile"
+],
+[
+"com.discord",
+"10kx",
+"Custom profile picture"
+],
+[
+"com.discord",
+"10kx",
+"Custom sounds"
+],
+[
+"com.discord",
+"10kx",
+"Custom themes"
+],
+[
+"com.discord",
+"10kx",
+"Custom user colors"
+],
+[
+"com.discord",
+"10kx",
+"DeArrow YouTube titles"
+],
+[
+"com.discord",
+"10kx",
+"Decode and encode"
+],
+[
+"com.discord",
+"10kx",
+"Decor decorations"
+],
+[
+"com.discord",
+"10kx",
+"Default invite settings"
+],
+[
+"com.discord",
+"10kx",
+"Dice and random"
+],
+[
+"com.discord",
+"10kx",
+"Disable advertising identifiers"
+],
+[
+"com.discord",
+"10kx",
+"Disable analytics"
+],
+[
+"com.discord",
+"10kx",
+"Disable crash reporting"
+],
+[
+"com.discord",
+"10kx",
+"Disable install attribution"
+],
+[
+"com.discord",
+"10kx",
+"Disable telemetry and touch logging"
+],
+[
+"com.discord",
+"10kx",
+"Don't limit me"
+],
+[
+"com.discord",
+"10kx",
+"Double-tap to reply"
+],
+[
+"com.discord",
+"10kx",
+"Download attachments"
+],
+[
+"com.discord",
+"10kx",
+"Download avatar and banner"
+],
+[
+"com.discord",
+"10kx",
+"Download voice messages"
+],
+[
+"com.discord",
+"10kx",
+"Dynamic Island"
+],
+[
+"com.discord",
+"10kx",
+"Edit messages on this phone"
+],
+[
+"com.discord",
+"10kx",
+"Edit servers locally"
+],
+[
+"com.discord",
+"10kx",
+"Edit users locally"
+],
+[
+"com.discord",
+"10kx",
+"Expand the message bar"
+],
+[
+"com.discord",
+"10kx",
+"Fake DM"
+],
+[
+"com.discord",
+"10kx",
+"Fake account"
+],
+[
+"com.discord",
+"10kx",
+"Fake connection"
+],
+[
+"com.discord",
+"10kx",
+"Fake deafen"
+],
+[
+"com.discord",
+"10kx",
+"Fake edit"
+],
+[
+"com.discord",
+"10kx",
+"Fake friends"
+],
+[
+"com.discord",
+"10kx",
+"Fake message"
+],
+[
+"com.discord",
+"10kx",
+"Fake reaction"
+],
+[
+"com.discord",
+"10kx",
+"Fake system message"
+],
+[
+"com.discord",
+"10kx",
+"Fake tag"
+],
+[
+"com.discord",
+"10kx",
+"Fake typing"
+],
+[
+"com.discord",
+"10kx",
+"Fast delete channels"
+],
+[
+"com.discord",
+"10kx",
+"Favourite any image or video"
+],
+[
+"com.discord",
+"10kx",
+"Favourite emojis first"
+],
+[
+"com.discord",
+"10kx",
+"Fix Spotify embeds"
+],
+[
+"com.discord",
+"10kx",
+"Fix link previews"
+],
+[
+"com.discord",
+"10kx",
+"Fix reply previews"
+],
+[
+"com.discord",
+"10kx",
+"Fix unknown mentions"
+],
+[
+"com.discord",
+"10kx",
+"Follow a voice user"
+],
+[
+"com.discord",
+"10kx",
+"Friend activity log"
+],
+[
+"com.discord",
+"10kx",
+"Friend invite links"
+],
+[
+"com.discord",
+"10kx",
+"Friend tags and ranks"
+],
+[
+"com.discord",
+"10kx",
+"Full-screen chat in landscape"
+],
+[
+"com.discord",
+"10kx",
+"GIF collections"
+],
+[
+"com.discord",
+"10kx",
+"Garbage message nonce"
+],
+[
+"com.discord",
+"10kx",
+"GitHub repos on profiles"
+],
+[
+"com.discord",
+"10kx",
+"Hide blocked or ignored messages"
+],
+[
+"com.discord",
+"10kx",
+"Hide disabled emojis"
+],
+[
+"com.discord",
+"10kx",
+"Hide media"
+],
+[
+"com.discord",
+"10kx",
+"Hide profile themes"
+],
+[
+"com.discord",
+"10kx",
+"Hide rich presence"
+],
+[
+"com.discord",
+"10kx",
+"Hide servers"
+],
+[
+"com.discord",
+"10kx",
+"Hide typing indicator"
+],
+[
+"com.discord",
+"10kx",
+"Hide words and people"
+],
+[
+"com.discord",
+"10kx",
+"Highlight Discord staff"
+],
+[
+"com.discord",
+"10kx",
+"Highlight links"
+],
+[
+"com.discord",
+"10kx",
+"HypeSquad house"
+],
+[
+"com.discord",
+"10kx",
+"Icon packs"
+],
+[
+"com.discord",
+"10kx",
+"Icon viewer"
+],
+[
+"com.discord",
+"10kx",
+"Image zoom"
+],
+[
+"com.discord",
+"10kx",
+"Impersonate locally"
+],
+[
+"com.discord",
+"10kx",
+"Invite details"
+],
+[
+"com.discord",
+"10kx",
+"Jump to first message"
+],
+[
+"com.discord",
+"10kx",
+"Keep Bluetooth audio clear in calls"
+],
+[
+"com.discord",
+"10kx",
+"Keep current channel"
+],
+[
+"com.discord",
+"10kx",
+"Keep deleted messages"
+],
+[
+"com.discord",
+"10kx",
+"Keep media playing"
+],
+[
+"com.discord",
+"10kx",
+"Krisp control"
+],
+[
+"com.discord",
+"10kx",
+"Last active"
+],
+[
+"com.discord",
+"10kx",
+"Leave group DMs silently"
+],
+[
+"com.discord",
+"10kx",
+"Levantine"
+],
+[
+"com.discord",
+"10kx",
+"Listen along"
+],
+[
+"com.discord",
+"10kx",
+"Load full-quality images"
+],
+[
+"com.discord",
+"10kx",
 "Lustcord"
+],
+[
+"com.discord",
+"10kx",
+"Lustcord button on profile bar"
+],
+[
+"com.discord",
+"10kx",
+"Lustcord settings"
+],
+[
+"com.discord",
+"10kx",
+"Magnet link details"
+],
+[
+"com.discord",
+"10kx",
+"Make GIFs from media"
+],
+[
+"com.discord",
+"10kx",
+"Markdown and code tools"
+],
+[
+"com.discord",
+"10kx",
+"Material You colors"
+],
+[
+"com.discord",
+"10kx",
+"Message colors"
+],
+[
+"com.discord",
+"10kx",
+"Message highlights"
+],
+[
+"com.discord",
+"10kx",
+"Message streaks"
+],
+[
+"com.discord",
+"10kx",
+"Mimic"
+],
+[
+"com.discord",
+"10kx",
+"Music player bar"
+],
+[
+"com.discord",
+"10kx",
+"Mute servers you join"
+],
+[
+"com.discord",
+"10kx",
+"Mutual group DMs"
+],
+[
+"com.discord",
+"10kx",
+"No push to talk"
+],
+[
+"com.discord",
+"10kx",
+"No typing animation"
+],
+[
+"com.discord",
+"10kx",
+"OSINT toolkit"
+],
+[
+"com.discord",
+"10kx",
+"Pastel name colors"
+],
+[
+"com.discord",
+"10kx",
+"Pause invites"
+],
+[
+"com.discord",
+"10kx",
+"Peek at linked messages"
+],
+[
+"com.discord",
+"10kx",
+"People's time zones"
+],
+[
+"com.discord",
+"10kx",
+"Permissions viewer"
+],
+[
+"com.discord",
+"10kx",
+"Pin DMs"
+],
+[
+"com.discord",
+"10kx",
+"Pin messages on this phone"
+],
+[
+"com.discord",
+"10kx",
+"Platform & device spoof"
+],
+[
+"com.discord",
+"10kx",
+"Polish wording"
+],
+[
+"com.discord",
+"10kx",
+"Preview linked messages"
+],
+[
+"com.discord",
+"10kx",
+"Preview message"
+],
+[
+"com.discord",
+"10kx",
+"Preview servers without joining"
+],
+[
+"com.discord",
+"10kx",
+"Preview zip files"
+],
+[
+"com.discord",
+"10kx",
+"Project Sekai stickers"
+],
+[
+"com.discord",
+"10kx",
+"Quote messages"
+],
+[
+"com.discord",
+"10kx",
+"Reaction tools"
+],
+[
+"com.discord",
+"10kx",
+"Read all button"
+],
+[
+"com.discord",
+"10kx",
+"Rejoin voice channel"
+],
+[
+"com.discord",
+"10kx",
+"Remind me"
+],
+[
+"com.discord",
+"10kx",
+"Remove anything"
+],
+[
+"com.discord",
+"10kx",
+"Remove hidden characters"
+],
+[
+"com.discord",
+"10kx",
+"Reply history"
+],
+[
+"com.discord",
+"10kx",
+"Reply without pinging"
+],
+[
+"com.discord",
+"10kx",
+"Restore link previews"
+],
+[
+"com.discord",
+"10kx",
+"Reveal all spoilers"
+],
+[
+"com.discord",
+"10kx",
+"Reverse image search"
+],
+[
+"com.discord",
+"10kx",
+"Save favourite GIF links"
+],
+[
+"com.discord",
+"10kx",
+"Scam link warnings"
+],
+[
+"com.discord",
+"10kx",
+"Search favourite GIFs your way"
+],
+[
+"com.discord",
+"10kx",
+"Search servers and channels"
+],
+[
+"com.discord",
+"10kx",
+"Search this message"
+],
+[
+"com.discord",
+"10kx",
+"Secret messages"
+],
+[
+"com.discord",
+"10kx",
+"Send Nitro stickers and emojis as links"
+],
+[
+"com.discord",
+"10kx",
+"Send audio as voice messages"
+],
+[
+"com.discord",
+"10kx",
+"Send embeds"
+],
+[
+"com.discord",
+"10kx",
+"Send long messages"
+],
+[
+"com.discord",
+"10kx",
+"Send trail"
+],
+[
+"com.discord",
+"10kx",
+"Server info"
+],
+[
+"com.discord",
+"10kx",
+"Settings for new servers"
+],
+[
+"com.discord",
+"10kx",
+"Show device indicators"
+],
+[
+"com.discord",
+"10kx",
+"Show file sizes when attaching"
+],
+[
+"com.discord",
+"10kx",
+"Show hidden channels"
+],
+[
+"com.discord",
+"10kx",
+"Show hidden things"
+],
+[
+"com.discord",
+"10kx",
+"Show image file names"
+],
+[
+"com.discord",
+"10kx",
+"Show image links"
+],
+[
+"com.discord",
+"10kx",
+"Show owner and mod tags"
+],
+[
+"com.discord",
+"10kx",
+"Show pronouns"
+],
+[
+"com.discord",
+"10kx",
+"Show timeout duration"
+],
+[
+"com.discord",
+"10kx",
+"Show usernames"
+],
+[
+"com.discord",
+"10kx",
+"Show your token"
+],
+[
+"com.discord",
+"10kx",
+"Silent group calls"
+],
+[
+"com.discord",
+"10kx",
+"Silent message toggle"
+],
+[
+"com.discord",
+"10kx",
+"Skip age-restricted prompts"
+],
+[
+"com.discord",
+"10kx",
+"Skip delete confirmation"
+],
+[
+"com.discord",
+"10kx",
+"Skip pin confirmation"
+],
+[
+"com.discord",
+"10kx",
+"Skip server onboarding"
+],
+[
+"com.discord",
+"10kx",
+"Status presets"
+],
+[
+"com.discord",
+"10kx",
+"Stay in idle calls"
+],
+[
+"com.discord",
+"10kx",
+"Sticky voice channel"
+],
+[
+"com.discord",
+"10kx",
+"Stop auto unread"
+],
+[
+"com.discord",
+"10kx",
+"Stream shield"
+],
+[
+"com.discord",
+"10kx",
+"Tap mentions to open profiles"
+],
+[
+"com.discord",
+"10kx",
+"Text replace"
+],
+[
+"com.discord",
+"10kx",
+"Tidal embeds"
+],
+[
+"com.discord",
+"10kx",
+"Timestamp tools"
+],
+[
+"com.discord",
+"10kx",
+"Tone indicators"
+],
+[
+"com.discord",
+"10kx",
+"Translate messages"
+],
+[
+"com.discord",
+"10kx",
+"Typing friends"
+],
+[
+"com.discord",
+"10kx",
+"USRBG banners"
+],
+[
+"com.discord",
+"10kx",
+"Unit converter"
+],
+[
+"com.discord",
+"10kx",
+"Unlock Discord experiments"
+],
+[
+"com.discord",
+"10kx",
+"Unlock Nitro themes"
+],
+[
+"com.discord",
+"10kx",
+"Unlock app icons"
+],
+[
+"com.discord",
+"10kx",
+"Upload big files"
+],
+[
+"com.discord",
+"10kx",
+"Use your phone's emojis"
+],
+[
+"com.discord",
+"10kx",
+"Use your phone's font"
+],
+[
+"com.discord",
+"10kx",
+"User activity notifications"
+],
+[
+"com.discord",
+"10kx",
+"User and server reviews"
+],
+[
+"com.discord",
+"10kx",
+"View raw data"
+],
+[
+"com.discord",
+"10kx",
+"Voice channel log"
+],
+[
+"com.discord",
+"10kx",
+"Voice channel options"
+],
+[
+"com.discord",
+"10kx",
+"Voice stats"
+],
+[
+"com.discord",
+"10kx",
+"Voice volume per person"
+],
+[
+"com.discord",
+"10kx",
+"Wait for a slot"
+],
+[
+"com.discord",
+"10kx",
+"Warn before sending personal info"
+],
+[
+"com.discord",
+"10kx",
+"Watch a person"
+],
+[
+"com.discord",
+"10kx",
+"WebRTC leak check"
+],
+[
+"com.discord",
+"10kx",
+"Who is this?"
+],
+[
+"com.discord",
+"10kx",
+"Who joined"
+],
+[
+"com.discord",
+"10kx",
+"Who's watching"
+],
+[
+"com.discord",
+"10kx",
+"xFall effects"
 ],
 [
 "com.discord",
@@ -24408,6 +25678,11 @@
 "com.discord",
 "FyfixCOM Fifix",
 "Share message as quote"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Sharp emoji corners"
 ],
 [
 "com.discord",
@@ -29978,6 +31253,11 @@
 "com.eartraining.pitchtrainer",
 "HaiGH-Space",
 "MicroG Auth & Play Services Bypass"
+],
+[
+"com.eartraining.pitchtrainer",
+"HaiGH-Space",
+"MicroG Support"
 ],
 [
 "com.eartraining.pitchtrainer",
@@ -45956,6 +47236,36 @@
 ],
 [
 "com.google.android.googlequicksearchbox",
+"Jigar",
+"Hide disclaimers and upsells (Gemini)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Jigar",
+"Native Jigar Morphe settings (Gemini)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Jigar",
+"Unlock Gemini web features"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Jigar",
+"Unlock all-region features (Gemini)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Jigar",
+"Unlock media generation tools (Gemini)"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Jigar",
+"Unlock mode picker (Gemini)"
+],
+[
+"com.google.android.googlequicksearchbox",
 "Johannes7k75",
 "Allow work profile"
 ],
@@ -46513,6 +47823,11 @@
 "com.google.android.inputmethod.latin",
 "Eggmasonvalue",
 "Cloud/Local Dictation Backend"
+],
+[
+"com.google.android.inputmethod.latin",
+"Eggmasonvalue",
+"Faithful Mode"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -53761,6 +55076,36 @@
 ],
 [
 "com.imdb.mobile",
+"Hyzor",
+"Block tracking"
+],
+[
+"com.imdb.mobile",
+"Hyzor",
+"Disable Braze"
+],
+[
+"com.imdb.mobile",
+"Hyzor",
+"GmsCore support"
+],
+[
+"com.imdb.mobile",
+"Hyzor",
+"Hide ads"
+],
+[
+"com.imdb.mobile",
+"Hyzor",
+"Hide rating prompt"
+],
+[
+"com.imdb.mobile",
+"Hyzor",
+"Remove unneeded permissions"
+],
+[
+"com.imdb.mobile",
 "JoFSlash",
 "Block tracking"
 ],
@@ -60412,6 +61757,11 @@
 [
 "com.instagram.barcelona",
 "HushThreads",
+"Hide live chats"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
 "Hide notification prompts"
 ],
 [
@@ -60498,6 +61848,11 @@
 "com.instagram.barcelona",
 "HushThreads",
 "Show exact post times"
+],
+[
+"com.instagram.barcelona",
+"HushThreads",
+"Skip analytics batch alarm"
 ],
 [
 "com.instagram.barcelona",
@@ -61282,6 +62637,11 @@
 [
 "com.inverseai.video_converter",
 "HaiGH-Space",
+"MicroG Support"
+],
+[
+"com.inverseai.video_converter",
+"HaiGH-Space",
 "Unlock Pro"
 ],
 [
@@ -61323,6 +62683,16 @@
 "com.iptvprostreamplayer.v1.fr",
 "IPTV",
 "Unlock Pro (IPTV)"
+],
+[
+"com.isaakhanimann.journal",
+"Stimfree",
+"Bypass PairIP license check"
+],
+[
+"com.isaakhanimann.journal",
+"Stimfree",
+"Unlock premium"
 ],
 [
 "com.isarinteractive.skat.android.ad",
@@ -61823,6 +63193,11 @@
 "com.joytunes.simplypiano",
 "HaiGH-Space",
 "MicroG Auth & Play Services Bypass"
+],
+[
+"com.joytunes.simplypiano",
+"HaiGH-Space",
+"MicroG Support"
 ],
 [
 "com.joytunes.simplypiano",
@@ -64152,6 +65527,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Customize the comment navigation bar"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Disable Sync for Lemmy bottom sheet"
 ],
 [
@@ -64163,6 +65543,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Drag pictures into other apps"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Expressive look"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -64312,6 +65697,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Load full-size ImgBB pictures"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Load threads whose text contains a dollar sign"
 ],
 [
@@ -64443,6 +65833,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Show a hidden profile from the archive"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Show a posted comment straight away"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -70150,6 +71545,11 @@
 "MicroG Auth & Play Services Bypass"
 ],
 [
+"com.mapswithme.maps.pro",
+"HaiGH-Space",
+"MicroG Support"
+],
+[
 "com.marcgg.boxing",
 "Mwbra130",
 "Bypass PairIP license check"
@@ -70248,6 +71648,11 @@
 "com.maxgames.stickwarlegacy",
 "AFFiNE",
 "Remove Google Play requirement"
+],
+[
+"com.maxgames.stickwarlegacy",
+"Legendsciber",
+"Stick War: Legacy Free IAP"
 ],
 [
 "com.maxgames.stickwarlegacy",
@@ -71237,6 +72642,11 @@
 [
 "com.microsoft.bing",
 "Ezorith",
+"Morphe Settings"
+],
+[
+"com.microsoft.bing",
+"Ezorith",
 "Remove wallpaper watermark"
 ],
 [
@@ -72008,6 +73418,11 @@
 "com.mobilefootie.wc2010",
 "Heval",
 "Colour-blind palette"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
+"Default match tab"
 ],
 [
 "com.mobilefootie.wc2010",
@@ -80185,6 +81600,16 @@
 "Scrobbling Last.fm"
 ],
 [
+"com.piyush.music",
+"SimpleDevPerson",
+"Tag ReplayGain"
+],
+[
+"com.piyush.music",
+"SimpleDevPerson",
+"Test ABX e compressione"
+],
+[
 "com.piyush.pie",
 "AsrOfficialDev",
 "Sensu Pro"
@@ -83008,6 +84433,11 @@
 "com.reddit.frontpage",
 "Ineednotitle",
 "Unlock Premium"
+],
+[
+"com.reddit.frontpage",
+"Kryptobolt07",
+"Copy post text"
 ],
 [
 "com.reddit.frontpage",
@@ -86977,6 +88407,11 @@
 [
 "com.scores365",
 "Heval",
+"Disable telemetry"
+],
+[
+"com.scores365",
+"Heval",
 "Disable update prompts"
 ],
 [
@@ -87003,6 +88438,11 @@
 "com.scores365",
 "Heval",
 "Hide main tabs"
+],
+[
+"com.scores365",
+"Heval",
+"Keep screen on during matches"
 ],
 [
 "com.scores365",
@@ -87615,6 +89055,11 @@
 "Unlock screen orientation"
 ],
 [
+"com.shallwaystudio.nodemotion",
+"HaiGH-Space",
+"Unlock NodeMotion Membership"
+],
+[
 "com.sharkninja.shark",
 "Scytalezero",
 "Change installer source"
@@ -87893,6 +89338,21 @@
 "com.shuowang.stamina",
 "CallMeBeyonder",
 "Unlock Stamina Pro"
+],
+[
+"com.shuowang.stamina",
+"Madushas",
+"Bypass PairIP license check"
+],
+[
+"com.shuowang.stamina",
+"Madushas",
+"Debloat unused components"
+],
+[
+"com.shuowang.stamina",
+"Madushas",
+"Disable trackers"
 ],
 [
 "com.shvagerfm.bestronger",
@@ -88272,12 +89732,22 @@
 [
 "com.snapchat.android",
 "Josselinonduty",
+"Developer mode"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
 "Disable ads"
 ],
 [
 "com.snapchat.android",
 "Josselinonduty",
 "Disable location"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
+"Hide Games"
 ],
 [
 "com.snapchat.android",
@@ -88323,6 +89793,11 @@
 "com.snapchat.android",
 "Josselinonduty",
 "Spoof Snapchat signature"
+],
+[
+"com.snapchat.android",
+"Josselinonduty",
+"Unlock Snapchat+ locally"
 ],
 [
 "com.snaptube.premium",
@@ -91187,6 +92662,16 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"AMOLED dark theme"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Accent color"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Advanced downloads"
 ],
 [
@@ -91212,6 +92697,11 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"App lock"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Automatic video advance"
 ],
 [
@@ -91222,12 +92712,22 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Block author button"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Block contact list access"
 ],
 [
 "com.ss.android.ttmd.video",
 "HushPine",
 "Block installed app scanning"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Block popups"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91267,7 +92767,17 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Comment tools"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Confirm feed interactions"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Copy bio and IDs"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91278,6 +92788,11 @@
 "com.ss.android.ttmd.video",
 "HushPine",
 "Create stickers"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Custom launcher icon"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91367,6 +92882,11 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Feed text sizes"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Fit the video to the screen"
 ],
 [
@@ -91382,6 +92902,16 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Foldable split comment view"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Follow diagnostics"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Ghost mode"
 ],
 [
@@ -91393,6 +92923,11 @@
 "com.ss.android.ttmd.video",
 "HushPine",
 "Hide Play Store update offer"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Hide already seen videos"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91457,6 +92992,11 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Hide video overlays"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Hold-and-slide 2x lock"
 ],
 [
@@ -91512,6 +93052,11 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Lift text length limits"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Limit background traffic"
 ],
 [
@@ -91542,12 +93087,22 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Mute feed videos"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Network proxy"
 ],
 [
 "com.ss.android.ttmd.video",
 "HushPine",
 "Network request report"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Not interested button"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91568,6 +93123,11 @@
 "com.ss.android.ttmd.video",
 "HushPine",
 "Open the comments at full height"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Picture-in-picture"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91607,7 +93167,22 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Remove avatar rings"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Remove unused language packs"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Remove voice tools"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Repost diagnostics"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91618,6 +93193,11 @@
 "com.ss.android.ttmd.video",
 "HushPine",
 "Resume videos after scrolling"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Run beside the store app"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91637,12 +93217,37 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Share sheet tools"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Show LIVE search"
 ],
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"Show author region"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Show commenter handle and region"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Show engagement rate"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Show exact counts"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Show follow status"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -91713,6 +93318,11 @@
 "com.ss.android.ttmd.video",
 "HushPine",
 "Subtitle and dub preference"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
+"Subtitle tools"
 ],
 [
 "com.ss.android.ttmd.video",
@@ -97582,6 +99192,11 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
+"\u0418\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043f\u0440\u043e\u0431\u0435\u043b\u043e\u0432 \u0442\u0438\u0440\u0435 \u0438 \u0434\u0435\u0444\u0438\u0441\u0430"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
 "\u041a\u0430\u0441\u0442\u043e\u043c\u043d\u044b\u0435 \u0440\u0430\u0441\u043a\u043b\u0430\u0434\u043a\u0438 (Tanh / Kirhe / \u0441\u0442\u0440\u0435\u043b\u043a\u0438 \u0443 \u043f\u0440\u043e\u0431\u0435\u043b\u0430)"
 ],
 [
@@ -103402,6 +105017,11 @@
 [
 "com.viber.voip",
 "Hxreborn",
+"Clone app"
+],
+[
+"com.viber.voip",
+"Hxreborn",
 "Compact ChatGPT replies"
 ],
 [
@@ -103482,6 +105102,11 @@
 [
 "com.viber.voip",
 "Hxreborn",
+"Hide foldered groups"
+],
+[
+"com.viber.voip",
+"Hxreborn",
 "Hide image remix"
 ],
 [
@@ -103553,6 +105178,11 @@
 "com.viber.voip",
 "Hxreborn",
 "Save disappearing media"
+],
+[
+"com.viber.voip",
+"Hxreborn",
+"Send any file type"
 ],
 [
 "com.viber.voip",
@@ -104388,6 +106018,21 @@
 "com.vmi.apneo.android",
 "CallMeBeyonder",
 "Unlock Apneo Pro (Root)"
+],
+[
+"com.vmi.apneo.android",
+"Madushas",
+"Disable trackers"
+],
+[
+"com.vmi.apneo.android",
+"Madushas",
+"Google Sign-In support"
+],
+[
+"com.vmi.apneo.android",
+"Madushas",
+"Unlock Apneo Pro (client-side)"
 ],
 [
 "com.vng.g6.a.zombie",
@@ -109882,6 +111527,11 @@
 [
 "com.zhiliaoapp.musically",
 "Hushfeed",
+"Gallery video preview"
+],
+[
+"com.zhiliaoapp.musically",
+"Hushfeed",
 "Group likes per comment"
 ],
 [
@@ -110432,6 +112082,11 @@
 [
 "com.zhiliaoapp.musically",
 "Kveld9",
+"Ghost Mode"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
 "Hide AI-Generated Content"
 ],
 [
@@ -110503,6 +112158,11 @@
 "com.zhiliaoapp.musically",
 "Kveld9",
 "Instant Launch"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"Keep Likes On This Phone"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -110653,6 +112313,11 @@
 "com.zhiliaoapp.musically",
 "Kveld9",
 "Voice & Speech Engine De-bloat"
+],
+[
+"com.zhiliaoapp.musically",
+"Kveld9",
+"Watch LIVEs Unseen"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -115905,6 +117570,11 @@
 "Remove banner ads"
 ],
 [
+"crocusgames.com.spikestats",
+"Hxreborn",
+"Remove full-screen ads"
+],
+[
 "currency.converter.moneta",
 "Gunhol",
 "Unlock Plus"
@@ -119133,6 +120803,11 @@
 "io.foodvisor.foodvisor",
 "FyfixCOM FYFIX",
 "Unlock Premium"
+],
+[
+"io.gh.reisxd.tizentube.cobalt",
+"Jigar",
+"Unlock true 4K quality"
 ],
 [
 "io.gh.reisxd.tizentube.cobalt",
@@ -123107,12 +124782,22 @@
 [
 "net.hexage.redcon",
 "CrispyToken",
+"Fort mod loader"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
 "Fort mod loader (JSON mods)"
 ],
 [
 "net.hexage.redcon",
 "CrispyToken",
 "Frozen credits (infinite money)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Infinite credits"
 ],
 [
 "net.hexage.redcon",
@@ -123127,7 +124812,27 @@
 [
 "net.hexage.redcon",
 "CrispyToken",
+"Unlimited equipment"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
 "Unlimited equipment (uncap ownership)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Unlock all equipment"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Unlock all perks"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Unlock premium"
 ],
 [
 "net.interpals",
@@ -126013,6 +127718,26 @@
 "org.readera",
 "Hxreborn",
 "Text-to-speech filter"
+],
+[
+"org.readera",
+"Nibih",
+"Full book descriptions"
+],
+[
+"org.readera",
+"Nibih",
+"Import log-named text files"
+],
+[
+"org.readera",
+"Nibih",
+"Library series dividers"
+],
+[
+"org.readera",
+"Nibih",
+"Page counter in long chapters"
 ],
 [
 "org.sinamon.duchinese",
@@ -129595,6 +131320,61 @@
 "Unlock premium"
 ],
 [
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Auto Shakeomat"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Block telemetry"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide Wrapped"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide extra carousels"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide leaflets"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide loyalty card"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide promo banners"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide sponsored ads"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide store header"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide stories"
+],
+[
+"pl.jmpolska.clos0.mojabiedronka",
+"RikoDEV",
+"Hide what's new"
+],
+[
 "pl.mapa_turystyczna.app",
 "Dudek",
 "Hide Premium prompts"
@@ -131388,6 +133168,11 @@
 "ru.yandex.music",
 "Ser1-1y",
 "\u041f\u043e\u0434\u043c\u0435\u043d\u0438\u0442\u044c \u043f\u043e\u0434\u043f\u0438\u0441\u044c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f"
+],
+[
+"ru.yandex.music",
+"Ser1-1y",
+"\u041f\u0443\u043b\u044c\u0441\u0430\u0446\u0438\u044f \u043f\u043e\u0434 \u0431\u0438\u0442"
 ],
 [
 "ru.yandex.music",
