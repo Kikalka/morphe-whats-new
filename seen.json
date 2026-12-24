@@ -827,6 +827,11 @@
 [
 "__universal__",
 "Mben25",
+"Custom icon"
+],
+[
+"__universal__",
+"Mben25",
 "Force hasSystemFeature true (narrow)"
 ],
 [
@@ -4621,6 +4626,11 @@
 ],
 [
 "__universal__",
+"Office48",
+"Random Location Offset"
+],
+[
+"__universal__",
 "Oscski",
 "Prevent screenshot detection"
 ],
@@ -4638,6 +4648,11 @@
 "__universal__",
 "Oscski",
 "Spoof Wi-Fi connection"
+],
+[
+"__universal__",
+"Pedrostarkealexis",
+"Monochrome icon"
 ],
 [
 "__universal__",
@@ -5525,6 +5540,76 @@
 "Unlock Premium"
 ],
 [
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Clean Home & Settings UI"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Custom DNS (AdGuard + Cloudflare)"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Custom app icon"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Custom package name"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Hide Account section"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Hide locked VIP servers"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"MOD version label"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Mod info, changelog & updates"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Preset Iran bypass list"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Quick Settings tile"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Remove ads & telemetry"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Skip onboarding screens"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Unlock features & strip prompts"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Verify bypass & no timeout"
+],
+[
 "app.komikku",
 "Pengusto",
 "Keep local manga in exclusion searches"
@@ -5785,6 +5870,21 @@
 "Unlock Premium"
 ],
 [
+"app.potify.automixlab",
+"Drizzt09",
+"Spotify branding"
+],
+[
+"app.potify.dev",
+"Drizzt09",
+"Spotify branding"
+],
+[
+"app.potify.local",
+"Drizzt09",
+"Spotify branding"
+],
+[
 "app.privacynotes",
 "Hxreborn",
 "Unlock premium"
@@ -6031,6 +6131,11 @@
 ],
 [
 "app.symfonik.music.player",
+"Hyzor",
+"Unlock Premium"
+],
+[
+"app.symfonik.music.player",
 "Morning Entree",
 "Unlock premium"
 ],
@@ -6158,6 +6263,11 @@
 "apps.ijp.coverscreenos",
 "Amfakh",
 "Premium unlock"
+],
+[
+"at.libmatti.netflixed",
+"Mattiasploesch",
+"Example Patch"
 ],
 [
 "at.mann.usenetpanda",
@@ -7012,6 +7122,11 @@
 [
 "bitpit.launcher",
 "Heval",
+"Larger font sizes"
+],
+[
+"bitpit.launcher",
+"Heval",
 "Open Breezy Weather"
 ],
 [
@@ -7098,6 +7213,11 @@
 "biz.zetesis.busfinderdroid",
 "Jappyy",
 "Silent Beep"
+],
+[
+"br.com.ctncardoso.ctncar",
+"Wagg13Patch",
+"Keep account BAN on device "
 ],
 [
 "br.com.ctncardoso.ctncar",
@@ -7303,6 +7423,11 @@
 "callfilter.app",
 "MightyMich",
 "Unlock Premium (Experimental)"
+],
+[
+"cc.dreamspark.intervaltimer",
+"Heval",
+"Bigger skip buttons"
 ],
 [
 "cc.dreamspark.intervaltimer",
@@ -8920,6 +9045,16 @@
 "Unlock paid features"
 ],
 [
+"com.abs.cpu_z_advance",
+"Wagg13Patch",
+"Black AMOLED theme"
+],
+[
+"com.abs.cpu_z_advance",
+"Wagg13Patch",
+"Enable premium"
+],
+[
 "com.accarunit.motionvideoeditor",
 "AWTMODS",
 "Unlock Premium"
@@ -9247,7 +9382,17 @@
 [
 "com.adobe.lrmobile",
 "Wagg13Patch",
+"Hide Premium promotions (Samsung Store 12.1.02)"
+],
+[
+"com.adobe.lrmobile",
+"Wagg13Patch",
 "Unlock premium"
+],
+[
+"com.adobe.lrmobile",
+"Wagg13Patch",
+"Unlock premium (Samsung Store 12.1.02)"
 ],
 [
 "com.adobe.photoshop.retail",
@@ -11003,6 +11148,16 @@
 "com.andatsoft.myapk.fwa",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.andi.alquran.id",
+"Fynnaly",
+"Block analytics tracking"
+],
+[
+"com.andi.alquran.id",
+"Fynnaly",
+"Remove ads"
 ],
 [
 "com.andreasabbatini.logicgames2tk",
@@ -13208,6 +13363,11 @@
 "com.appmind.radios.id",
 "Mfakh",
 "Song info in media notification"
+],
+[
+"com.appostrophe.scrl",
+"Romphe",
+"Unlock premium"
 ],
 [
 "com.appplanex.dnschanger",
@@ -16657,6 +16817,11 @@
 [
 "com.brave.browser",
 "Heval",
+"Scroll with volume keys"
+],
+[
+"com.brave.browser",
+"Heval",
 "Stop background sync wakeups"
 ],
 [
@@ -17018,6 +17183,146 @@
 "com.brave.browser",
 "RayBourn",
 "Brave Origin"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Bottom toolbar after rotating"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Brave Search as homepage"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Brave News"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Brave Rewards"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Brave Talk"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Brave VPN"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Brave Wallet"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Leo (AI)"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Playlist"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Usage ping"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Usage statistics"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Debloat: Web Discovery"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Address bar without icon background"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Bigme-style menus and dialogs"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Bigme-style settings"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Black Brave lion"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Contrast on every page"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Frame around the address bar"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Greyscale and contrast"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Ignore page colour"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: No animations"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Page with the volume keys"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Scrolling and rendering switches"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Settings in the menu"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"E-Ink: Still web pages"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Name and icon"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"New tabs open the homepage"
+],
+[
+"com.brave.browser",
+"Skyler-xiao",
+"Own package ID"
 ],
 [
 "com.brave.browser",
@@ -18133,6 +18438,16 @@
 "com.candywriter.bitlife",
 "FyfixCOM FYFIX",
 "BitLife Reduce Tracking (manifest opt-outs)"
+],
+[
+"com.candywriter.bitlife",
+"Rahmanjimmy504 BitLife",
+"No ads"
+],
+[
+"com.candywriter.bitlife",
+"Rahmanjimmy504 BitLife",
+"Premium unlock (experimental)"
 ],
 [
 "com.captha.didymoi",
@@ -22882,6 +23197,11 @@
 [
 "com.deepseek.chat",
 "Hxreborn",
+"Switch between saved accounts"
+],
+[
+"com.deepseek.chat",
+"Hxreborn",
 "Text, math and search defaults"
 ],
 [
@@ -23117,6 +23437,11 @@
 [
 "com.deepseek.chat.nov",
 "Hxreborn",
+"Switch between saved accounts"
+],
+[
+"com.deepseek.chat.nov",
+"Hxreborn",
 "Text, math and search defaults"
 ],
 [
@@ -23312,7 +23637,37 @@
 [
 "com.dinustek.ecuticilacap",
 "Office48",
+"Cisa Mobile Android ID Override"
+],
+[
+"com.dinustek.ecuticilacap",
+"Office48",
+"Cisa Mobile Build ID Override"
+],
+[
+"com.dinustek.ecuticilacap",
+"Office48",
+"Cisa Mobile Camera Picker"
+],
+[
+"com.dinustek.ecuticilacap",
+"Office48",
 "Cisa Mobile Firebase Token Override"
+],
+[
+"com.dinustek.ecuticilacap",
+"Office48",
+"Cisa Mobile Root Bypass"
+],
+[
+"com.dinustek.ecuticilacap",
+"Office48",
+"Cisa Mobile Root Bypass (Native)"
+],
+[
+"com.dinustek.ecuticilacap",
+"Office48",
+"Cisa Mobile RootBeer Native Bypass"
 ],
 [
 "com.direlight.grimvalor",
@@ -40860,6 +41215,11 @@
 "Disable telemetry"
 ],
 [
+"com.futbin",
+"Heval",
+"Themed icon"
+],
+[
 "com.future.moviesByFawesomeAndroidTV",
 "Android TV",
 "Disable update prompt"
@@ -41385,6 +41745,51 @@
 "Remove unneeded permissions"
 ],
 [
+"com.getpure.pure",
+"Victorshx",
+"Disable analytics"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Disable rating prompt"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Disable update prompt"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Facebook sign-in support"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Hide promotions"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Hide typing status"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Notification support"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Settings screen"
+],
+[
+"com.getpure.pure",
+"Victorshx",
+"Unlock premium"
+],
+[
 "com.getupnote.android",
 "Heval",
 "Disable telemetry"
@@ -41727,6 +42132,11 @@
 [
 "com.github.android",
 "Amfakh",
+"Open images full screen"
+],
+[
+"com.github.android",
+"Amfakh",
 "Open issue forms in the app"
 ],
 [
@@ -41748,6 +42158,11 @@
 "com.github.android",
 "Amfakh",
 "Pin recent branches"
+],
+[
+"com.github.android",
+"Amfakh",
+"Pinch to zoom images"
 ],
 [
 "com.github.android",
@@ -42878,6 +43293,11 @@
 "com.google.android.apps.bard",
 "Ryuya0124 Gemini",
 "Gemini launcher icon"
+],
+[
+"com.google.android.apps.bard",
+"Ryuya0124 Gemini",
+"Gemini launcher name"
 ],
 [
 "com.google.android.apps.bard",
@@ -45851,6 +46271,51 @@
 ],
 [
 "com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Disable Quick Share"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Disable Recents"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Disable Safe folder"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Display size"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Install apps"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"MicroG-RE support"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Patch log"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"Two panes"
+],
+[
+"com.google.android.apps.nbu.files",
+"Darkfakinaway69 Files",
+"USB drives"
+],
+[
+"com.google.android.apps.nbu.files",
 "JoFSlash",
 "Block tracking"
 ],
@@ -47242,6 +47707,11 @@
 [
 "com.google.android.apps.translate",
 "Wagg13Patch",
+"Add microG-RE support"
+],
+[
+"com.google.android.apps.translate",
+"Wagg13Patch",
 "Glass effect"
 ],
 [
@@ -47951,6 +48421,11 @@
 ],
 [
 "com.google.android.apps.youtube.music",
+"ZevroGD",
+"Spectrogram (experimental)"
+],
+[
+"com.google.android.apps.youtube.music",
 "iAmGodKiller",
 "Audio stream info"
 ],
@@ -48565,6 +49040,11 @@
 "Remove call recording announcements"
 ],
 [
+"com.google.android.documentsui",
+"Darkfakinaway69 BYD",
+"Android 10 support"
+],
+[
 "com.google.android.gm",
 "Bearinmind",
 "Add microG-RE support"
@@ -48807,7 +49287,17 @@
 [
 "com.google.android.googlequicksearchbox",
 "Ryuya0124 Gemini",
+"Gemini voice languages"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
 "Google and Gemini icons"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Google and Gemini names"
 ],
 [
 "com.google.android.googlequicksearchbox",
@@ -48828,6 +49318,11 @@
 "com.google.android.googlequicksearchbox",
 "Ryuya0124 Gemini",
 "Show Chat / Task switch"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
+"Use patched apps in Gemini"
 ],
 [
 "com.google.android.googlequicksearchbox",
@@ -50337,6 +50832,11 @@
 [
 "com.google.android.inputmethod.latin",
 "Havaem",
+"Per-App Correction Off"
+],
+[
+"com.google.android.inputmethod.latin",
+"Havaem",
 "Per-App Language"
 ],
 [
@@ -50368,6 +50868,11 @@
 "com.google.android.inputmethod.latin",
 "Havaem",
 "Shift + Backspace Forward Delete"
+],
+[
+"com.google.android.inputmethod.latin",
+"Havaem",
+"Show All Emoji"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -53550,6 +54055,16 @@
 "Allow apps from any installer"
 ],
 [
+"com.google.android.street",
+"Arlangue",
+"Fix Photo Sphere save"
+],
+[
+"com.google.android.street",
+"Arlangue",
+"Open local Photo Spheres without sign-in"
+],
+[
 "com.google.android.tts",
 "Thititongumpun",
 "Google TTS for MicroG-RE"
@@ -55860,6 +56375,11 @@
 "Unlock premium"
 ],
 [
+"com.hardcodedjoy.tcpuart",
+"Aaron",
+"Unlock Premium"
+],
+[
 "com.harwin.prismatica",
 "Franticg33k",
 "Unlock Pro"
@@ -57402,6 +57922,16 @@
 [
 "com.impresa.opta",
 "70ny0",
+"Local profile"
+],
+[
+"com.impresa.opta",
+"70ny0",
+"Region override"
+],
+[
+"com.impresa.opta",
+"70ny0",
 "Remove Didomi consent screen"
 ],
 [
@@ -57413,6 +57943,16 @@
 "com.impresa.opta",
 "70ny0",
 "Remove ads"
+],
+[
+"com.impresa.opta",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"com.impresa.opta",
+"70ny0",
+"Remove tracking"
 ],
 [
 "com.impresa.opta",
@@ -60927,6 +61467,11 @@
 [
 "com.instagram.android",
 "Melo",
+"Rounded media corners in feed, story and reels"
+],
+[
+"com.instagram.android",
+"Melo",
 "Sanitize share links"
 ],
 [
@@ -60973,6 +61518,11 @@
 "com.instagram.android",
 "Melo",
 "Unlock developer options"
+],
+[
+"com.instagram.android",
+"Melo",
+"Upload at full quality"
 ],
 [
 "com.instagram.android",
@@ -69195,6 +69745,16 @@
 "External download manager"
 ],
 [
+"com.lemurbrowser.exts",
+"Heval",
+"Scroll with volume keys"
+],
+[
+"com.lemurbrowser.exts",
+"Heval",
+"Strip tracking parameters"
+],
+[
 "com.lernr.app",
 "Hxreborn",
 "Disable tracking"
@@ -69297,7 +69857,17 @@
 [
 "com.letterboxd.letterboxd",
 "Mvaishak",
+"IMDb film details"
+],
+[
+"com.letterboxd.letterboxd",
+"Mvaishak",
 "IMDb trivia (personal)"
+],
+[
+"com.letterboxd.letterboxd",
+"Mvaishak",
+"Letterboxd Mods"
 ],
 [
 "com.letterboxd.letterboxd",
@@ -69543,6 +70113,11 @@
 "com.linguist",
 "JoFSlash",
 "Remove unneeded permissions"
+],
+[
+"com.linkedin.android",
+"Amfakh",
+"Add to Google Wallet"
 ],
 [
 "com.linkedin.android",
@@ -70473,6 +71048,11 @@
 "com.livescore",
 "Heval",
 "Hide betting content"
+],
+[
+"com.livescore",
+"Heval",
+"Open on Favourites"
 ],
 [
 "com.livxow.tv",
@@ -73202,6 +73782,16 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Camera JPEG Size Limit"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Camera Model for JPEG Copies"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Camera Zoom Stops"
 ],
 [
@@ -73233,6 +73823,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Email Sign-In Unlocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Film Strip Poster"
 ],
 [
 "com.locket.Locket",
@@ -73312,6 +73907,11 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Monthly Media ZIP"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Multi-Window Support"
 ],
 [
@@ -73337,12 +73937,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Offline Caption Phrases"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Photo Brightness"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Photo Drawing"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Photo Upload Size"
 ],
 [
 "com.locket.Locket",
@@ -73357,12 +73967,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Pocket Shutter Protection"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Private Photo Draft"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Private Widget Placeholder"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Profile Contact Mask"
 ],
 [
 "com.locket.Locket",
@@ -73402,6 +74022,11 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Studio Share Sheet"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Text Size"
 ],
 [
@@ -73413,6 +74038,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Ultra-Wide Lens"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Video Upload Size"
 ],
 [
 "com.locket.Locket",
@@ -74690,6 +75320,11 @@
 "Disable telemetry"
 ],
 [
+"com.mecom.Berlingske",
+"Heval",
+"Follow system text size"
+],
+[
 "com.mecom.bt",
 "Heval",
 "Disable ads"
@@ -75218,6 +75853,11 @@
 "com.melodis.midomiMusicIdentifier.freemium",
 "Heval",
 "Hide main tabs"
+],
+[
+"com.meloni.punto.app",
+"Hxreborn",
+"Unlock premium"
 ],
 [
 "com.mercadolibre",
@@ -76317,6 +76957,11 @@
 [
 "com.mobilefootie.wc2010",
 "Heval",
+"Copy match details"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
 "Default league, team and player tabs"
 ],
 [
@@ -76382,7 +77027,17 @@
 [
 "com.mobilefootie.wc2010",
 "Heval",
+"Hide competition types"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
 "Hide competitions"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
+"Hide competitions by name"
 ],
 [
 "com.mobilefootie.wc2010",
@@ -76393,6 +77048,16 @@
 "com.mobilefootie.wc2010",
 "Heval",
 "Hide countries"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
+"Hide finished matches"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
+"Hide in line-ups"
 ],
 [
 "com.mobilefootie.wc2010",
@@ -76448,6 +77113,11 @@
 "com.mobilefootie.wc2010",
 "Heval",
 "Patch settings"
+],
+[
+"com.mobilefootie.wc2010",
+"Heval",
+"Quiet hours"
 ],
 [
 "com.mobilefootie.wc2010",
@@ -76583,6 +77253,11 @@
 "com.monefy.app.lite",
 "Heval",
 "Disable telemetry"
+],
+[
+"com.monefy.app.lite",
+"Heval",
+"Hide amounts until tapped"
 ],
 [
 "com.moodle.moodlemobile",
@@ -77517,6 +78192,11 @@
 [
 "com.myfitnesspal.android",
 "Btraas",
+"Goal weight date"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
 "Hide ads"
 ],
 [
@@ -77538,6 +78218,21 @@
 "com.myfitnesspal.android",
 "Btraas",
 "Undo quick log"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Weight change"
+],
+[
+"com.myfitnesspal.android",
+"Btraas",
+"Weight chart"
+],
+[
+"com.myfitnesspal.android",
+"Heval",
+"Compact food diary"
 ],
 [
 "com.myfitnesspal.android",
@@ -78212,6 +78907,26 @@
 [
 "com.nekki.vector",
 "Rahmanjimmy504",
+"Unlock developer mode (secret cheats)"
+],
+[
+"com.nekki.vector",
+"Rahmanjimmy504 Vector",
+"Bot menu (legit autoplay)"
+],
+[
+"com.nekki.vector",
+"Rahmanjimmy504 Vector",
+"Unlimited coins & hero coins"
+],
+[
+"com.nekki.vector",
+"Rahmanjimmy504 Vector",
+"Unlock all heroes, trails, themes & colours"
+],
+[
+"com.nekki.vector",
+"Rahmanjimmy504 Vector",
 "Unlock developer mode (secret cheats)"
 ],
 [
@@ -79920,6 +80635,156 @@
 "Telemetry Kill"
 ],
 [
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Allow emulator registration"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Fix Android 15 layout insets"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Keep page image when PDF render is blank"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Local access"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Local profile"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Print editions"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Remove Firebase and analytics"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Remove ads"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Remove license check"
+],
+[
+"com.newspaperdirect.jn.android",
+"70ny0",
+"Remove tracking"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Allow emulator registration"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Fix Android 15 layout insets"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Keep page image when PDF render is blank"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Local access"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Local profile"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Print editions"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Remove Firebase and analytics"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Remove ads"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Remove license check"
+],
+[
+"com.newspaperdirect.ojogo.android",
+"70ny0",
+"Remove tracking"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Allow emulator registration"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Local access"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Local profile"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Remove Firebase and analytics"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Remove ads"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Remove license check"
+],
+[
+"com.newspaperdirect.tsf.android",
+"70ny0",
+"Remove tracking"
+],
+[
 "com.newstargames.newstargp",
 "Rimixyz",
 "Bypass PairIP license check"
@@ -80218,6 +81083,46 @@
 "com.nextdoor",
 "Hxreborn",
 "Remove utm tracking from shared links"
+],
+[
+"com.nextdoor",
+"Hxreborn",
+"Sanitize sharing links"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Disable permission nags"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Disable pop-ups"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Remove ads"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Unlock close caller ID after answering"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Unlock driving mode"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Unlock spam shield"
+],
+[
+"com.nfo.me.android",
+"HTTPS1121",
+"Unlock unknown call summary toggle"
 ],
 [
 "com.ngoctieucac.itruyenchu",
@@ -84902,7 +85807,22 @@
 [
 "com.playstack.balatro.android",
 "Smtgpm",
+"Clear all AN1 Repack additions"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
 "Fast-forward scoring"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"In-game mods"
+],
+[
+"com.playstack.balatro.android",
+"Smtgpm",
+"Offline sandbox"
 ],
 [
 "com.playstack.balatro.android",
@@ -84963,6 +85883,11 @@
 "com.pleco.chinesesystem",
 "Hxreborn",
 "Unlock add-ons"
+],
+[
+"com.plexapp.android",
+"FISHYau",
+"Premium unlock"
 ],
 [
 "com.plexapp.android",
@@ -85147,6 +86072,11 @@
 [
 "com.podcast.podcasts",
 "Heval",
+"Let the screen turn off in the player"
+],
+[
+"com.podcast.podcasts",
+"Heval",
 "Skip launch splash screen"
 ],
 [
@@ -85203,6 +86133,11 @@
 "com.pranshulgg.weather_master",
 "Trustosas",
 "WeatherMaster weather broadcast"
+],
+[
+"com.pranshulgg.weather_master_app",
+"Trustosas",
+"Mute background update failures"
 ],
 [
 "com.pranshulgg.weather_master_app",
@@ -86628,6 +87563,11 @@
 "com.radiojavan.androidradio",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.ragingtools.airapps",
+"Mattiasploesch",
+"Enable Pro"
 ],
 [
 "com.rainbowcondogames.app",
@@ -91037,6 +91977,11 @@
 [
 "com.samsung.android.honeyboard",
 "Heval",
+"More pinned clips"
+],
+[
+"com.samsung.android.honeyboard",
+"Heval",
 "No GIF tracking"
 ],
 [
@@ -91092,12 +92037,22 @@
 [
 "com.samsung.android.honeyboard",
 "Heval",
+"Text editing buttons"
+],
+[
+"com.samsung.android.honeyboard",
+"Heval",
 "Toolbar item count"
 ],
 [
 "com.samsung.android.honeyboard",
 "Heval",
 "Voice input without navigation bar button"
+],
+[
+"com.samsung.android.honeyboard",
+"Heval",
+"Volume keys move the cursor"
 ],
 [
 "com.samsung.android.honeyboard",
@@ -91772,6 +92727,11 @@
 [
 "com.scores365",
 "Heval",
+"Copy match details"
+],
+[
+"com.scores365",
+"Heval",
 "Default match tab"
 ],
 [
@@ -91807,12 +92767,27 @@
 [
 "com.scores365",
 "Heval",
+"Hide competition types"
+],
+[
+"com.scores365",
+"Heval",
 "Hide competitions"
 ],
 [
 "com.scores365",
 "Heval",
+"Hide competitions by name"
+],
+[
+"com.scores365",
+"Heval",
 "Hide countries"
+],
+[
+"com.scores365",
+"Heval",
+"Hide finished matches"
 ],
 [
 "com.scores365",
@@ -91913,6 +92888,56 @@
 "com.sec.android.app.music",
 "Bearinmind",
 "Follow system font size"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Aurora Glass experience"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Dynamic Library Theme"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Full Player diagnostics (read-only)"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Full Player layout refinement"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Full Player replacement"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Inline synchronized lyrics"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Library theme refinement"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Mini Player Liquid Glass"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Now Playing refinement"
+],
+[
+"com.sec.android.app.music",
+"Happymanv",
+"Redesigned Full Player"
 ],
 [
 "com.sec.android.app.myfiles",
@@ -92218,6 +93243,16 @@
 "com.serializdmobile",
 "Hxreborn",
 "Sharpen launcher icon"
+],
+[
+"com.server.auditor.ssh.client",
+"FISHYau",
+"Server Auditor Offline Automation"
+],
+[
+"com.server.auditor.ssh.client",
+"FISHYau",
+"Server Auditor Premium"
 ],
 [
 "com.sezzle.sezzlemobile",
@@ -92572,6 +93607,11 @@
 [
 "com.shazam.android",
 "Heval",
+"Hide song page sections"
+],
+[
+"com.shazam.android",
+"Heval",
 "Open in Morphe YouTube apps"
 ],
 [
@@ -92760,6 +93800,11 @@
 "Shopee Farm assistant"
 ],
 [
+"com.shopee.ph",
+"Toidicakhia",
+"Spoof signature"
+],
+[
 "com.shopee.vn",
 "Toidicakhia",
 "Bypass SSL pinning"
@@ -92818,6 +93863,11 @@
 "com.shopee.vn",
 "Toidicakhia",
 "Shopee Farm assistant"
+],
+[
+"com.shopee.vn",
+"Toidicakhia",
+"Spoof signature"
 ],
 [
 "com.shopify.arrive",
@@ -93130,6 +94180,11 @@
 "Traffic Racer IAP Bypass"
 ],
 [
+"com.skhy.store",
+"Initguru",
+"Store Patch"
+],
+[
 "com.skillshare.Skillshare",
 "Madushas",
 "Disable Blueshift engagement SDK"
@@ -93203,6 +94258,11 @@
 "com.skt.tmap.ku",
 "Ocel07",
 "TMAP high-rate GNSS"
+],
+[
+"com.sktelecom.ssm",
+"Initguru",
+"SSM Patch"
 ],
 [
 "com.skylum.luminar",
@@ -94492,6 +95552,11 @@
 [
 "com.sofascore.results",
 "Heval",
+"Add the stadium to calendar entries"
+],
+[
+"com.sofascore.results",
+"Heval",
 "Animation speed"
 ],
 [
@@ -94508,6 +95573,11 @@
 "com.sofascore.results",
 "Heval",
 "Compact match lists"
+],
+[
+"com.sofascore.results",
+"Heval",
+"Copy match details"
 ],
 [
 "com.sofascore.results",
@@ -94592,6 +95662,11 @@
 [
 "com.sofascore.results",
 "Heval",
+"Hide competition types"
+],
+[
+"com.sofascore.results",
+"Heval",
 "Hide competition, team and player tabs"
 ],
 [
@@ -94607,7 +95682,17 @@
 [
 "com.sofascore.results",
 "Heval",
+"Hide finished matches"
+],
+[
+"com.sofascore.results",
+"Heval",
 "Hide gambling warning pop-up"
+],
+[
+"com.sofascore.results",
+"Heval",
+"Hide in line-ups"
 ],
 [
 "com.sofascore.results",
@@ -94633,6 +95718,11 @@
 "com.sofascore.results",
 "Heval",
 "Hide match tabs"
+],
+[
+"com.sofascore.results",
+"Heval",
+"Hide player sheet sections"
 ],
 [
 "com.sofascore.results",
@@ -94683,6 +95773,16 @@
 "com.sofascore.results",
 "Heval",
 "Patch settings"
+],
+[
+"com.sofascore.results",
+"Heval",
+"Quiet hours"
+],
+[
+"com.sofascore.results",
+"Heval",
+"Separate red card and penalty alerts"
 ],
 [
 "com.sofascore.results",
@@ -95758,6 +96858,11 @@
 "com.sparkine.widgets",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.speexx.speexxapp",
+"Gogamid",
+"Auth cookie"
 ],
 [
 "com.spocky.projengmenu",
@@ -97318,6 +98423,11 @@
 "com.spotify.music",
 "k4z3x0r",
 "Zero-wait Esperanto ad slot interceptor"
+],
+[
+"com.spotify.tv.android",
+"FISHYau",
+"Disable Home previews"
 ],
 [
 "com.spyou.watch_app",
@@ -100215,6 +101325,16 @@
 "Skip rewarded ads"
 ],
 [
+"com.taptaptales.hellokittyandfriends",
+"Wagg13Patch",
+"Free shopping"
+],
+[
+"com.taptaptales.hellokittyandfriends",
+"Wagg13Patch",
+"Remove ads"
+],
+[
 "com.target.ui",
 "Semicoloncolonel",
 "Block Bluetooth scanning"
@@ -101962,6 +103082,11 @@
 [
 "com.tinyco.potter",
 "Asphali0n",
+"Change character gender"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
 "Faster action feedback"
 ],
 [
@@ -101992,7 +103117,17 @@
 [
 "com.tinyco.potter",
 "Asphali0n",
+"Maximum energy"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
 "No energy consumption"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
+"No page consumption"
 ],
 [
 "com.tinyco.potter",
@@ -104047,6 +105182,11 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
+"GigaAM Ukrainian"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
 "Hide space bar logo"
 ],
 [
@@ -104068,6 +105208,16 @@
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
 "Key press ripple"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
+"Keys Cafe effects"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
+"Layout Studio (visual layout editor)"
 ],
 [
 "com.touchtype.swiftkey",
@@ -104103,6 +105253,11 @@
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
 "Text editing panel"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
+"Theme Studio (live style.json editor)"
 ],
 [
 "com.touchtype.swiftkey",
@@ -104957,6 +106112,11 @@
 [
 "com.truecaller",
 "Heval",
+"Block number patterns"
+],
+[
+"com.truecaller",
+"Heval",
 "Disable Who viewed me"
 ],
 [
@@ -105178,6 +106338,11 @@
 "com.truecaller",
 "Heval",
 "Show caller number in call log"
+],
+[
+"com.truecaller",
+"Heval",
+"Show the time on older calls"
 ],
 [
 "com.truecaller",
@@ -106491,6 +107656,96 @@
 ],
 [
 "com.tuya.smartlife",
+"Duy-D3v",
+"Dark device panels"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Disable analytics"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Glass cards"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Glass navigation bar"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"GmsCore support"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide AI ask bar"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide Explore tab"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide My Orders"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide Nearby Devices popup"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide Plus button"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide Recommended for you"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide Rewards Hub"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide Tuya AI Web Version"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Hide ads"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Rolling door widget"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Spoof signature"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Swipe between tabs"
+],
+[
+"com.tuya.smartlife",
+"Duy-D3v",
+"Themed icon"
+],
+[
+"com.tuya.smartlife",
 "Fuku856",
 "Disable telemetry"
 ],
@@ -107727,6 +108982,11 @@
 [
 "com.twitter.android",
 "RicHomeless X",
+"Floating frosted glass navigation bar"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
 "Follow device rotation"
 ],
 [
@@ -107778,6 +109038,11 @@
 "com.twitter.android",
 "RicHomeless X",
 "Smooth Spaces movement"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
+"Smooth video seek bar"
 ],
 [
 "com.twitter.android",
@@ -109183,6 +110448,16 @@
 "com.ultimateguitar.tabs",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.uluza.wordmachine.android",
+"Hxreborn",
+"Disable tracking"
+],
+[
+"com.uluza.wordmachine.android",
+"Hxreborn",
+"Remove ads"
 ],
 [
 "com.umberlab.local.tts",
@@ -111357,6 +112632,91 @@
 [
 "com.vkontakte.android",
 "PerfLite VK-Zen",
+"Video quality preference"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"App icon colors"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Bypass VPN detection"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Bypass security and package checks"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Clone app"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Customize navigation bar"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Disable audio ads"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Disable telemetry"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Fix file upload hang"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Fix push notifications"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Hide chat list banners"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Hide clips ads"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Hide feed ads"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Native anti-tamper bypass"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Unlock background music playback"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Unlock offline music downloads"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
+"Video ads"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
 "Video quality preference"
 ],
 [
@@ -115627,6 +116987,11 @@
 [
 "com.wunderground.android.weather",
 "Heval",
+"Hide home cards"
+],
+[
+"com.wunderground.android.weather",
+"Heval",
 "Hide news card"
 ],
 [
@@ -116298,6 +117663,16 @@
 "com.yahoo.mobile.client.android.mail",
 "JoFSlash",
 "Remove unneeded permissions"
+],
+[
+"com.yahoo.mobile.client.android.mail",
+"KNection",
+"Find ad code (debug)"
+],
+[
+"com.yahoo.mobile.client.android.mail",
+"KNection",
+"Hide ads"
 ],
 [
 "com.yahoo.mobile.client.android.sportacular",
@@ -120322,6 +121697,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Block telemetry"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Bug log"
 ],
 [
@@ -120507,6 +121887,16 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Hide update prompts"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"High quality voice messages"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Improve camera capture quality"
 ],
 [
@@ -120572,6 +121962,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Remove photo metadata"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Replace Google services via microG"
 ],
 [
@@ -120597,6 +121992,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Send videos in high quality"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Share sheet pinned chats"
 ],
 [
@@ -120608,6 +122008,11 @@
 "com.zing.zalo",
 "Nezumi-2711",
 "View online status privately"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
+"View stories anonymously"
 ],
 [
 "com.zing.zalo",
@@ -121537,6 +122942,11 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Accessible Share Actions"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Ad-Free Inbox, Timeline, Stories & ZVideo Blocker"
 ],
 [
@@ -121703,6 +123113,11 @@
 "com.zing.zalo",
 "k4z3x0r",
 "Clean text quick copy"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Compact Close-Friend Birthday Cards"
 ],
 [
 "com.zing.zalo",
@@ -122472,12 +123887,32 @@
 [
 "com.zing.zalo",
 "k4z3x0r",
+"Quiet Reaction Picker"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
 "Reaction controls"
 ],
 [
 "com.zing.zalo",
 "k4z3x0r",
 "Read-Only Composer Lock, Custom TTL & E2EE"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Readable Chat Resume Button"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Readable Mention Jump Buttons"
+],
+[
+"com.zing.zalo",
+"k4z3x0r",
+"Readable Photo Selection Count"
 ],
 [
 "com.zing.zalo",
@@ -123083,6 +124518,11 @@
 "com.ztnstudio.notepad",
 "Heval",
 "Enable Premium"
+],
+[
+"com.ztnstudio.notepad",
+"Heval",
+"Themed icon"
 ],
 [
 "com.zumobi.msnbc",
@@ -123835,6 +125275,21 @@
 "Werbung entfernen"
 ],
 [
+"de.mobilesoftwareag.clevertanken",
+"Hxreborn",
+"Disable tracking"
+],
+[
+"de.mobilesoftwareag.clevertanken",
+"Hxreborn",
+"GmsCore support"
+],
+[
+"de.mobilesoftwareag.clevertanken",
+"Hxreborn",
+"Remove ads"
+],
+[
 "de.motain.iliga",
 "Heval",
 "Clean shared links"
@@ -123883,6 +125338,11 @@
 "de.motain.iliga",
 "Heval",
 "Hide team and competition tabs"
+],
+[
+"de.motain.iliga",
+"Heval",
+"Start tab"
 ],
 [
 "de.motain.iliga",
@@ -124088,6 +125548,11 @@
 "de.transfermarkt.v2",
 "Heval",
 "Hide main tabs"
+],
+[
+"de.transfermarkt.v2",
+"Heval",
+"Open Home on My club"
 ],
 [
 "de.twokit.screen.recording.app",
@@ -124930,6 +126395,11 @@
 "Hide sponsored content"
 ],
 [
+"easy.launcher",
+"Heval",
+"Larger font sizes"
+],
+[
 "easynotes.notes.notepad.notebook.privatenotes.note",
 "Heval",
 "Disable nags"
@@ -125057,7 +126527,17 @@
 [
 "eu.livesport.FlashScore_com",
 "Heval",
+"12-hour time"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
 "AMOLED black"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Add to calendar"
 ],
 [
 "eu.livesport.FlashScore_com",
@@ -125083,6 +126563,16 @@
 "eu.livesport.FlashScore_com",
 "Heval",
 "Colour-blind palette"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Copy match details"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Date order"
 ],
 [
 "eu.livesport.FlashScore_com",
@@ -125132,7 +126622,27 @@
 [
 "eu.livesport.FlashScore_com",
 "Heval",
+"Hide competition types"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
 "Hide competitions"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Hide competitions by name"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Hide finished matches"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Hide line-up ratings"
 ],
 [
 "eu.livesport.FlashScore_com",
@@ -125158,6 +126668,16 @@
 "eu.livesport.FlashScore_com",
 "Heval",
 "Patch settings"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Quiet hours"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
+"Separate alert types"
 ],
 [
 "eu.livesport.FlashScore_com",
@@ -125368,6 +126888,11 @@
 "fm.castbox.audiobook.radio.podcast",
 "Heval",
 "Hide Community tab"
+],
+[
+"fm.castbox.audiobook.radio.podcast",
+"Heval",
+"Let the screen turn off in the player"
 ],
 [
 "fm.castbox.audiobook.radio.podcast",
@@ -126770,6 +128295,11 @@
 "Remove ads"
 ],
 [
+"in.yoboshu.yoboshu",
+"CallMeBeyonder",
+"Unlock Health Tick Premium"
+],
+[
 "india.vpn_tap2free",
 "Hxreborn",
 "Unlock premium"
@@ -126908,6 +128438,11 @@
 "io.github.jqssun.helium",
 "Zimza1abim",
 "Titanium font picker in settings"
+],
+[
+"io.github.sds100.keymapper",
+"Duy-D3v",
+"Premium"
 ],
 [
 "io.github.sds100.keymapper",
@@ -128043,6 +129578,11 @@
 "jp.hamitv.hamiand1",
 "Yuubinnkyoku",
 "TVer: suppress player ads (7.2.1/7.4.1/7.8.0)"
+],
+[
+"jp.hpgames.Nexus",
+"Koonplo",
+"Unlock frame rate"
 ],
 [
 "jp.naver.line.android",
@@ -129507,6 +131047,11 @@
 [
 "laftel.net.laftel",
 "Hanabi-Flex",
+"Full screen chat"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
 "Hide Loop"
 ],
 [
@@ -129683,6 +131228,11 @@
 "mark.via.gp",
 "Heval",
 "Disable telemetry"
+],
+[
+"mark.via.gp",
+"Heval",
+"Strip tracking parameters"
 ],
 [
 "mark.via.gp",
@@ -130668,6 +132218,21 @@
 "net.apex_designs.pb3",
 "HaiGH-Space",
 "Remove Ads"
+],
+[
+"net.apex_designs.pb3",
+"Wagg13Patch",
+"Unlock Purchased"
+],
+[
+"net.brilliantseasons.weeklycalendar_notes",
+"Hxreborn",
+"Disable tracking"
+],
+[
+"net.brilliantseasons.weeklycalendar_notes",
+"Hxreborn",
+"Unlock premium"
 ],
 [
 "net.cachapa.libra",
@@ -132722,6 +134287,11 @@
 [
 "org.barebrowser",
 "Ireetul",
+"Disable launch splash animation"
+],
+[
+"org.barebrowser",
+"Ireetul",
 "Disable pull-to-refresh"
 ],
 [
@@ -133130,6 +134700,11 @@
 "Disable telemetry"
 ],
 [
+"org.kustom.wallpaper",
+"HaiGH-Space",
+"Unlock Pro"
+],
+[
 "org.kustom.widget",
 "FyfixCOM FYFIX",
 "KWGT Disable Ads"
@@ -133147,6 +134722,11 @@
 [
 "org.kustom.widget",
 "FyfixCOM FYFIX",
+"Unlock Pro"
+],
+[
+"org.kustom.widget",
+"HaiGH-Space",
 "Unlock Pro"
 ],
 [
@@ -133442,6 +135022,16 @@
 [
 "org.mozilla.firefox",
 "Heval",
+"Scroll with volume keys"
+],
+[
+"org.mozilla.firefox",
+"Heval",
+"Strip tracking parameters"
+],
+[
+"org.mozilla.firefox",
+"Heval",
 "Unlock secret settings"
 ],
 [
@@ -133558,6 +135148,11 @@
 "org.mozilla.focus",
 "Heval",
 "Move address bar to the bottom"
+],
+[
+"org.mozilla.focus",
+"Heval",
+"Strip tracking parameters"
 ],
 [
 "org.npr.android.news",
@@ -137805,6 +139400,11 @@
 "Fix archive extract button"
 ],
 [
+"pl.solidexplorer2",
+"Wagg13Patch",
+"Enable Pro"
+],
+[
 "pl.tablica",
 "RikoDEV",
 "Block telemetry"
@@ -138125,6 +139725,71 @@
 "Unlock Unlimited Plan"
 ],
 [
+"pt.cofina.adroidrec",
+"70ny0",
+"Autoplay videos"
+],
+[
+"pt.cofina.adroidrec",
+"70ny0",
+"Fix resumos scrolling"
+],
+[
+"pt.cofina.adroidrec",
+"70ny0",
+"Fix video thumbnails"
+],
+[
+"pt.cofina.adroidrec",
+"70ny0",
+"Local profile"
+],
+[
+"pt.cofina.adroidrec",
+"70ny0",
+"Remove Firebase and analytics"
+],
+[
+"pt.cofina.adroidrec",
+"70ny0",
+"Remove ads"
+],
+[
+"pt.cofina.adroidrec",
+"70ny0",
+"Remove tracking"
+],
+[
+"pt.cofina.cmandroid",
+"70ny0",
+"Fix section tabs"
+],
+[
+"pt.cofina.cmandroid",
+"70ny0",
+"Local profile"
+],
+[
+"pt.cofina.cmandroid",
+"70ny0",
+"Remove Firebase and analytics"
+],
+[
+"pt.cofina.cmandroid",
+"70ny0",
+"Remove ads"
+],
+[
+"pt.cofina.cmandroid",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"pt.cofina.cmandroid",
+"70ny0",
+"Remove tracking"
+],
+[
 "pt.cp.mobiapp",
 "SledgeSune",
 "Allow sideloading"
@@ -138133,6 +139798,11 @@
 "pt.cp.mobiapp",
 "SledgeSune",
 "Dark mode"
+],
+[
+"pt.impresapub.expresso",
+"70ny0",
+"Local profile"
 ],
 [
 "pt.impresapub.expresso",
@@ -138167,7 +139837,22 @@
 [
 "pt.iol.tviplayer.androidtv",
 "70ny0",
+"Local profile"
+],
+[
+"pt.iol.tviplayer.androidtv",
+"70ny0",
+"Remove ads and tracking"
+],
+[
+"pt.iol.tviplayer.androidtv",
+"70ny0",
 "Unlock web app"
+],
+[
+"pt.publico.android",
+"70ny0",
+"Local profile"
 ],
 [
 "pt.publico.android",
@@ -138207,6 +139892,21 @@
 [
 "pt.rtp.play",
 "70ny0",
+"Local profile"
+],
+[
+"pt.rtp.play",
+"70ny0",
+"Playback override"
+],
+[
+"pt.rtp.play",
+"70ny0",
+"Region override"
+],
+[
+"pt.rtp.play",
+"70ny0",
 "Remove Didomi consent screen"
 ],
 [
@@ -138218,6 +139918,16 @@
 "pt.rtp.play",
 "70ny0",
 "Remove ads"
+],
+[
+"pt.rtp.play",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"pt.rtp.play",
+"70ny0",
+"Remove tracking"
 ],
 [
 "pt.rtp.play",
@@ -139842,6 +141552,11 @@
 [
 "se.footballaddicts.livescore",
 "Heval",
+"Default team and tournament tabs"
+],
+[
+"se.footballaddicts.livescore",
+"Heval",
 "Disable ads"
 ],
 [
@@ -140288,6 +142003,11 @@
 "tdtu.edu.vn.apptdtsinhvien",
 "Toidicakhia",
 "Fix notification channels"
+],
+[
+"tdtu.edu.vn.apptdtsinhvien",
+"Toidicakhia",
+"Home screen schedule widgets"
 ],
 [
 "tdtu.edu.vn.apptdtsinhvien",

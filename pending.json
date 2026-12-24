@@ -1,18 +1,4 @@
 {
- "[\"__universal__\", \"Mben25\", \"Custom icon\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"__universal__\", \"Office48\", \"Random Location Offset\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"__universal__\", \"Pedrostarkealexis\", \"Monochrome icon\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"app.potify.automixlab\", \"Drizzt09\", \"Spotify branding\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"app.potify.dev\", \"Drizzt09\", \"Spotify branding\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"app.potify.local\", \"Drizzt09\", \"Spotify branding\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"at.libmatti.netflixed\", \"Mattiasploesch\", \"Example Patch\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.google.android.documentsui\", \"Darkfakinaway69 BYD\", \"Android 10 support\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.google.android.street\", \"Arlangue\", \"Fix Photo Sphere save\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.google.android.street\", \"Arlangue\", \"Open local Photo Spheres without sign-in\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.pranshulgg.weather_master_app\", \"Trustosas\", \"Mute background update failures\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.ragingtools.airapps\", \"Mattiasploesch\", \"Enable Pro\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.skhy.store\", \"Initguru\", \"Store Patch\"]": "2026-12-23T17:08:53.675095+00:00",
- "[\"com.sktelecom.ssm\", \"Initguru\", \"SSM Patch\"]": "2026-12-23T17:08:53.675095+00:00",
  "[\"__universal__\", \"Office48\", \"Flutter SSL Bypass\"]": "2026-12-24T02:20:47.973627+00:00",
  "[\"__universal__\", \"Office48\", \"PairIP Manifest Fix\"]": "2026-12-24T02:20:47.973627+00:00",
  "[\"__universal__\", \"Office48\", \"SSL Bypass (Resources)\"]": "2026-12-24T02:20:47.973627+00:00",
@@ -23,5 +9,13 @@
  "[\"com.playz.tv\", \"GinDoki19\", \"Remove ads and restrictions\"]": "2026-12-24T02:20:47.973627+00:00",
  "[\"com.pranshulgg.weather_master_app\", \"Trustosas\", \"WeatherMaster weather bridge debug log\"]": "2026-12-24T02:20:47.973627+00:00",
  "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Change package name\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Enable non-One UI ROM support\"]": "2026-12-24T02:20:47.973627+00:00"
+ "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Enable non-One UI ROM support\"]": "2026-12-24T02:20:47.973627+00:00",
+ "[\"__universal__\", \"HaiGH-Space\", \"Bypass PairIP Integrity\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"com.apkpure.aegon\", \"Amfakh\", \"GmsCore support\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"org.prowl.torque\", \"Btraas\", \"Arm64 support\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"org.prowl.torque\", \"Btraas\", \"Bump target SDK to 37 (Android 17)\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"org.prowl.torque\", \"Btraas\", \"Disable network\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"org.prowl.torque\", \"Btraas\", \"Disable telemetry\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"org.prowl.torque\", \"Btraas\", \"Disable unsupported features\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"org.prowl.torque\", \"Btraas\", \"Support current Android versions\"]": "2026-12-24T17:08:55.671648+00:00"
 }
