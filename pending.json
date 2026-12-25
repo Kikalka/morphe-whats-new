@@ -17,5 +17,7 @@
  "[\"org.prowl.torque\", \"Btraas\", \"Disable network\"]": "2026-12-24T17:08:55.671648+00:00",
  "[\"org.prowl.torque\", \"Btraas\", \"Disable telemetry\"]": "2026-12-24T17:08:55.671648+00:00",
  "[\"org.prowl.torque\", \"Btraas\", \"Disable unsupported features\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Support current Android versions\"]": "2026-12-24T17:08:55.671648+00:00"
+ "[\"org.prowl.torque\", \"Btraas\", \"Support current Android versions\"]": "2026-12-24T17:08:55.671648+00:00",
+ "[\"__universal__\", \"Adobo\", \"Disable sensors\"]": "2026-12-25T02:20:35.555835+00:00",
+ "[\"__universal__\", \"Mben25\", \"Disable License Check\"]": "2026-12-25T02:20:35.555835+00:00"
 }

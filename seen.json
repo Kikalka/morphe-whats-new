@@ -5180,6 +5180,16 @@
 "Morphe settings"
 ],
 [
+"air.ITVMobilePlayer",
+"Cookiemonster75",
+"ITVX mobile \u2013 Disable VAST ad loading"
+],
+[
+"air.ITVMobilePlayer",
+"Cookiemonster75",
+"Skip ads"
+],
+[
 "air.WRCareer",
 "Rimixyz",
 "Disable Yodo1 analytics"
@@ -5658,6 +5668,11 @@
 "app.mantispro.gamepad",
 "Mwbra130",
 "Unlock Premium"
+],
+[
+"app.margins.margins",
+"Hxreborn",
+"Hide home cards"
 ],
 [
 "app.margins.margins",
@@ -7196,6 +7211,31 @@
 ],
 [
 "bitpit.launcher",
+"WunderWungiel",
+"Close apps into their icon"
+],
+[
+"bitpit.launcher",
+"WunderWungiel",
+"Fix One UI touch delay"
+],
+[
+"bitpit.launcher",
+"WunderWungiel",
+"Open Breezy Weather"
+],
+[
+"bitpit.launcher",
+"WunderWungiel",
+"Open-Meteo weather"
+],
+[
+"bitpit.launcher",
+"WunderWungiel",
+"Unlock premium"
+],
+[
+"bitpit.launcher",
 "d0nj",
 "Custom weather provider"
 ],
@@ -8270,6 +8310,11 @@
 "Unlock premium"
 ],
 [
+"co.thefabulous.app",
+"HaiGH-Space",
+"Unlock Premium & Journeys"
+],
+[
 "co.unstatic.habitify",
 "Hxreborn",
 "GmsCore support"
@@ -8363,6 +8408,16 @@
 "com.JindoBlu.OfflineGames",
 "ggYasin",
 "Instant in-house ad close"
+],
+[
+"com.JindoBlu.OfflineGames",
+"ggYasin",
+"Tap to close in-house ads"
+],
+[
+"com.JindoBlu.OfflineGames",
+"ggYasin",
+"Unlimited Save me"
 ],
 [
 "com.JindoBlu.TwoPlayerGamesChallenge",
@@ -10291,6 +10346,11 @@
 ],
 [
 "com.alphainventor.filemanager",
+"Dieroboter",
+"microG support"
+],
+[
+"com.alphainventor.filemanager",
 "k4z3x0r",
 "File Manager Plus Display, Wake & Double-Back Studio"
 ],
@@ -10403,6 +10463,11 @@
 "com.amazon.amazonvideo.livingroom",
 "Semicoloncolonel Mobile",
 "Skip ads"
+],
+[
+"com.amazon.amazonvideo.livingroom",
+"Semicoloncolonel TV",
+"Auto-skip"
 ],
 [
 "com.amazon.amazonvideo.livingroom",
@@ -12373,6 +12438,11 @@
 "com.ants360.yicamera.international",
 "Prat89",
 "Video stream information"
+],
+[
+"com.ants360.yicamera.international",
+"Prat89 YI Home",
+"Auto-play SD card recordings"
 ],
 [
 "com.ants360.yicamera.international",
@@ -15148,6 +15218,11 @@
 "com.bardi.smart.home",
 "Amfakh",
 "Themed icon"
+],
+[
+"com.basel.mangra",
+"MightyMich",
+"Unlock Premium"
 ],
 [
 "com.battlelancer.seriesguide",
@@ -18883,6 +18958,31 @@
 "com.celestron.skybox",
 "FyfixCOM FYFIX",
 "StarSense Unlock"
+],
+[
+"com.cerdillac.proccd",
+"AndrewLiang25",
+"Bypass signature check"
+],
+[
+"com.cerdillac.proccd",
+"AndrewLiang25",
+"Bypass unofficial check"
+],
+[
+"com.cerdillac.proccd",
+"AndrewLiang25",
+"Disable telemetry"
+],
+[
+"com.cerdillac.proccd",
+"AndrewLiang25",
+"Remove ads"
+],
+[
+"com.cerdillac.proccd",
+"AndrewLiang25",
+"Unlock premium"
 ],
 [
 "com.ceyhan.sets",
@@ -26217,6 +26317,11 @@
 [
 "com.discord",
 "FyfixCOM Fifix",
+"AI text helper"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
 "Account & server creation dates"
 ],
 [
@@ -26398,6 +26503,16 @@
 "com.discord",
 "FyfixCOM Fifix",
 "Copy code blocks"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy emoji name"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Copy link in the leaving warning"
 ],
 [
 "com.discord",
@@ -27143,6 +27258,11 @@
 "com.discord",
 "FyfixCOM Fifix",
 "Startup & memory profiler"
+],
+[
+"com.discord",
+"FyfixCOM Fifix",
+"Stay in empty calls"
 ],
 [
 "com.discord",
@@ -36767,6 +36887,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Copy voice message transcripts"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Custom chat sounds"
 ],
 [
@@ -36783,6 +36908,16 @@
 "com.facebook.orca",
 "HushMessenger",
 "Customize message actions"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Exact times in your chat list"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Export chat"
 ],
 [
 "com.facebook.orca",
@@ -36807,7 +36942,17 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Forward several messages"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "GmsCore support"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Group chat notifications"
 ],
 [
 "com.facebook.orca",
@@ -36818,6 +36963,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Hide Add friend"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Hide Add people in calls"
 ],
 [
 "com.facebook.orca",
@@ -36838,6 +36988,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Hide Facebook shortcuts"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Hide Instants tab"
 ],
 [
 "com.facebook.orca",
@@ -36863,6 +37018,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Hide People tab"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Hide QR code"
 ],
 [
 "com.facebook.orca",
@@ -37012,12 +37172,22 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Hide the Get started tip"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Hide the Instants button"
 ],
 [
 "com.facebook.orca",
 "HushMessenger",
 "Hide the new message button"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Hide the quick reaction button"
 ],
 [
 "com.facebook.orca",
@@ -37092,12 +37262,27 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Keep typed emoticons as text"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Keep unsent messages"
 ],
 [
 "com.facebook.orca",
 "HushMessenger",
+"Keep voice messages playing"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Live captions on calls"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Lock chosen chats"
 ],
 [
 "com.facebook.orca",
@@ -37122,6 +37307,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Notify for message requests"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Notify for restricted chats"
 ],
 [
@@ -37133,6 +37323,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Open settings from menu"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Open the chat list from notifications"
 ],
 [
 "com.facebook.orca",
@@ -37153,6 +37348,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Pin more chats"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Play the next voice message"
 ],
 [
 "com.facebook.orca",
@@ -37187,7 +37387,27 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Quiet the chat heads notice"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"React to stories with any emoji"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Recent themes first"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Record calls"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Remove photo details"
 ],
 [
 "com.facebook.orca",
@@ -37198,6 +37418,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Restore screens on re-signed builds"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Round chat bubbles"
 ],
 [
 "com.facebook.orca",
@@ -37327,6 +37552,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Square chat bubbles"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Square profile pictures"
 ],
 [
@@ -37382,6 +37612,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Translate messages"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Translucent chat bars"
 ],
 [
@@ -37433,6 +37668,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Write longer notes"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Your own Chats background"
 ],
 [
 "com.facebook.orca",
@@ -43235,6 +43475,11 @@
 "Use logical camera results"
 ],
 [
+"com.google.android.apps.antigravity",
+"Ryuya0124 Antigravity",
+"Antigravity microG support"
+],
+[
 "com.google.android.apps.authenticator2",
 "OmarBrbutovic",
 "Account organizer"
@@ -43298,6 +43543,11 @@
 "com.google.android.apps.bard",
 "Ryuya0124 Gemini",
 "Gemini launcher name"
+],
+[
+"com.google.android.apps.bard",
+"Ryuya0124 Gemini",
+"MicroG Provider"
 ],
 [
 "com.google.android.apps.bard",
@@ -43752,6 +44002,11 @@
 [
 "com.google.android.apps.maps",
 "Bearinmind",
+"Hide reviews"
+],
+[
+"com.google.android.apps.maps",
+"Bearinmind",
 "Hide section title"
 ],
 [
@@ -43878,6 +44133,11 @@
 "com.google.android.apps.maps",
 "Bearinmind",
 "Waze alerts"
+],
+[
+"com.google.android.apps.maps",
+"Bearinmind",
+"WhatsApp button"
 ],
 [
 "com.google.android.apps.maps",
@@ -44237,6 +44497,16 @@
 [
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
+"Charging networks and station details"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Even map motion"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
 "Floating Maps window"
 ],
 [
@@ -44292,6 +44562,11 @@
 [
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
+"Stuck position fix"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
 "Traffic delay and trip bar"
 ],
 [
@@ -44303,6 +44578,11 @@
 "com.google.android.apps.maps",
 "Fangkampanat BYD",
 "Tunnel rhythm"
+],
+[
+"com.google.android.apps.maps",
+"Fangkampanat BYD",
+"Vehicle icon"
 ],
 [
 "com.google.android.apps.maps",
@@ -49302,6 +49582,11 @@
 [
 "com.google.android.googlequicksearchbox",
 "Ryuya0124 Gemini",
+"MicroG Provider"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Ryuya0124 Gemini",
 "Resolve Gemini managed-profile error 900009"
 ],
 [
@@ -53247,6 +53532,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"App Name & ID"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "At-Mention & Email Strip Suggestions"
 ],
 [
@@ -53258,6 +53548,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Auto unblock microphone"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Autofill Toolbar Button"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -53307,6 +53602,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Circle to Search Enter Key"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Clean clipboard links"
 ],
 [
@@ -53343,6 +53643,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Crash reporter (debug)"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Cursor Magnifier"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -53572,6 +53877,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Hide Top Row Number Hints"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Immersive Keyboard"
 ],
 [
@@ -53678,6 +53988,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Offline Only"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"One-Tap AI Rewrite Button"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -53842,6 +54157,16 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Shift Case Cycling"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Show All Emoji"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Simple Calculator"
 ],
 [
@@ -54002,6 +54327,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Typing Statistics & Typo Analyze"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Use Bluetooth Microphone"
 ],
 [
@@ -54013,6 +54343,36 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Web Clipboard"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"WhatsApp Enter Key"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Z-Board Fonts & Emoji Packs"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Z-Board Inline Calculator"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Z-Board MicroG RE Support"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Z-Board OnePlus Motion & Haptics"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Z-Board UI & Glass"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -54108,6 +54468,26 @@
 "com.google.android.youtube",
 "DynamicKeepAlive",
 "DKA-Kizzy bridge for YouTube"
+],
+[
+"com.google.android.youtube",
+"Hemk651",
+"Clone package (YouTube)"
+],
+[
+"com.google.android.youtube",
+"Hemk651",
+"Hide video ads (YouTube)"
+],
+[
+"com.google.android.youtube",
+"Hemk651",
+"MicroG support (YouTube)"
+],
+[
+"com.google.android.youtube",
+"Hemk651",
+"Revancify branding"
 ],
 [
 "com.google.android.youtube",
@@ -68552,6 +68932,16 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Choose swipe actions in one sheet"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Choose the post menu's rows"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Choose what the bottom bar shows"
 ],
 [
@@ -68723,6 +69113,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Hidden previews"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Hide the online count"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -68953,6 +69348,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Sign in again without a duplicate account"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Slide through a gallery while peeking"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -78410,6 +78810,11 @@
 "Webtoon: skip Play services signature check"
 ],
 [
+"com.naver.linewebtoon",
+"aRandomHooman",
+"Disable promo popups"
+],
+[
 "com.navercorp.game.android.community",
 "Ample",
 "Fix KeyBox initialization"
@@ -81435,6 +81840,11 @@
 "Remove 9GAG ads, promoted posts and trackers (8.23.0)"
 ],
 [
+"com.niven.translator",
+"HaiGH-Space",
+"Unlock Pro+"
+],
+[
 "com.noctuasoftware.stellarium_free",
 "WindWanderer",
 "Stellarium Extended Catalog"
@@ -82877,6 +83287,11 @@
 [
 "com.openai.chatgpt",
 "Loki",
+"Disable Play Store updates (ChatGPT)"
+],
+[
+"com.openai.chatgpt",
+"Loki",
 "Export chats as Markdown (ChatGPT)"
 ],
 [
@@ -82903,6 +83318,11 @@
 "com.openai.chatgpt",
 "Loki",
 "Open links in your browser (ChatGPT)"
+],
+[
+"com.openai.chatgpt",
+"Loki",
+"Remove screenshot detection (ChatGPT)"
 ],
 [
 "com.openai.chatgpt",
@@ -91843,6 +92263,11 @@
 "com.samsung.android.honeyboard",
 "Bearinmind",
 "Stop remote updates"
+],
+[
+"com.samsung.android.honeyboard",
+"Bearinmind",
+"Text edit panel"
 ],
 [
 "com.samsung.android.honeyboard",
@@ -103087,6 +103512,11 @@
 [
 "com.tinyco.potter",
 "Asphali0n",
+"Easier lesson minigames"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
 "Faster action feedback"
 ],
 [
@@ -103107,12 +103537,22 @@
 [
 "com.tinyco.potter",
 "Asphali0n",
+"Friendship experience multiplier"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
 "Full health in duels"
 ],
 [
 "com.tinyco.potter",
 "Asphali0n",
 "Hide automatic paid greeting"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
+"Immediate spell skip"
 ],
 [
 "com.tinyco.potter",
@@ -112602,6 +113042,11 @@
 [
 "com.vkontakte.android",
 "PerfLite VK-Zen",
+"Hide VK Donut"
+],
+[
+"com.vkontakte.android",
+"PerfLite VK-Zen",
 "Hide clips ads"
 ],
 [
@@ -113837,6 +114282,11 @@
 [
 "com.waze",
 "Bearinmind",
+"Custom icon"
+],
+[
+"com.waze",
+"Bearinmind",
 "Flock cameras"
 ],
 [
@@ -114568,6 +115018,11 @@
 "com.waze",
 "Hfbauman",
 "Any audio app as a Waze audio partner"
+],
+[
+"com.waze",
+"Hfbauman",
+"Auto vehicle type from AARE"
 ],
 [
 "com.waze",
@@ -116496,6 +116951,16 @@
 ],
 [
 "com.whatsapp",
+"Thekiefs",
+"Enable USB camera in video calls"
+],
+[
+"com.whatsapp",
+"Thekiefs",
+"Show WhatsApp banner on Android TV"
+],
+[
+"com.whatsapp",
 "mridwanfirdaus2603",
 "Download Status"
 ],
@@ -116862,12 +117327,22 @@
 [
 "com.wrtn.character",
 "Hexain99",
+"Chat mode prompts"
+],
+[
+"com.wrtn.character",
+"Hexain99",
 "Collapsible code blocks"
 ],
 [
 "com.wrtn.character",
 "Hexain99",
 "Disable hot updates"
+],
+[
+"com.wrtn.character",
+"Hexain99",
+"Disable native memory"
 ],
 [
 "com.wrtn.character",
@@ -117158,6 +117633,31 @@
 "com.xiaomi.scanner",
 "Bearinmind",
 "Enable non-HyperOS ROM support"
+],
+[
+"com.xiaomi.wearable",
+"CallMeBeyonder",
+"Disable Crashlytics"
+],
+[
+"com.xiaomi.wearable",
+"CallMeBeyonder",
+"Fix device connection (local core)"
+],
+[
+"com.xiaomi.wearable",
+"CallMeBeyonder",
+"Remove analytics and telemetry"
+],
+[
+"com.xiaomi.wearable",
+"CallMeBeyonder",
+"Unlock membership (client-side)"
+],
+[
+"com.xiaomi.wearable",
+"CallMeBeyonder",
+"Use app-local Xiaomi account (non-root login)"
 ],
 [
 "com.xiaomi.wearable",
@@ -117668,6 +118168,16 @@
 "com.yahoo.mobile.client.android.mail",
 "KNection",
 "Find ad code (debug)"
+],
+[
+"com.yahoo.mobile.client.android.mail",
+"KNection",
+"Fix notifications (experimental)"
+],
+[
+"com.yahoo.mobile.client.android.mail",
+"KNection",
+"Help with sign-in"
 ],
 [
 "com.yahoo.mobile.client.android.mail",
@@ -129617,6 +130127,11 @@
 [
 "jp.naver.line.android",
 "AndrewLiang25",
+"[Chat] Show recent messages in notifications"
+],
+[
+"jp.naver.line.android",
+"AndrewLiang25",
 "[Chat] Show who read messages"
 ],
 [
@@ -131038,6 +131553,11 @@
 "laftel.net.laftel",
 "Hanabi-Flex",
 "Clone app"
+],
+[
+"laftel.net.laftel",
+"Hanabi-Flex",
+"Comment timestamps"
 ],
 [
 "laftel.net.laftel",
@@ -135290,6 +135810,26 @@
 "Disable ads"
 ],
 [
+"org.prowl.torquefree",
+"Btraas",
+"Bump target SDK to 37 (Android 17)"
+],
+[
+"org.prowl.torquefree",
+"Btraas",
+"Fix theme browsing"
+],
+[
+"org.prowl.torquefree",
+"Btraas",
+"Hide ads"
+],
+[
+"org.prowl.torquefree",
+"Btraas",
+"Support current Android versions"
+],
+[
 "org.quantumbadger.redreader",
 "Hxreborn",
 "Filter posts"
@@ -137638,6 +138178,11 @@
 "org.telegram.plus",
 "Gomelbelarus Messenger",
 "11 Remove VideoAds"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
+"11 Replace resources"
 ],
 [
 "org.telegram.plus",
@@ -140312,6 +140857,11 @@
 [
 "ru.mail.mailapp",
 "PerfLite MailRu",
+"\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0439 \u043e\u0431 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0438"
+],
+[
+"ru.mail.mailapp",
+"PerfLite MailRu",
 "\u0421\u043a\u0440\u044b\u0442\u0438\u0435 \u043b\u0438\u0448\u043d\u0438\u0445 \u0432\u043a\u043b\u0430\u0434\u043e\u043a"
 ],
 [
@@ -141953,6 +142503,11 @@
 "sp0n.citizen",
 "Xiliav",
 "Unlock Pro"
+],
+[
+"sun.way2sms.hyd.com",
+"GinDoki19",
+"Suppress third-party feed ad requests"
 ],
 [
 "sun.way2sms.hyd.com",
@@ -144413,6 +144968,16 @@
 "us.ultrasurf.mobile.ultrasurf",
 "GhostKnow",
 "Paid version"
+],
+[
+"us.zoom.tv",
+"Thekiefs",
+"Hide UN-certified label"
+],
+[
+"us.zoom.tv",
+"Thekiefs",
+"Unlock on all devices (crash fix)"
 ],
 [
 "us.zoom.videomeetings",
