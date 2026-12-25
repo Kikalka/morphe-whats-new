@@ -347,6 +347,11 @@
 [
 "__universal__",
 "HaiGH-Space",
+"Bypass PairIP Integrity"
+],
+[
+"__universal__",
+"HaiGH-Space",
 "MicroG Auth & Play Services Bypass"
 ],
 [
@@ -4757,6 +4762,11 @@
 [
 "__universal__",
 "Smacur",
+"Always hide status bar (Immersive mode)"
+],
+[
+"__universal__",
+"Smacur",
 "Auto PiP in fullscreen player"
 ],
 [
@@ -5048,6 +5058,11 @@
 "ai.x.grok",
 "Madushas",
 "Google Sign-In support"
+],
+[
+"ai.x.grok",
+"Madushas",
+"Hide premium reminders"
 ],
 [
 "ai.x.grok",
@@ -5552,7 +5567,17 @@
 [
 "app.jumpjumpvpn.jumpjumpvpn",
 "NaxonM",
+"Bypass Iran domains & IPs"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
 "Clean Home & Settings UI"
+],
+[
+"app.jumpjumpvpn.jumpjumpvpn",
+"NaxonM",
+"Custom DNS & LAN bypass"
 ],
 [
 "app.jumpjumpvpn.jumpjumpvpn",
@@ -7487,6 +7512,11 @@
 [
 "ch.protonmail.android",
 "Hxreborn",
+"Choose launcher icon"
+],
+[
+"ch.protonmail.android",
+"Hxreborn",
 "GmsCore support"
 ],
 [
@@ -8290,6 +8320,26 @@
 "Hide rating prompt"
 ],
 [
+"co.nick.uzlji",
+"BakaUsopp",
+"Allow screenshots and recording"
+],
+[
+"co.nick.uzlji",
+"BakaUsopp",
+"Bypass root, emulator, and proxy checks"
+],
+[
+"co.nick.uzlji",
+"BakaUsopp",
+"Disable in-app updates and promo popups"
+],
+[
+"co.nick.uzlji",
+"BakaUsopp",
+"Hide video and PDF watermarks"
+],
+[
 "co.steezy.app",
 "Hxreborn",
 "Disable tracking"
@@ -8608,6 +8658,11 @@
 "com.Relmtech.Remote",
 "Mwbra130",
 "Enable Full"
+],
+[
+"com.Seriously.BestFiends",
+"Patapon888",
+"Offline mode"
 ],
 [
 "com.Slack",
@@ -12467,6 +12522,11 @@
 [
 "com.ants360.yicamera.international",
 "Prat89 YI Home",
+"Fix SD card playback seeking"
+],
+[
+"com.ants360.yicamera.international",
+"Prat89 YI Home",
 "Fix player overlay"
 ],
 [
@@ -12532,6 +12592,11 @@
 [
 "com.apkpure.aegon",
 "Amfakh",
+"GmsCore support"
+],
+[
+"com.apkpure.aegon",
+"Amfakh",
 "Hide Games and Tools tabs"
 ],
 [
@@ -12593,6 +12658,66 @@
 "com.app.cy.hellofitpro",
 "Henr1klmb",
 "Enable custom watchfaces"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Bypass Foodmandu OkHttp certificate pinning"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Disable Foodmandu Facebook IAP tracking"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Disable Foodmandu Firebase Analytics collection"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Disable Foodmandu Firebase Analytics instance ID"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Disable Foodmandu Firebase Analytics screen reporting"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Disable Foodmandu in-app update prompt"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Hide Foodmandu payment promo banners"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Hide Foodmandu store promo banners"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Hide Foodmandu store promo cards"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Hide Foodmandu store subcategory banners"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Remove Foodmandu advertising ID permissions"
+],
+[
+"com.app.foodmandu",
+"VoidPanther0",
+"Spoof Foodmandu advertising ID"
 ],
 [
 "com.app.mlounge",
@@ -20001,6 +20126,156 @@
 ],
 [
 "com.chess",
+"Showshin",
+"Accent color"
+],
+[
+"com.chess",
+"Showshin",
+"App logs"
+],
+[
+"com.chess",
+"Showshin",
+"Arcade animations"
+],
+[
+"com.chess",
+"Showshin",
+"Arrows in games"
+],
+[
+"com.chess",
+"Showshin",
+"Arrows in reviews"
+],
+[
+"com.chess",
+"Showshin",
+"Board colors"
+],
+[
+"com.chess",
+"Showshin",
+"Clone Chess.com"
+],
+[
+"com.chess",
+"Showshin",
+"Customize Home screen"
+],
+[
+"com.chess",
+"Showshin",
+"Customize bottom bar"
+],
+[
+"com.chess",
+"Showshin",
+"Disable FLAG_SECURE"
+],
+[
+"com.chess",
+"Showshin",
+"Disable telemetry"
+],
+[
+"com.chess",
+"Showshin",
+"Discord Rich Presence"
+],
+[
+"com.chess",
+"Showshin",
+"Find the computer on the network"
+],
+[
+"com.chess",
+"Showshin",
+"Game Review on your computer"
+],
+[
+"com.chess",
+"Showshin",
+"Global Crash Handler"
+],
+[
+"com.chess",
+"Showshin",
+"Great and Brilliant moves analysis"
+],
+[
+"com.chess",
+"Showshin",
+"Hide Premium-only content"
+],
+[
+"com.chess",
+"Showshin",
+"Lichess Puzzles"
+],
+[
+"com.chess",
+"Showshin",
+"Limits as toasts"
+],
+[
+"com.chess",
+"Showshin",
+"No ads"
+],
+[
+"com.chess",
+"Showshin",
+"No rating prompts"
+],
+[
+"com.chess",
+"Showshin",
+"Prefer IPv4"
+],
+[
+"com.chess",
+"Showshin",
+"Showshin's Patches settings"
+],
+[
+"com.chess",
+"Showshin",
+"Stockfish analysis"
+],
+[
+"com.chess",
+"Showshin",
+"Time controls under a minute"
+],
+[
+"com.chess",
+"Showshin",
+"Unlimited Game Review"
+],
+[
+"com.chess",
+"Showshin",
+"Unlimited Play Coach"
+],
+[
+"com.chess",
+"Showshin",
+"Unlock Premium content"
+],
+[
+"com.chess",
+"Showshin",
+"Unlock all bots"
+],
+[
+"com.chess",
+"Showshin",
+"Unlock all themes"
+],
+[
+"com.chess",
 "VenusIsJaded Chess",
 "Ad-Free"
 ],
@@ -21338,6 +21613,11 @@
 "com.community.oneroom",
 "Hxreborn",
 "Hide BuzzBox"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
+"Hide Home categories and rows"
 ],
 [
 "com.community.oneroom",
@@ -33825,6 +34105,56 @@
 "Unlock premium"
 ],
 [
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Bypass QFX OkHttp certificate pinning"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX AppsFlyer ad ID collection"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX Crashlytics collection"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX Crashlytics reporting"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX Firebase Analytics collection"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX Firebase Analytics event logging"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX Firebase Remote Config fetch"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX OneSignal identity tracking"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX advertising ID"
+],
+[
+"com.exolutus.qfxcinemas",
+"VoidPanther0",
+"Disable QFX app backup"
+],
+[
 "com.expedia.bookings",
 "JC3901",
 "Allow screenshots"
@@ -37197,6 +37527,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Hide the status bar"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Hide the tab bar while scrolling"
 ],
 [
@@ -37253,6 +37588,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Keep taps in the chat preview"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Keep the old icons"
 ],
 [
 "com.facebook.orca",
@@ -37478,6 +37818,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Send videos without re-encoding"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Send with Enter on a keyboard"
 ],
 [
 "com.facebook.orca",
@@ -46617,12 +46962,22 @@
 [
 "com.google.android.apps.photos",
 "Airstrike200",
+"Back up photos only"
+],
+[
+"com.google.android.apps.photos",
+"Airstrike200",
 "Custom branding"
 ],
 [
 "com.google.android.apps.photos",
 "Airstrike200",
 "GmsCore support"
+],
+[
+"com.google.android.apps.photos",
+"Airstrike200",
+"Share privacy"
 ],
 [
 "com.google.android.apps.photos",
@@ -46818,6 +47173,11 @@
 "com.google.android.apps.photos",
 "Bearinmind",
 "Remove telemetry"
+],
+[
+"com.google.android.apps.photos",
+"De-Vanced",
+"MicroG support"
 ],
 [
 "com.google.android.apps.photos",
@@ -53822,6 +54182,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Full Transcript Chip"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "G Logo on Spacebar"
 ],
 [
@@ -54162,6 +54527,11 @@
 [
 "com.google.android.inputmethod.latin",
 "assc0d3r",
+"Shift Recase Guard Selection Hook"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
 "Show All Emoji"
 ],
 [
@@ -54173,6 +54543,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Smart Pair Auto-Close & Wrap Selection"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Smart Space Commit Hook"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -54333,6 +54708,11 @@
 "com.google.android.inputmethod.latin",
 "assc0d3r",
 "Use Bluetooth Microphone"
+],
+[
+"com.google.android.inputmethod.latin",
+"assc0d3r",
+"Verbatim Mode"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -56592,6 +56972,11 @@
 [
 "com.halo.wifikey.wifilocating",
 "Toidicakhia",
+"Save Wi-Fi passwords to system settings"
+],
+[
+"com.halo.wifikey.wifilocating",
+"Toidicakhia",
 "Skip foreground splash screen"
 ],
 [
@@ -56618,6 +57003,141 @@
 "com.halo.wifikey.wifilocating",
 "Toidicakhia",
 "Spoof purchase success"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Bypass Hamrobazar certificate chain checks"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar AppMeasurement components"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar Crashlytics collection"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar Crashlytics registrar"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar Firebase Analytics collection"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar Firebase Analytics screen reporting"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar Firebase Remote Config fetch"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar Google Analytics ad ID collection"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Disable Hamrobazar home ad models"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Hide Hamrobazar roadblock ad screen"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Remove Hamrobazar advertising ID permissions"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Spoof Hamrobazar emulator device state"
+],
+[
+"com.hamrobazar.android",
+"VoidPanther0",
+"Spoof Hamrobazar rooted device state"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Facebook SDK analytics collection"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Firebase Messaging auto-initialization"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Google Analytics SSAID collection"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Google Analytics advertising ID collection"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Hamro Keyboard AppMeasurement components"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Hamro Keyboard Crashlytics collection"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable Hamro Keyboard Firebase Analytics collection"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Disable MiniApp browser banner ads"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Enable Android backup"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Unlock premium e-cards"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Unlock premium keyboard backgrounds"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Unlock premium keyboard themes"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Unlock premium message templates"
+],
+[
+"com.hamrokeyboard",
+"VoidPanther0",
+"Unlock premium sticker packs"
 ],
 [
 "com.hamropatro",
@@ -68492,6 +69012,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "Edbfi",
+"Fix media links"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Edbfi",
 "Fix post thumbnails"
 ],
 [
@@ -69007,6 +69532,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Fix Open in browser"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Fix Redgifs API"
 ],
 [
@@ -69292,6 +69822,16 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Say why media is missing"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Scrub through GIFs"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Send a message without a subject"
 ],
 [
@@ -69318,6 +69858,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Show downloads as a Live Update"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Show mature content"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -69378,6 +69923,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Stop the toolbar menus closing the app"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Sync Up in Sync's setup"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -72792,6 +73342,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Account switcher"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "All History share destinations"
 ],
 [
@@ -72818,6 +73373,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Avoid duplicate camera capture"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Battery caption"
 ],
 [
 "com.locket.Locket",
@@ -72867,6 +73427,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Camera level line"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Camera orientation rotation"
 ],
 [
@@ -72908,6 +73473,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Config editor"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Crop & rotate photos"
 ],
 [
 "com.locket.Locket",
@@ -72983,6 +73553,16 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Disable store review prompts"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Double-tap widget to like"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Dual camera"
 ],
 [
 "com.locket.Locket",
@@ -73172,6 +73752,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Low-data mode"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Microphone toggle"
 ],
 [
@@ -73207,7 +73792,17 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Pin friends & groups"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Privacy Choices setting"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Private upload (Only me)"
 ],
 [
 "com.locket.Locket",
@@ -73403,6 +73998,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Volume key zoom"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Widget friends"
 ],
 [
 "com.locket.Locket",
@@ -76275,6 +76875,121 @@
 "Own premium plan"
 ],
 [
+"com.meroshare.app",
+"VoidPanther0",
+"Allow cleartext traffic"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Bypass WebView SSL errors"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Bypass certificate pinning"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable Crashlytics logging"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable Firebase Analytics events"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable Firebase Analytics runtime collection"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable Firebase init provider"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable MeroShare AppMeasurement components"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable MeroShare Crashlytics collection"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable MeroShare Firebase Analytics collection"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal FCM components"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal HMS service"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal boot receivers"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal in-app messages"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal notification dismiss receiver"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal notification open components"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable OneSignal sync services"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable WorkManager diagnostics receiver"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable advertising ID"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Disable allow backup"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Enable app debugging"
+],
+[
+"com.meroshare.app",
+"VoidPanther0",
+"Skip splash delay"
+],
+[
 "com.merriamwebster",
 "Hoodles",
 "Enable Premium"
@@ -77285,6 +78000,16 @@
 "Material You colors"
 ],
 [
+"com.mkarpenko.worldbox",
+"Rahmanjimmy504 WorldBox",
+"No ads"
+],
+[
+"com.mkarpenko.worldbox",
+"Rahmanjimmy504 WorldBox",
+"Premium unlock (experimental)"
+],
+[
 "com.mm.android.smartlifeiot",
 "V1b3Harshal",
 "Block telemetry and promo pushes"
@@ -77573,6 +78298,31 @@
 "com.mobisystems.msdict.embedded.wireless.oxford.dictionaryofenglish",
 "Brokenn",
 "Enable Premium"
+],
+[
+"com.moh.nusukapp",
+"ItsArhamRiaz",
+"Disable calendar permission sheet"
+],
+[
+"com.moh.nusukapp",
+"ItsArhamRiaz",
+"Disable exact alarm prompt"
+],
+[
+"com.moh.nusukapp",
+"ItsArhamRiaz",
+"Disable notification permission prompt"
+],
+[
+"com.moh.nusukapp",
+"ItsArhamRiaz",
+"Disable permission required sheet"
+],
+[
+"com.moh.nusukapp",
+"ItsArhamRiaz",
+"Disable root detection"
 ],
 [
 "com.moh.nusukapp",
@@ -78263,6 +79013,71 @@
 "com.muzudre.jump.rope.training.challenges.jumprope",
 "CallMeBeyonder",
 "Unlock Premium"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Bypass Ncell certificate pinning"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell AppMeasurement components"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell Crashlytics collection"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell Crashlytics reporting"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell Crashlytics runtime collection"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell Firebase Analytics collection"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell Firebase Performance collection"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell Microsoft Clarity"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell SSAID collection"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell WebView debugging"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell advertising ID collection"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell app backup"
+],
+[
+"com.mventus.ncell.activity",
+"VoidPanther0",
+"Disable Ncell debuggable flag"
 ],
 [
 "com.mventus.selfcare.activity",
@@ -82050,6 +82865,11 @@
 "Crash of Cars Sideload / APK Expansion Bypass"
 ],
 [
+"com.notebloc.app",
+"HaiGH-Space",
+"Unlock Pro"
+],
+[
 "com.nothing.gallery",
 "Bearinmind",
 "Enable non-Nothing OS ROM support"
@@ -85662,6 +86482,11 @@
 [
 "com.pinterest",
 "HushPinterest",
+"Hide recent apps preview"
+],
+[
+"com.pinterest",
+"HushPinterest",
 "Hide related pins"
 ],
 [
@@ -86292,6 +87117,11 @@
 [
 "com.playz.tv",
 "GinDoki19",
+"Remove ads and restrictions"
+],
+[
+"com.playz.tv",
+"GinDoki19",
 "Remove ads, popups & restrictions"
 ],
 [
@@ -86558,6 +87388,11 @@
 "com.pranshulgg.weather_master_app",
 "Trustosas",
 "Mute background update failures"
+],
+[
+"com.pranshulgg.weather_master_app",
+"Trustosas",
+"WeatherMaster weather bridge debug log"
 ],
 [
 "com.pranshulgg.weather_master_app",
@@ -92005,6 +92840,16 @@
 "Enable non-One UI ROM support"
 ],
 [
+"com.samsung.android.app.smartcapture",
+"DarkByteProjects",
+"Change package name"
+],
+[
+"com.samsung.android.app.smartcapture",
+"DarkByteProjects",
+"Enable non-One UI ROM support"
+],
+[
 "com.samsung.android.calendar",
 "Bearinmind",
 "Change package name"
@@ -94738,6 +95583,11 @@
 "com.smilerlee.klondike",
 "Dieroboter",
 "Remove ad and tracking components"
+],
+[
+"com.smp.musicspeed",
+"HaiGH-Space",
+"Unlock Pro"
 ],
 [
 "com.snapchat.android",
@@ -101063,6 +101913,21 @@
 "com.swiftsofts.rokuremote",
 "Mwbra130",
 "Enable Pro"
+],
+[
+"com.swifttechnology.imepay",
+"VoidPanther0",
+"Disable IME Pay AppMeasurement components"
+],
+[
+"com.swifttechnology.imepay",
+"VoidPanther0",
+"Disable IME Pay Crashlytics collection"
+],
+[
+"com.swifttechnology.imepay",
+"VoidPanther0",
+"Disable IME Pay Firebase Analytics collection"
 ],
 [
 "com.sygic.aura",
@@ -111007,7 +111872,17 @@
 [
 "com.univision.prendetv",
 "PatchLab",
+"Force restricted data processing"
+],
+[
+"com.univision.prendetv",
+"PatchLab",
 "Hide Cast button"
+],
+[
+"com.univision.prendetv",
+"PatchLab",
+"Hide Up-Next upsell"
 ],
 [
 "com.univision.prendetv",
@@ -113127,6 +114002,11 @@
 [
 "com.vkontakte.android",
 "Sevoni VK-Zen",
+"Hide VK Donut"
+],
+[
+"com.vkontakte.android",
+"Sevoni VK-Zen",
 "Hide chat list banners"
 ],
 [
@@ -113248,6 +114128,41 @@
 "com.voltasit.obdeleven",
 "Parideboy",
 "Unlock PRO"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Add contact save button"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Add failure reason viewer"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Enable call recording"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Fix font scaling and layout"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Send with hardware keyboard"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Unlock orientation and split screen"
+],
+[
+"com.vooy.mobile",
+"Aaron",
+"Unmask caller numbers"
 ],
 [
 "com.vpn.free.hotspot.secure.vpnify",
@@ -117633,6 +118548,21 @@
 "com.xiaomi.scanner",
 "Bearinmind",
 "Enable non-HyperOS ROM support"
+],
+[
+"com.xiaomi.smarthome",
+"Anhtuan1402",
+"Bypass App Integrity Check"
+],
+[
+"com.xiaomi.smarthome",
+"Anhtuan1402",
+"Suppress Region Mismatch Dialog"
+],
+[
+"com.xiaomi.smarthome",
+"Anhtuan1402",
+"Unlock China Devices in All Regions"
 ],
 [
 "com.xiaomi.wearable",
@@ -122512,6 +123442,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Translate messages with Google"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Unlimited quick messages"
 ],
 [
@@ -127147,6 +128082,11 @@
 [
 "eu.livesport.FlashScore_com",
 "Heval",
+"Hide countries"
+],
+[
+"eu.livesport.FlashScore_com",
+"Heval",
 "Hide finished matches"
 ],
 [
@@ -131465,6 +132405,71 @@
 "Double-tap to bookmark"
 ],
 [
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv AI Work Flagger"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Adblocker"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Bookmark Threshold"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Browsing History"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Downloader"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Enhanced Viewer & Instant Zoom"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Novel Text Copy"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv OLED Dark Theme"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Popular Search Trial"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Popular Search Unlock"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Premium Features"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv Search Ranking"
+],
+[
+"jp.pxv.android",
+"SledgeSune",
+"Pixiv-Patched Drawer Entry"
+],
+[
 "kallossoft.videotophoto",
 "BlazeFTL",
 "Skip splash delay"
@@ -134550,6 +135555,46 @@
 "Block Ad Server"
 ],
 [
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Bypass certificate pinning"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Disable Firebase Analytics collection"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Disable Firebase Analytics runtime events"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Disable Firebase Remote Config fetch"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Disable Smart WiFi action receiver"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Disable app notification receivers"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Override Firebase Remote Config values"
+],
+[
+"np.com.worldlink.worldlinkapp",
+"VoidPanther0",
+"Spoof advertising ID"
+],
+[
 "o.o.joey",
 "Brealorg",
 "Disable ads"
@@ -135808,6 +136853,36 @@
 "org.parcello",
 "V4n1X",
 "Disable ads"
+],
+[
+"org.prowl.torque",
+"Btraas",
+"Arm64 support"
+],
+[
+"org.prowl.torque",
+"Btraas",
+"Bump target SDK to 37 (Android 17)"
+],
+[
+"org.prowl.torque",
+"Btraas",
+"Disable network"
+],
+[
+"org.prowl.torque",
+"Btraas",
+"Disable telemetry"
+],
+[
+"org.prowl.torque",
+"Btraas",
+"Disable unsupported features"
+],
+[
+"org.prowl.torque",
+"Btraas",
+"Support current Android versions"
 ],
 [
 "org.prowl.torquefree",
@@ -139160,6 +140235,16 @@
 "Verbose libVLC logging"
 ],
 [
+"org.videolan.vlc",
+"Stylus",
+"Custom subtitle font"
+],
+[
+"org.videolan.vlc",
+"Stylus",
+"Decouple subtitle scaling"
+],
+[
 "org.wakingup.android",
 "braiNtropy",
 "Disable update prompt"
@@ -142488,6 +143573,76 @@
 "sharefiles.sharemusic.shareapps.filetransfer",
 "Sabbirexist",
 "Remove ads"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Firebase Analytics collection at runtime"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Firebase Messaging auto init"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Firebase Messaging auto init at runtime"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Google Analytics SSAID collection"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Google Analytics ad ID collection"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Google Analytics ad personalization"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Nepal Telecom AppMeasurement components"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable Nepal Telecom Firebase Analytics collection"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Disable app backup"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Enable InAppWebView debugging"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Ignore InAppWebView SSL errors"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Remove ad services permissions"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Remove advertising ID permission"
+],
+[
+"shirantech.android.nepaltelecom",
+"VoidPanther0",
+"Spoof advertising ID"
 ],
 [
 "shub39.momentum.play",

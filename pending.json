@@ -1,23 +1,8 @@
 {
- "[\"__universal__\", \"Office48\", \"Flutter SSL Bypass\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"Office48\", \"PairIP Manifest Fix\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"Office48\", \"SSL Bypass (Resources)\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"Office48\", \"Universal App Branding\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"Office48\", \"Universal PairIP Bypass\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"Office48\", \"Universal SSL Bypass\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"Smacur\", \"Always hide status bar (Immersive mode)\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"com.playz.tv\", \"GinDoki19\", \"Remove ads and restrictions\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"com.pranshulgg.weather_master_app\", \"Trustosas\", \"WeatherMaster weather bridge debug log\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Change package name\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Enable non-One UI ROM support\"]": "2026-12-24T02:20:47.973627+00:00",
- "[\"__universal__\", \"HaiGH-Space\", \"Bypass PairIP Integrity\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"com.apkpure.aegon\", \"Amfakh\", \"GmsCore support\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Arm64 support\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Bump target SDK to 37 (Android 17)\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Disable network\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Disable telemetry\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Disable unsupported features\"]": "2026-12-24T17:08:55.671648+00:00",
- "[\"org.prowl.torque\", \"Btraas\", \"Support current Android versions\"]": "2026-12-24T17:08:55.671648+00:00",
  "[\"__universal__\", \"Adobo\", \"Disable sensors\"]": "2026-12-25T02:20:35.555835+00:00",
- "[\"__universal__\", \"Mben25\", \"Disable License Check\"]": "2026-12-25T02:20:35.555835+00:00"
+ "[\"__universal__\", \"Mben25\", \"Disable License Check\"]": "2026-12-25T02:20:35.555835+00:00",
+ "[\"__universal__\", \"Adobo\", \"Hide installed apps\"]": "2026-12-25T17:10:01.718510+00:00",
+ "[\"com.aurora.store\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
+ "[\"com.aurora.store.debug\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
+ "[\"com.aurora.store.nightly\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00"
 }
