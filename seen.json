@@ -5157,6 +5157,11 @@
 [
 "ai.x.grok",
 "XXLC",
+"Persistent media zoom"
+],
+[
+"ai.x.grok",
+"XXLC",
 "Retry moderated generations"
 ],
 [
@@ -5298,6 +5303,11 @@
 "air.com.vudu.air.DownloaderTablet",
 "Semicoloncolonel",
 "Translate ad break screen"
+],
+[
+"air.com.vudu.air.DownloaderTablet",
+"Semicoloncolonel Mobile",
+"Block Fandango at Home analytics & tracking"
 ],
 [
 "air.com.vudu.air.DownloaderTablet",
@@ -6503,6 +6513,11 @@
 "bbc.mobile.news.ww",
 "Heval",
 "Spoof signature"
+],
+[
+"bbc.mobile.news.ww",
+"Semicoloncolonel Mobile",
+"Block BBC News analytics & tracking"
 ],
 [
 "bbc.mobile.news.ww",
@@ -8297,6 +8312,11 @@
 [
 "co.hinge.app",
 "Semicoloncolonel Mobile",
+"Block Hinge analytics & tracking"
+],
+[
+"co.hinge.app",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -8363,6 +8383,31 @@
 "co.thefabulous.app",
 "HaiGH-Space",
 "Unlock Premium & Journeys"
+],
+[
+"co.trkit.trackit",
+"Rajdave69",
+"Bypass PairIP license check"
+],
+[
+"co.trkit.trackit",
+"Rajdave69",
+"Disable Firebase telemetry collection"
+],
+[
+"co.trkit.trackit",
+"Rajdave69",
+"Disable Talsec freeRASP checks"
+],
+[
+"co.trkit.trackit",
+"Rajdave69",
+"Remove AliExpress promotions and Save More"
+],
+[
+"co.trkit.trackit",
+"Rajdave69",
+"Suppress outdated-version notification prompt"
 ],
 [
 "co.unstatic.habitify",
@@ -9007,6 +9052,11 @@
 [
 "com.abc.abcnews",
 "Semicoloncolonel Mobile",
+"Block ABC News analytics & tracking"
+],
+[
+"com.abc.abcnews",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -9368,6 +9418,11 @@
 "com.adguard.android",
 "AWTMODS",
 "Spoof Premium License"
+],
+[
+"com.adguard.android",
+"Akkay-Dev",
+"Disable Update Check"
 ],
 [
 "com.adguard.android",
@@ -10217,6 +10272,11 @@
 [
 "com.aljazeera.mobile",
 "Semicoloncolonel Mobile",
+"Block Al Jazeera analytics & tracking"
+],
+[
+"com.aljazeera.mobile",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -10657,6 +10717,11 @@
 [
 "com.amazon.avod.thirdpartyclient",
 "Semicoloncolonel Mobile",
+"Block Prime Video analytics & tracking"
+],
+[
+"com.amazon.avod.thirdpartyclient",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -10713,6 +10778,11 @@
 "com.amazon.avod.thirdpartyclient",
 "Semicoloncolonel Mobile",
 "Strip tracking from shared links (experimental)"
+],
+[
+"com.amazon.dee.app",
+"Semicoloncolonel Mobile",
+"Block Amazon Alexa analytics & tracking"
 ],
 [
 "com.amazon.dee.app",
@@ -11138,6 +11208,11 @@
 "com.amcplus.amcfullepisodes",
 "Semicoloncolonel Mobile",
 "Auto-skip (experimental)"
+],
+[
+"com.amcplus.amcfullepisodes",
+"Semicoloncolonel Mobile",
+"Block AMC+ analytics & tracking"
 ],
 [
 "com.amcplus.amcfullepisodes",
@@ -12315,6 +12390,11 @@
 "Start.io banner ads"
 ],
 [
+"com.anonymousaliens.cu",
+"Thebugsmith",
+"Collegia remove ads"
+],
+[
 "com.ansangha.drdriving",
 "Oyasumi",
 "Disable ads"
@@ -13001,6 +13081,11 @@
 ],
 [
 "com.apple.android.music",
+"DanielTheManiel",
+"Android Auto lyrics"
+],
+[
+"com.apple.android.music",
 "EnesCevikdogan",
 "Accent color"
 ],
@@ -13358,6 +13443,11 @@
 "com.apple.atve.androidtv.appletv",
 "Semicoloncolonel Mobile",
 "Auto-skip (Android TV)"
+],
+[
+"com.apple.atve.androidtv.appletv",
+"Semicoloncolonel Mobile",
+"Block Apple TV analytics & tracking"
 ],
 [
 "com.apple.atve.androidtv.appletv",
@@ -14237,6 +14327,11 @@
 [
 "com.att.myWireless",
 "Semicoloncolonel Mobile",
+"Block myAT&T analytics & tracking"
+],
+[
+"com.att.myWireless",
+"Semicoloncolonel Mobile",
 "Block session recording"
 ],
 [
@@ -14607,6 +14702,11 @@
 [
 "com.bah.r1smobile",
 "Semicoloncolonel Mobile",
+"Block Recreation.gov analytics & tracking"
+],
+[
+"com.bah.r1smobile",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -14683,6 +14783,11 @@
 "com.baidu.BaiduMap",
 "Sjshb57",
 "Hide Cycling Floating Ad"
+],
+[
+"com.baidu.BaiduMap",
+"Sjshb57",
+"Hide Driving Car Connection Banner"
 ],
 [
 "com.baidu.BaiduMap",
@@ -15078,6 +15183,11 @@
 "com.bamnetworks.mobile.android.gameday.atbat",
 "Semicoloncolonel Mobile",
 "Android TV source notice"
+],
+[
+"com.bamnetworks.mobile.android.gameday.atbat",
+"Semicoloncolonel Mobile",
+"Block MLB analytics & tracking"
 ],
 [
 "com.bamnetworks.mobile.android.gameday.atbat",
@@ -16305,6 +16415,16 @@
 "Free content"
 ],
 [
+"com.bookclubz",
+"Semicoloncolonel Mobile",
+"Block Bookclubs analytics & tracking"
+],
+[
+"com.bookclubz",
+"Semicoloncolonel Mobile",
+"GmsCore support"
+],
+[
 "com.booking",
 "JoFSlash",
 "Allow screenshots"
@@ -16773,6 +16893,11 @@
 "com.brakefield.painter",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.brandingbrand.reactnative.and.bjs",
+"Semicoloncolonel Mobile",
+"Block BJ's analytics & tracking"
 ],
 [
 "com.brandingbrand.reactnative.and.bjs",
@@ -17852,6 +17977,11 @@
 [
 "com.bumble.app",
 "Semicoloncolonel Mobile",
+"Block Bumble analytics & tracking"
+],
+[
+"com.bumble.app",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -17872,12 +18002,22 @@
 [
 "com.bumble.app",
 "Semicoloncolonel Mobile",
+"Hide typing and read status"
+],
+[
+"com.bumble.app",
+"Semicoloncolonel Mobile",
 "Hide upsells"
 ],
 [
 "com.bumble.app",
 "Semicoloncolonel Mobile",
 "Remove ads"
+],
+[
+"com.bumblebff.app",
+"Semicoloncolonel Mobile",
+"Block Bumble analytics & tracking"
 ],
 [
 "com.bumblebff.app",
@@ -18087,6 +18227,11 @@
 [
 "com.buuuk.st",
 "Semicoloncolonel Mobile",
+"Block Straits Times analytics & tracking"
+],
+[
+"com.buuuk.st",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -18198,6 +18343,11 @@
 "com.bydeluxe.d3.android.program.starz",
 "Semicoloncolonel Mobile",
 "Auto-skip (experimental)"
+],
+[
+"com.bydeluxe.d3.android.program.starz",
+"Semicoloncolonel Mobile",
+"Block Starz analytics & tracking"
 ],
 [
 "com.bydeluxe.d3.android.program.starz",
@@ -18902,6 +19052,11 @@
 [
 "com.cbs.app",
 "Semicoloncolonel Mobile",
+"Block Paramount+ analytics & tracking"
+],
+[
+"com.cbs.app",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -18973,6 +19128,11 @@
 "com.cbs.ca",
 "Semicoloncolonel Mobile",
 "Auto-skip intro (experimental)"
+],
+[
+"com.cbs.ca",
+"Semicoloncolonel Mobile",
+"Block Paramount+ analytics & tracking"
 ],
 [
 "com.cbs.ca",
@@ -19142,6 +19302,11 @@
 [
 "com.channelnewsasia",
 "Semicoloncolonel Mobile",
+"Block CNA analytics & tracking"
+],
+[
+"com.channelnewsasia",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -19278,6 +19443,11 @@
 "com.chess",
 "Hyzor",
 "Customize bottom bar"
+],
+[
+"com.chess",
+"Hyzor",
+"GmsCore support"
 ],
 [
 "com.chess",
@@ -20830,6 +21000,16 @@
 "Unlock progress reports"
 ],
 [
+"com.clearchannel.iheartradio.controller",
+"Semicoloncolonel Mobile",
+"Block iHeartRadio analytics & tracking"
+],
+[
+"com.clearchannel.iheartradio.controller",
+"Semicoloncolonel Mobile",
+"Mute ads"
+],
+[
 "com.cloudflare.cloudflareoneagent",
 "0xBaselessProjects",
 "Remove Firebase & Telemetry"
@@ -21077,6 +21257,11 @@
 [
 "com.cnbc.client",
 "Semicoloncolonel Mobile",
+"Block CNBC analytics & tracking"
+],
+[
+"com.cnbc.client",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -21228,6 +21413,11 @@
 "com.cnn.mobile.android.phone",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"com.cnn.mobile.android.phone",
+"Semicoloncolonel Mobile",
+"Block CNN analytics & tracking"
 ],
 [
 "com.cnn.mobile.android.phone",
@@ -21483,6 +21673,11 @@
 "com.community.mbox.tv",
 "Hxreborn",
 "Fix quality selection"
+],
+[
+"com.community.mbox.tv",
+"Hxreborn",
+"Fix region selection"
 ],
 [
 "com.community.mbox.tv",
@@ -21743,6 +21938,11 @@
 "com.costco.app.android",
 "Semicoloncolonel",
 "Hide sponsored products"
+],
+[
+"com.costco.app.android",
+"Semicoloncolonel Mobile",
+"Block Costco analytics & tracking"
 ],
 [
 "com.costco.app.android",
@@ -22607,6 +22807,11 @@
 [
 "com.dailywire.thedailywire",
 "Semicoloncolonel Mobile",
+"Block Daily Wire analytics & tracking"
+],
+[
+"com.dailywire.thedailywire",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -23162,6 +23367,11 @@
 [
 "com.dealnews.android.ui",
 "Semicoloncolonel Mobile",
+"Block DealNews analytics & tracking"
+],
+[
+"com.dealnews.android.ui",
+"Semicoloncolonel Mobile",
 "Block ads"
 ],
 [
@@ -23303,6 +23513,11 @@
 "com.dealseekorg.dealseek",
 "Semicoloncolonel Mobile",
 "Block Bluetooth scanning"
+],
+[
+"com.dealseekorg.dealseek",
+"Semicoloncolonel Mobile",
+"Block DealSeek analytics & tracking"
 ],
 [
 "com.dealseekorg.dealseek",
@@ -31697,6 +31912,11 @@
 [
 "com.disney.disneyplus",
 "Semicoloncolonel Mobile",
+"Block Disney+ analytics & tracking"
+],
+[
+"com.disney.disneyplus",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -31723,6 +31943,11 @@
 "com.disney.disneyplus",
 "Semicoloncolonel Mobile",
 "Hide rating prompt"
+],
+[
+"com.disney.disneyplus",
+"Semicoloncolonel Mobile",
+"Keep playing in the background (experimental)"
 ],
 [
 "com.disney.disneyplus",
@@ -32055,6 +32280,11 @@
 "Remove ads and Google services hooks"
 ],
 [
+"com.dotgears.flappybird",
+"Dieroboter",
+"iOS graphics"
+],
+[
 "com.douban.frodo",
 "feixiangdao",
 "Add Stremio + Nuvio buttons (Douban)"
@@ -32152,6 +32382,11 @@
 [
 "com.dramafever.docclub",
 "Semicoloncolonel Mobile",
+"Block Sundance Now analytics & tracking"
+],
+[
+"com.dramafever.docclub",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -32228,6 +32463,11 @@
 "com.dramafever.shudder",
 "Semicoloncolonel Mobile",
 "Auto-skip (experimental)"
+],
+[
+"com.dramafever.shudder",
+"Semicoloncolonel Mobile",
+"Block Shudder analytics & tracking"
 ],
 [
 "com.dramafever.shudder",
@@ -32552,6 +32792,11 @@
 [
 "com.duolingo",
 "Hxreborn",
+"Linear lesson progress"
+],
+[
+"com.duolingo",
+"Hxreborn",
 "Prevent screenshot detection"
 ],
 [
@@ -32598,6 +32843,11 @@
 "com.duolingo",
 "Hyzor",
 "Enable debug mode"
+],
+[
+"com.duolingo",
+"Hyzor",
+"GmsCore support"
 ],
 [
 "com.duolingo",
@@ -33127,6 +33377,11 @@
 [
 "com.ebay.mobile",
 "Semicoloncolonel Mobile",
+"Block eBay analytics & tracking"
+],
+[
+"com.ebay.mobile",
+"Semicoloncolonel Mobile",
 "Disable auto-updates"
 ],
 [
@@ -33178,6 +33433,11 @@
 "com.eclipse.android",
 "JohnInNL",
 "Android Auto templated media app"
+],
+[
+"com.economist.lamarr",
+"Semicoloncolonel Mobile",
+"Block Economist analytics & tracking"
 ],
 [
 "com.economist.lamarr",
@@ -33253,6 +33513,11 @@
 "com.eet.settings.launcher",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"com.eet.settings.launcher",
+"Semicoloncolonel Mobile",
+"Block Settings Home analytics & tracking"
 ],
 [
 "com.eet.settings.launcher",
@@ -33597,6 +33862,11 @@
 [
 "com.epix.epix.now",
 "Semicoloncolonel Mobile",
+"Block MGM+ analytics & tracking"
+],
+[
+"com.epix.epix.now",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -33838,6 +34108,11 @@
 "com.espn.score_center",
 "Semicoloncolonel Mobile",
 "Android TV source notice"
+],
+[
+"com.espn.score_center",
+"Semicoloncolonel Mobile",
+"Block ESPN analytics & tracking"
 ],
 [
 "com.espn.score_center",
@@ -36632,6 +36907,11 @@
 [
 "com.facebook.lite",
 "Hushfacebook",
+"Open links in external browser in Lite"
+],
+[
+"com.facebook.lite",
+"Hushfacebook",
 "Video controls in Lite"
 ],
 [
@@ -37208,6 +37488,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Chat bar buttons in the + menu"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Chat folders"
 ],
 [
 "com.facebook.orca",
@@ -39527,7 +39812,222 @@
 [
 "com.facebook.orca",
 "k4z3x0r",
+"Messenger Advertising ID Opt-out"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Allow Landscape"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Allow Screenshots"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Appear Offline"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Approximate Location Only"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
 "Messenger Aurora Settings Hub"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Auto Reply"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Block Screenshot Detection"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Block Telemetry Services"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Block Update Prompts"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Blur Behind Menus"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Custom Message Sound"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Disable Audience Network"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Disable Typing Indicator"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Full Quality Photos"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide AI Stickers"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Ads and Promotions"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Avatar Stickers"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Chat Info Items"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Clutter Prompts"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Community Chat Suggestions"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Extra Tabs"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Facebook Button"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Friend Cards"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Games"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Inbox Promotions"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Inbox Subtabs"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Instants"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Mark as Read"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Messages by Word"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Meta AI"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide New Message Button"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide QR Code"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Quick Reaction Button"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Read Receipts"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Status Bar"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Stories Tray"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Story Interstitial Cards"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Tab Bar"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hide Video Call Button"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Highest Refresh Rate"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Hold Stories"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Keep a Message Log"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Limit Installed App List"
 ],
 [
 "com.facebook.orca",
@@ -39537,7 +40037,92 @@
 [
 "com.facebook.orca",
 "k4z3x0r",
+"Messenger Open Chat List From Notifications"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Open Links Externally"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Plain Search Bar"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Quiet Mode"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Read-only Address Book"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Remove Conflicting Permission Declarations"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Remove QuickSnap Entry Points"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Save Played Voice Messages"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Save Viewed Stories"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Separate Install"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Settings Screen"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Silence Group Chats"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Spoof Version"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Stop Device ID Sharing"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Stop Install Referrer"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger Stop Nearby Scans"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
 "Messenger True Black OLED Surface"
+],
+[
+"com.facebook.orca",
+"k4z3x0r",
+"Messenger View Stories Anonymously"
 ],
 [
 "com.facebook.orca",
@@ -40510,6 +41095,16 @@
 "Unlock premium"
 ],
 [
+"com.fetchrewards.fetchrewards.hop",
+"Semicoloncolonel Mobile",
+"Block Fetch Rewards analytics & tracking"
+],
+[
+"com.fetchrewards.fetchrewards.hop",
+"Semicoloncolonel Mobile",
+"Disable Pairip license check"
+],
+[
 "com.fgol.HungrySharkEvolution",
 "Legendsciber",
 "Hungry Shark Currency Hack"
@@ -40803,6 +41398,11 @@
 "com.fivemobile.thescore",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
+],
+[
+"com.fivemobile.thescore",
+"Semicoloncolonel Mobile",
+"Block theScore analytics & tracking"
 ],
 [
 "com.fivemobile.thescore",
@@ -41137,6 +41737,11 @@
 [
 "com.fox.foxone",
 "Semicoloncolonel Mobile",
+"Block Fox One analytics & tracking"
+],
+[
+"com.fox.foxone",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -41293,6 +41898,11 @@
 "com.fox.fts.android",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"com.fox.fts.android",
+"Semicoloncolonel Mobile",
+"Block Fox Local analytics & tracking"
 ],
 [
 "com.fox.fts.android",
@@ -41483,6 +42093,11 @@
 "com.foxnews.android",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"com.foxnews.android",
+"Semicoloncolonel Mobile",
+"Block Fox News analytics & tracking"
 ],
 [
 "com.foxnews.android",
@@ -44060,6 +44675,36 @@
 "Patch settings"
 ],
 [
+"com.google.android.apps.labs.whisk",
+"Ryan-C-Official",
+"Disable CUI timers"
+],
+[
+"com.google.android.apps.labs.whisk",
+"Ryan-C-Official",
+"Disable Firebase Analytics"
+],
+[
+"com.google.android.apps.labs.whisk",
+"Ryan-C-Official",
+"Disable Primes telemetry"
+],
+[
+"com.google.android.apps.labs.whisk",
+"Ryan-C-Official",
+"Remove Google One upsells"
+],
+[
+"com.google.android.apps.magazines",
+"Hfbauman",
+"Enable custom tabs"
+],
+[
+"com.google.android.apps.magazines",
+"Hfbauman",
+"MicroG support"
+],
+[
 "com.google.android.apps.magazines",
 "Hoodles",
 "Enable custom tabs"
@@ -45883,6 +46528,11 @@
 "com.google.android.apps.maps",
 "Richomeless",
 "Maps: no Live Update request"
+],
+[
+"com.google.android.apps.maps",
+"Selim-Durmus",
+"Hide sponsored results"
 ],
 [
 "com.google.android.apps.maps",
@@ -49753,6 +50403,21 @@
 "com.google.android.gm",
 "Mlkem",
 "Gmail account visibility"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Account ID Fallback for Clone"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Account Switch Lock Bypass"
+],
+[
+"com.google.android.googlequicksearchbox",
+"2u1jun",
+"Account Sync Binder Loop Fix"
 ],
 [
 "com.google.android.googlequicksearchbox",
@@ -54846,6 +55511,11 @@
 ],
 [
 "com.google.android.youtube",
+"DanielTheManiel",
+"Hide live stream replays"
+],
+[
+"com.google.android.youtube",
 "DynamicKeepAlive",
 "DKA-Kizzy bridge for YouTube"
 ],
@@ -55837,6 +56507,11 @@
 [
 "com.gotv.nflgamecenter.us.lite",
 "Semicoloncolonel Mobile",
+"Block NFL analytics & tracking"
+],
+[
+"com.gotv.nflgamecenter.us.lite",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -55917,6 +56592,11 @@
 [
 "com.gowish.app",
 "Semicoloncolonel Mobile",
+"Block GoWish analytics & tracking"
+],
+[
+"com.gowish.app",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -55928,6 +56608,16 @@
 "com.gpsmapcamera.geotagginglocationonphoto",
 "Rudrakshrajpurohit417",
 "Premium Unlocked"
+],
+[
+"com.grailr.carrotweather",
+"Semicoloncolonel Mobile",
+"Block analytics & tracking"
+],
+[
+"com.grailr.carrotweather",
+"Semicoloncolonel Mobile",
+"Hide ads"
 ],
 [
 "com.grandgames.catblockjam",
@@ -56553,6 +57243,36 @@
 "com.groundspeak.geocaching.intro",
 "ImNoammm",
 "Unlock map filters"
+],
+[
+"com.groupon",
+"Semicoloncolonel Mobile",
+"Block Groupon analytics & tracking"
+],
+[
+"com.groupon",
+"Semicoloncolonel Mobile",
+"Block ads"
+],
+[
+"com.groupon",
+"Semicoloncolonel Mobile",
+"Disable auto-updates"
+],
+[
+"com.groupon",
+"Semicoloncolonel Mobile",
+"Hide prompts and pop-ups"
+],
+[
+"com.groupon",
+"Semicoloncolonel Mobile",
+"Hide sponsored deals"
+],
+[
+"com.groupon",
+"Semicoloncolonel Mobile",
+"Strip affiliate links"
 ],
 [
 "com.gsmarena.android",
@@ -57922,6 +58642,11 @@
 [
 "com.hulu.plus",
 "Semicoloncolonel Mobile",
+"Block Hulu analytics & tracking"
+],
+[
+"com.hulu.plus",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -58958,6 +59683,16 @@
 "com.insigniadpfgmailcom.oplmonitor",
 "Bugg4",
 "Spoof app version"
+],
+[
+"com.instabridge.android",
+"Semicoloncolonel Mobile",
+"Block Instabridge analytics & tracking"
+],
+[
+"com.instabridge.android",
+"Semicoloncolonel Mobile",
+"Hide launcher ads"
 ],
 [
 "com.instagram.android",
@@ -67172,6 +67907,11 @@
 [
 "com.justwatch.justwatch",
 "Semicoloncolonel Mobile",
+"Block JustWatch analytics & tracking"
+],
+[
+"com.justwatch.justwatch",
+"Semicoloncolonel Mobile",
 "Block ads"
 ],
 [
@@ -67443,6 +68183,11 @@
 "com.kanopy",
 "Semicoloncolonel",
 "Hide survey"
+],
+[
+"com.kanopy",
+"Semicoloncolonel Mobile",
+"Block Kanopy analytics & tracking"
 ],
 [
 "com.kanopy",
@@ -68512,6 +69257,11 @@
 [
 "com.kouponai",
 "Semicoloncolonel Mobile",
+"Block Koupon analytics & tracking"
+],
+[
+"com.kouponai",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -69177,6 +69927,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "Mix",
+"Fix profile links"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
 "Fix r/random"
 ],
 [
@@ -69248,6 +70003,11 @@
 "com.laurencedawson.reddit_sync",
 "Mix",
 "Show subreddit highlights"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
+"Show subreddit restrictions"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -73557,6 +74317,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Double-tap a Locket to like"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Double-tap widget to like"
 ],
 [
@@ -73633,6 +74398,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Friends-of-friends suggestions"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Front flash color"
 ],
 [
 "com.locket.Locket",
@@ -73907,6 +74677,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Streak keeper"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Strip upload metadata"
 ],
 [
@@ -73963,6 +74738,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Upload failure notifications"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Upload motion photos as still photos"
 ],
 [
 "com.locket.Locket",
@@ -74848,6 +75628,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Gold Suite & Anytime Message Retract"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Hardware Button Zoom"
 ],
 [
 "com.locket.Locket",
@@ -76532,6 +77317,11 @@
 [
 "com.medscape.android",
 "Semicoloncolonel Mobile",
+"Block Medscape analytics & tracking"
+],
+[
+"com.medscape.android",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -76758,6 +77548,11 @@
 "com.meesho.supply",
 "semi-column",
 "Tap-to-play product videos"
+],
+[
+"com.meetrixonline.drawnames",
+"Semicoloncolonel Mobile",
+"Block DrawNames analytics & tracking"
 ],
 [
 "com.meetrixonline.drawnames",
@@ -77600,6 +78395,11 @@
 "Unbloat (trim manifest)"
 ],
 [
+"com.microsoft.xboxone.smartglass",
+"Semicoloncolonel Mobile",
+"Block Xbox analytics & tracking"
+],
+[
 "com.mightygamesgroup.shootyskies",
 "byehi98",
 "Shooty Skies Ad-Free (Ads blocked + instant rewards)"
@@ -78300,6 +79100,11 @@
 "Enable Premium"
 ],
 [
+"com.mobisystems.office",
+"WunderWungiel",
+"Unlock premium"
+],
+[
 "com.moh.nusukapp",
 "ItsArhamRiaz",
 "Disable calendar permission sheet"
@@ -78557,6 +79362,11 @@
 [
 "com.moviebase",
 "Semicoloncolonel Mobile",
+"Block Moviebase analytics & tracking"
+],
+[
+"com.moviebase",
+"Semicoloncolonel Mobile",
 "Block ads"
 ],
 [
@@ -78663,6 +79473,11 @@
 "com.moviesanywhere.goo",
 "Gittermaster",
 "Hide device identifiers"
+],
+[
+"com.moviesanywhere.goo",
+"Semicoloncolonel Mobile",
+"Block Movies Anywhere analytics & tracking"
 ],
 [
 "com.moviesanywhere.goo",
@@ -79757,6 +80572,11 @@
 [
 "com.nbaimd.gametime.nba2011",
 "Semicoloncolonel Mobile",
+"Block NBA analytics & tracking"
+],
+[
+"com.nbaimd.gametime.nba2011",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -79918,6 +80738,11 @@
 "com.nbcnews.msnbc.mobile",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"com.nbcnews.msnbc.mobile",
+"Semicoloncolonel Mobile",
+"Block MS NOW analytics & tracking"
 ],
 [
 "com.nbcnews.msnbc.mobile",
@@ -82130,6 +82955,21 @@
 "Unlock premium"
 ],
 [
+"com.newsweek.androidapp",
+"Semicoloncolonel Mobile",
+"Block Newsweek analytics & tracking"
+],
+[
+"com.newsweek.androidapp",
+"Semicoloncolonel Mobile",
+"Hide prompts and pop-ups"
+],
+[
+"com.newsweek.androidapp",
+"Semicoloncolonel Mobile",
+"Route traffic through a proxy"
+],
+[
 "com.nexon.tfdc",
 "Santodan",
 "TFD Companion - NGSM validation diagnostics - Troubleshooting purpose"
@@ -82208,6 +83048,11 @@
 "com.nexstar.newsnation",
 "Semicoloncolonel Mobile",
 "Android TV source notice"
+],
+[
+"com.nexstar.newsnation",
+"Semicoloncolonel Mobile",
+"Block NewsNation analytics & tracking"
 ],
 [
 "com.nexstar.newsnation",
@@ -82573,6 +83418,11 @@
 "com.nike.plusgps",
 "Madushas",
 "Remove ads"
+],
+[
+"com.nikkei.asia",
+"Semicoloncolonel Mobile",
+"Block Nikkei Asia analytics & tracking"
 ],
 [
 "com.nikkei.asia",
@@ -83122,6 +83972,11 @@
 [
 "com.nytimes.android",
 "Semicoloncolonel Mobile",
+"Block New York Times analytics & tracking"
+],
+[
+"com.nytimes.android",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -83192,6 +84047,11 @@
 [
 "com.nytimes.cooking",
 "Semicoloncolonel Mobile",
+"Block NYT Cooking analytics & tracking"
+],
+[
+"com.nytimes.cooking",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -83233,6 +84093,11 @@
 "com.nytimes.crossword",
 "Hyzor",
 "Unlock Subscription"
+],
+[
+"com.nytimes.crossword",
+"Semicoloncolonel Mobile",
+"Block NYT Games analytics & tracking"
 ],
 [
 "com.nytimes.crossword",
@@ -83793,6 +84658,11 @@
 "com.onelouder.baconreader",
 "JoanComasFdz",
 "Markdown editor"
+],
+[
+"com.onelouder.baconreader",
+"JoanComasFdz",
+"Open subreddit from sidebar"
 ],
 [
 "com.onelouder.baconreader",
@@ -84687,6 +85557,11 @@
 [
 "com.overdrive.mobile.android.libby",
 "Semicoloncolonel Mobile",
+"Block Libby analytics & tracking"
+],
+[
+"com.overdrive.mobile.android.libby",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -85157,6 +86032,11 @@
 [
 "com.particlenews.newsbreak",
 "Semicoloncolonel Mobile",
+"Block NewsBreak analytics & tracking"
+],
+[
+"com.particlenews.newsbreak",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -85377,6 +86257,11 @@
 [
 "com.pbs.video",
 "Semicoloncolonel Mobile",
+"Block PBS analytics & tracking"
+],
+[
+"com.pbs.video",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -85543,6 +86428,11 @@
 "com.peacocktv.peacockandroid",
 "Semicoloncolonel Mobile",
 "Auto-skip intro and recap (experimental)"
+],
+[
+"com.peacocktv.peacockandroid",
+"Semicoloncolonel Mobile",
+"Block Peacock analytics & tracking"
 ],
 [
 "com.peacocktv.peacockandroid",
@@ -87208,6 +88098,11 @@
 "com.plexapp.android",
 "Semicoloncolonel Mobile",
 "Android TV source notice"
+],
+[
+"com.plexapp.android",
+"Semicoloncolonel Mobile",
+"Block Plex analytics & tracking"
 ],
 [
 "com.plexapp.android",
@@ -90348,6 +91243,11 @@
 "com.reworewo.prayertimes",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.rfi.sams.android",
+"Semicoloncolonel Mobile",
+"Block Sam's Club analytics & tracking"
 ],
 [
 "com.rfi.sams.android",
@@ -93917,6 +94817,11 @@
 [
 "com.scmp.newspulse",
 "Semicoloncolonel Mobile",
+"Block South China Morning Post analytics & tracking"
+],
+[
+"com.scmp.newspulse",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -94358,6 +95263,16 @@
 "com.sec.android.app.shealth",
 "LinkSheet",
 "Bypass 'Unsupported browser' error"
+],
+[
+"com.sec.android.app.shealth",
+"Samsung Health",
+"Disable Samsung diagnostics"
+],
+[
+"com.sec.android.app.shealth",
+"Samsung Health",
+"Health data sharing on non-Samsung phones"
 ],
 [
 "com.sec.android.app.shealth",
@@ -95408,6 +96323,11 @@
 "com.sirius",
 "Semicoloncolonel",
 "Mask live ad breaks"
+],
+[
+"com.sirius",
+"Semicoloncolonel Mobile",
+"Block SiriusXM analytics & tracking"
 ],
 [
 "com.sirius",
@@ -96755,6 +97675,11 @@
 "Enable Premium"
 ],
 [
+"com.snorelab.app",
+"Hyzor",
+"GmsCore support"
+],
+[
 "com.snowcorp.stickerly.android",
 "C0ldF",
 "Unlock Plus"
@@ -97163,6 +98088,11 @@
 "com.softissimo.reverso.context",
 "GitGitro",
 "Unlock Reverso Context Premium"
+],
+[
+"com.sokak.imposter",
+"Thebugsmith",
+"Imposter full access"
 ],
 [
 "com.solid.teleprompter",
@@ -101737,6 +102667,11 @@
 [
 "com.substack.app",
 "Semicoloncolonel Mobile",
+"Block Substack analytics & tracking"
+],
+[
+"com.substack.app",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -103092,6 +104027,11 @@
 [
 "com.theathletic",
 "Semicoloncolonel Mobile",
+"Block The Athletic analytics & tracking"
+],
+[
+"com.theathletic",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -103270,6 +104210,31 @@
 "SKU at top of item page"
 ],
 [
+"com.thekrazycouponlady.kcl",
+"Semicoloncolonel Mobile",
+"Block Krazy Coupon Lady analytics & tracking"
+],
+[
+"com.thekrazycouponlady.kcl",
+"Semicoloncolonel Mobile",
+"Disable auto-updates"
+],
+[
+"com.thekrazycouponlady.kcl",
+"Semicoloncolonel Mobile",
+"GmsCore support"
+],
+[
+"com.thekrazycouponlady.kcl",
+"Semicoloncolonel Mobile",
+"Hide rating prompt"
+],
+[
+"com.thekrazycouponlady.kcl",
+"Semicoloncolonel Mobile",
+"Strip affiliate links"
+],
+[
 "com.themausoft.wpsapppro",
 "BlazeFTL",
 "Remove License Verification"
@@ -103368,6 +104333,11 @@
 "com.thinkdirty.thinkdirtyapp",
 "Dowjames",
 "Unlock premium"
+],
+[
+"com.thomsonreuters.reuters",
+"Semicoloncolonel Mobile",
+"Block Reuters analytics & tracking"
 ],
 [
 "com.thomsonreuters.reuters",
@@ -104372,6 +105342,11 @@
 [
 "com.tinyco.potter",
 "Asphali0n",
+"Change character"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
 "Change character gender"
 ],
 [
@@ -104398,6 +105373,11 @@
 "com.tinyco.potter",
 "Asphali0n",
 "Faster lesson feedback"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
+"Friendship and romance experience multiplier"
 ],
 [
 "com.tinyco.potter",
@@ -106077,6 +107057,11 @@
 [
 "com.tmobile.m1",
 "Semicoloncolonel Mobile",
+"Block T-Mobile Play analytics & tracking"
+],
+[
+"com.tmobile.m1",
+"Semicoloncolonel Mobile",
 "Block TV discovery"
 ],
 [
@@ -106158,6 +107143,11 @@
 "com.tmobile.tuesdays",
 "Semicoloncolonel Mobile",
 "Block Bluetooth scanning"
+],
+[
+"com.tmobile.tuesdays",
+"Semicoloncolonel Mobile",
+"Block T-Life analytics & tracking"
 ],
 [
 "com.tmobile.tuesdays",
@@ -107222,6 +108212,11 @@
 [
 "com.treemolabs.apps.cbsnews",
 "Semicoloncolonel Mobile",
+"Block CBS News analytics & tracking"
+],
+[
+"com.treemolabs.apps.cbsnews",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -107877,6 +108872,11 @@
 [
 "com.truthsocial.android.app",
 "Semicoloncolonel Mobile",
+"Block Truth Social analytics & tracking"
+],
+[
+"com.truthsocial.android.app",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -108127,6 +109127,11 @@
 [
 "com.tubitv",
 "Semicoloncolonel Mobile",
+"Block Tubi analytics & tracking"
+],
+[
+"com.tubitv",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -108317,6 +109322,11 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Fill in Y/N"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Filter activity notifications"
 ],
 [
@@ -108373,6 +109383,11 @@
 "com.tumblr",
 "HushTumblr",
 "Hide advertising ID"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Hide badges beside names"
 ],
 [
 "com.tumblr",
@@ -108557,6 +109572,11 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Mark posts you already reblogged"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "More images per post"
 ],
 [
@@ -108568,6 +109588,11 @@
 "com.tumblr",
 "HushTumblr",
 "Open replies without the keyboard"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Open the exact reblog"
 ],
 [
 "com.tumblr",
@@ -108587,6 +109612,11 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Remember the comment sort"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Remove ad tracking permissions"
 ],
 [
@@ -108597,12 +109627,22 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Restore the dashboard position"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Reveal allowed mature content"
 ],
 [
 "com.tumblr",
 "HushTumblr",
 "Sanitize sharing links"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Select post text"
 ],
 [
 "com.tumblr",
@@ -108627,6 +109667,11 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Show tags on filtered posts"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Skip review prompts"
 ],
 [
@@ -108638,6 +109683,11 @@
 "com.tumblr",
 "HushTumblr",
 "Start on another tab"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Strip photo location"
 ],
 [
 "com.tumblr",
@@ -111747,6 +112797,11 @@
 [
 "com.ultimateguitar.tabs",
 "Hxreborn",
+"Fix silent audio"
+],
+[
+"com.ultimateguitar.tabs",
+"Hxreborn",
 "GmsCore support"
 ],
 [
@@ -112207,6 +113262,11 @@
 [
 "com.usatoday.android.news",
 "Semicoloncolonel Mobile",
+"Block USA TODAY analytics & tracking"
+],
+[
+"com.usatoday.android.news",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -112293,6 +113353,11 @@
 "com.uvnv.mintsim",
 "Semicoloncolonel",
 "Hide rating prompt"
+],
+[
+"com.uvnv.mintsim",
+"Semicoloncolonel Mobile",
+"Block Mint Mobile analytics & tracking"
 ],
 [
 "com.uvnv.mintsim",
@@ -113282,6 +114347,11 @@
 [
 "com.viki.android",
 "Semicoloncolonel Mobile",
+"Block Viki analytics & tracking"
+],
+[
+"com.viki.android",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -113358,6 +114428,11 @@
 "com.visiblemobile.flagship",
 "Semicoloncolonel",
 "Hide rating prompt"
+],
+[
+"com.visiblemobile.flagship",
+"Semicoloncolonel Mobile",
+"Block Visible analytics & tracking"
 ],
 [
 "com.visiblemobile.flagship",
@@ -114337,6 +115412,11 @@
 [
 "com.vzw.hss.myverizon",
 "Semicoloncolonel Mobile",
+"Block My Verizon analytics & tracking"
+],
+[
+"com.vzw.hss.myverizon",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -114942,6 +116022,21 @@
 [
 "com.walmart.android",
 "Semicoloncolonel Mobile",
+"In-store tools"
+],
+[
+"com.walmart.android",
+"Semicoloncolonel Mobile",
+"Price history"
+],
+[
+"com.walmart.android",
+"Semicoloncolonel Mobile",
+"Shopping list tools"
+],
+[
+"com.walmart.android",
+"Semicoloncolonel Mobile",
 "Spoof carrier"
 ],
 [
@@ -115008,6 +116103,11 @@
 "com.washingtonpost.android",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"com.washingtonpost.android",
+"Semicoloncolonel Mobile",
+"Block Washington Post analytics & tracking"
 ],
 [
 "com.washingtonpost.android",
@@ -116817,6 +117917,11 @@
 [
 "com.wbd.hbomax",
 "Semicoloncolonel Mobile",
+"Block HBO Max analytics & tracking"
+],
+[
+"com.wbd.hbomax",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -117032,6 +118137,11 @@
 [
 "com.wbd.stream",
 "Semicoloncolonel Mobile",
+"Block HBO Max analytics & tracking"
+],
+[
+"com.wbd.stream",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -117177,6 +118287,11 @@
 [
 "com.weather.Weather",
 "Semicoloncolonel Mobile",
+"Block Weather Channel analytics & tracking"
+],
+[
+"com.weather.Weather",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -117198,6 +118313,11 @@
 "com.weather.Weather",
 "Semicoloncolonel Mobile",
 "Unlock premium features"
+],
+[
+"com.webmd.android",
+"Semicoloncolonel Mobile",
+"Block WebMD analytics & tracking"
 ],
 [
 "com.webmd.android",
@@ -117438,6 +118558,11 @@
 "com.whaleshark.retailmenot",
 "Semicoloncolonel Mobile",
 "Block Bluetooth scanning"
+],
+[
+"com.whaleshark.retailmenot",
+"Semicoloncolonel Mobile",
+"Block RetailMeNot analytics & tracking"
 ],
 [
 "com.whaleshark.retailmenot",
@@ -117873,6 +118998,16 @@
 "com.whatsapp",
 "Thekiefs",
 "Show WhatsApp banner on Android TV"
+],
+[
+"com.whatsapp",
+"Thekiefs",
+"Show button focus on contact actions"
+],
+[
+"com.whatsapp",
+"Thekiefs",
+"Use landscape in calls"
 ],
 [
 "com.whatsapp",
@@ -118522,6 +119657,11 @@
 [
 "com.xfinity.digitalhome",
 "Semicoloncolonel Mobile",
+"Block Xfinity analytics & tracking"
+],
+[
+"com.xfinity.digitalhome",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -118658,6 +119798,11 @@
 "com.xinesoft.notifications",
 "Wagg13Patch",
 "Remove ads and video blocking"
+],
+[
+"com.xinhuamm.xinhuanews",
+"Semicoloncolonel Mobile",
+"Block Xinhua News analytics & tracking"
 ],
 [
 "com.xinhuamm.xinhuanews",
@@ -118867,6 +120012,11 @@
 [
 "com.xumo.xumo",
 "Semicoloncolonel Mobile",
+"Block Xumo Play analytics & tracking"
+],
+[
+"com.xumo.xumo",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -119037,6 +120187,11 @@
 [
 "com.yahoo.mobile.client.android.finance",
 "Semicoloncolonel Mobile",
+"Block Yahoo Finance analytics & tracking"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -119183,6 +120338,11 @@
 "com.yahoo.mobile.client.android.yahoo",
 "Semicoloncolonel",
 "Skip ads"
+],
+[
+"com.yahoo.mobile.client.android.yahoo",
+"Semicoloncolonel Mobile",
+"Block Yahoo News analytics & tracking"
 ],
 [
 "com.yahoo.mobile.client.android.yahoo",
@@ -126042,6 +127202,11 @@
 [
 "com.zumobi.msnbc",
 "Semicoloncolonel Mobile",
+"Block NBC News analytics & tracking"
+],
+[
+"com.zumobi.msnbc",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -128692,6 +129857,11 @@
 [
 "gov.dhs.tsa.mytsa",
 "Semicoloncolonel Mobile",
+"Block government app analytics & tracking"
+],
+[
+"gov.dhs.tsa.mytsa",
+"Semicoloncolonel Mobile",
 "Disable auto-updates"
 ],
 [
@@ -128728,6 +129898,11 @@
 "gov.fema.mobile.android",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
+],
+[
+"gov.fema.mobile.android",
+"Semicoloncolonel Mobile",
+"Block government app analytics & tracking"
 ],
 [
 "gov.fema.mobile.android",
@@ -128788,6 +129963,11 @@
 "gov.nps.mobileapp",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
+],
+[
+"gov.nps.mobileapp",
+"Semicoloncolonel Mobile",
+"Block government app analytics & tracking"
 ],
 [
 "gov.nps.mobileapp",
@@ -128843,6 +130023,11 @@
 "gov.usda.fs.nfg",
 "Semicoloncolonel Mobile",
 "Block analytics & tracking"
+],
+[
+"gov.usda.fs.nfg",
+"Semicoloncolonel Mobile",
+"Block government app analytics & tracking"
 ],
 [
 "gov.usda.fs.nfg",
@@ -128918,6 +130103,11 @@
 "gov.whitehouse.app",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"gov.whitehouse.app",
+"Semicoloncolonel Mobile",
+"Block White House analytics & tracking"
 ],
 [
 "gov.whitehouse.app",
@@ -131032,6 +132222,16 @@
 [
 "jp.hpgames.Nexus",
 "Koonplo",
+"Change app name"
+],
+[
+"jp.hpgames.Nexus",
+"Koonplo",
+"Clone app"
+],
+[
+"jp.hpgames.Nexus",
+"Koonplo",
 "Unlock frame rate"
 ],
 [
@@ -132232,6 +133432,11 @@
 [
 "jp.or.nhk.nhkworld.tv",
 "Semicoloncolonel Mobile",
+"Block NHK World analytics & tracking"
+],
+[
+"jp.or.nhk.nhkworld.tv",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -132470,6 +133675,11 @@
 "Pixiv-Patched Drawer Entry"
 ],
 [
+"jp.pxv.android",
+"SledgeSune",
+"Sort and search lists"
+],
+[
 "kallossoft.videotophoto",
 "BlazeFTL",
 "Skip splash delay"
@@ -132528,6 +133738,11 @@
 "kr.co.yjteam.dailypay",
 "Hoodles",
 "Enable Premium"
+],
+[
+"kr.co.yna.YonhapNewsEnglish",
+"Semicoloncolonel Mobile",
+"Block Yonhap News analytics & tracking"
 ],
 [
 "kr.co.yna.YonhapNewsEnglish",
@@ -133413,6 +134628,11 @@
 "mnn.Android",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"mnn.Android",
+"Semicoloncolonel Mobile",
+"Block AP News analytics & tracking"
 ],
 [
 "mnn.Android",
@@ -134463,6 +135683,11 @@
 "net.slickdeals.android",
 "Semicoloncolonel Mobile",
 "Block Bluetooth scanning"
+],
+[
+"net.slickdeals.android",
+"Semicoloncolonel Mobile",
+"Block Slickdeals analytics & tracking"
 ],
 [
 "net.slickdeals.android",
@@ -135942,6 +137167,11 @@
 [
 "org.consumerreports.ratings",
 "Semicoloncolonel Mobile",
+"Block Consumer Reports analytics & tracking"
+],
+[
+"org.consumerreports.ratings",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -136043,6 +137273,11 @@
 "org.cspan.app",
 "Semicoloncolonel",
 "Skip ads"
+],
+[
+"org.cspan.app",
+"Semicoloncolonel Mobile",
+"Block C-SPAN analytics & tracking"
 ],
 [
 "org.cspan.app",
@@ -136783,6 +138018,11 @@
 "org.npr.android.news",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"org.npr.android.news",
+"Semicoloncolonel Mobile",
+"Block NPR analytics & tracking"
 ],
 [
 "org.npr.android.news",
@@ -138103,6 +139343,81 @@
 "org.telegram.messenger",
 "newuser7171",
 "Voice to music"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Anti-delete"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Anti-disappearing media"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Anti-screenshot notification"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Bypass content restrictions"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Bypass integrity check"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Disable analytics"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Disable auto-update"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Download speed boost"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Exact message times"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Ghost mode"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Lustgram"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Lystx theme"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Remove ads"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"Unlock Premium"
+],
+[
+"org.telegram.messenger.web",
+"10kx",
+"lustx Settings"
 ],
 [
 "org.telegram.messenger.web",
@@ -140248,6 +141563,11 @@
 "org.wakingup.android",
 "braiNtropy",
 "Disable update prompt"
+],
+[
+"org.watchduty.app",
+"Semicoloncolonel Mobile",
+"Block Watch Duty analytics & tracking"
 ],
 [
 "org.watchduty.app",
@@ -144217,6 +145537,11 @@
 [
 "tv.pluto.android",
 "Semicoloncolonel Mobile",
+"Block Pluto TV analytics & tracking"
+],
+[
+"tv.pluto.android",
+"Semicoloncolonel Mobile",
 "Block analytics & tracking"
 ],
 [
@@ -146898,6 +148223,11 @@
 "wsj.reader_sp",
 "Semicoloncolonel",
 "Spoof carrier"
+],
+[
+"wsj.reader_sp",
+"Semicoloncolonel Mobile",
+"Block Wall Street Journal analytics & tracking"
 ],
 [
 "wsj.reader_sp",
