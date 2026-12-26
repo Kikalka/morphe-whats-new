@@ -1,9 +1,24 @@
 {
- "[\"__universal__\", \"Adobo\", \"Disable sensors\"]": "2026-12-25T02:20:35.555835+00:00",
- "[\"__universal__\", \"Mben25\", \"Disable License Check\"]": "2026-12-25T02:20:35.555835+00:00",
  "[\"__universal__\", \"Adobo\", \"Hide installed apps\"]": "2026-12-25T17:10:01.718510+00:00",
  "[\"com.aurora.store\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
  "[\"com.aurora.store.debug\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
  "[\"com.aurora.store.nightly\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
- "[\"com.aurora.store\", \"Better-Patched\", \"Shevery API support\"]": "2026-12-26T02:09:38.923235+00:00"
+ "[\"__universal__\", \"Cfels\", \"Another app copy\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"Cfels\", \"Debug app traffic\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"Cfels\", \"No Play Store updates\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"Cfels\", \"Original app signature\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"Cfels\", \"Pick install source\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"ImNoammm\", \"Disable Play Store updates\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Bypass in-app purchase\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Change app name\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Change package name\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Change version code\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Disable PairIP license check\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Disable ads (basic)\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Disable all telemetry\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Remove INTERNET permission\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"MightyMich\", \"Spoof device & network\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"__universal__\", \"TheShoqanebi\", \"Data Explorer agent\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Disable share one app toggle\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Disable share one app toggle (\\u26a0 Experimental)\"]": "2026-12-26T16:11:21.023805+00:00"
 }
