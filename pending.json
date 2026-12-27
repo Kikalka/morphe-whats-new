@@ -1,8 +1,4 @@
 {
- "[\"__universal__\", \"Adobo\", \"Hide installed apps\"]": "2026-12-25T17:10:01.718510+00:00",
- "[\"com.aurora.store\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
- "[\"com.aurora.store.debug\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
- "[\"com.aurora.store.nightly\", \"Aurora\", \"MicroG support\"]": "2026-12-25T17:10:01.718510+00:00",
  "[\"__universal__\", \"Cfels\", \"Another app copy\"]": "2026-12-26T16:11:21.023805+00:00",
  "[\"__universal__\", \"Cfels\", \"Debug app traffic\"]": "2026-12-26T16:11:21.023805+00:00",
  "[\"__universal__\", \"Cfels\", \"No Play Store updates\"]": "2026-12-26T16:11:21.023805+00:00",
@@ -20,5 +16,7 @@
  "[\"__universal__\", \"MightyMich\", \"Spoof device & network\"]": "2026-12-26T16:11:21.023805+00:00",
  "[\"__universal__\", \"TheShoqanebi\", \"Data Explorer agent\"]": "2026-12-26T16:11:21.023805+00:00",
  "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Disable share one app toggle\"]": "2026-12-26T16:11:21.023805+00:00",
- "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Disable share one app toggle (\\u26a0 Experimental)\"]": "2026-12-26T16:11:21.023805+00:00"
+ "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Disable share one app toggle (\\u26a0 Experimental)\"]": "2026-12-26T16:11:21.023805+00:00",
+ "[\"com.samsung.android.app.smartcapture\", \"DarkByteProjects\", \"Unlock selfie camera\"]": "2026-12-27T01:19:41.913514+00:00",
+ "[\"com.samsung.android.keyscafe\", \"Bearinmind\", \"Enable non-One UI ROM support\"]": "2026-12-27T01:19:41.913514+00:00"
 }
