@@ -7447,6 +7447,11 @@
 [
 "br.com.ctncardoso.ctncar",
 "Wagg13Patch",
+"Keep account BAN on device"
+],
+[
+"br.com.ctncardoso.ctncar",
+"Wagg13Patch",
 "Keep account BAN on device "
 ],
 [
@@ -9882,12 +9887,27 @@
 [
 "com.adobe.lrmobile",
 "Wagg13Patch",
+"Hide Premium promotions (Samsung Store 12.1.03)"
+],
+[
+"com.adobe.lrmobile",
+"Wagg13Patch",
+"Show Internal Options menu (Samsung Store 12.1.03)"
+],
+[
+"com.adobe.lrmobile",
+"Wagg13Patch",
 "Unlock premium"
 ],
 [
 "com.adobe.lrmobile",
 "Wagg13Patch",
 "Unlock premium (Samsung Store 12.1.02)"
+],
+[
+"com.adobe.lrmobile",
+"Wagg13Patch",
+"Unlock premium (Samsung Store 12.1.03)"
 ],
 [
 "com.adobe.photoshop.retail",
@@ -21303,6 +21323,11 @@
 "com.chess",
 "Showshin",
 "Accent color"
+],
+[
+"com.chess",
+"Showshin",
+"Account switcher"
 ],
 [
 "com.chess",
@@ -34707,6 +34732,11 @@
 [
 "com.edadeal.android",
 "YelloDuxx",
+"Privacy"
+],
+[
+"com.edadeal.android",
+"YelloDuxx",
 "duxxed"
 ],
 [
@@ -45770,6 +45800,16 @@
 "Use logical camera results"
 ],
 [
+"com.google.android.GoogleCamera",
+"Wagg13Patch",
+"Pixel Cam compatibility for Samsung S25 Ultra [BETA TEST - quality not optimized] - Clone"
+],
+[
+"com.google.android.GoogleCamera",
+"Wagg13Patch",
+"Pixel Cam compatibility for Samsung S25 Ultra [BETA TEST - quality not optimized] - Standard"
+],
+[
 "com.google.android.GoogleCameraEng",
 "Kekimurus",
 "Clone Google Camera"
@@ -49371,6 +49411,11 @@
 ],
 [
 "com.google.android.apps.photos",
+"Doom",
+"MicroG support"
+],
+[
+"com.google.android.apps.photos",
 "Hmy0901",
 "Independent media scanner"
 ],
@@ -49818,6 +49863,11 @@
 "com.google.android.apps.photos",
 "Likhsout",
 "Library Power"
+],
+[
+"com.google.android.apps.photos",
+"Likhsout",
+"MicroG support"
 ],
 [
 "com.google.android.apps.photos",
@@ -69470,6 +69520,11 @@
 "Unlock subscription"
 ],
 [
+"com.joongly.kids.learning.games",
+"Sabrina-Moonlight",
+"Unlock premium"
+],
+[
 "com.joshua.jptt",
 "JPTT",
 "Disable Facebook tracking"
@@ -71787,6 +71842,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "Mix",
+"Preload subreddit posts"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
 "Restore deleted content"
 ],
 [
@@ -71803,6 +71863,11 @@
 "com.laurencedawson.reddit_sync",
 "Mix",
 "Show linked videos inline"
+],
+[
+"com.laurencedawson.reddit_sync",
+"Mix",
+"Show loading placeholders"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -72318,6 +72383,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Open links from search"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Open new wiki pages in the browser"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -73098,6 +73168,11 @@
 "com.lemon.lvoverseas",
 "Kveld9 Extra",
 "Bypass Unsafe Package Modal"
+],
+[
+"com.lemon.lvoverseas",
+"Kveld9 Extra",
+"Disable Background Keepalive Services"
 ],
 [
 "com.lemon.lvoverseas",
@@ -77442,6 +77517,21 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Ad Reporting Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket All History Share Destinations"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket AppsFlyer Analytics Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Aurora Control Hub"
 ],
 [
@@ -77452,12 +77542,27 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Auto-Save Sent Photos"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Battery Time Caption"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Birthday Prompt Hider"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Black System Bars"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Camera Grid Overlay"
 ],
 [
 "com.locket.Locket",
@@ -77472,7 +77577,17 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Camera Level Line"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Camera Model for JPEG Copies"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Camera Quality Setting"
 ],
 [
 "com.locket.Locket",
@@ -77487,7 +77602,17 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Caption Overlays Unlock"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Caption Templates"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Caption Tips Hider"
 ],
 [
 "com.locket.Locket",
@@ -77522,12 +77647,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Daily Reminders Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Default Back Camera"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Double Tap Like"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Early History Ads Blocker"
 ],
 [
 "com.locket.Locket",
@@ -77552,7 +77687,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Fix History Reactions"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Fix History Swipe Stall"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Forced-Update Bypass"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Fresher Friend Cache"
 ],
 [
 "com.locket.Locket",
@@ -77567,6 +77717,11 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Full Screen Brightness"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Gallery Photo Studio"
 ],
 [
@@ -77577,7 +77732,42 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Ghost Mode Chat Receipts"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Ghost Mode Moment Views"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Gold Badge Display"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Gold Entitlements Unlock"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Gold Subscribe Button Hider"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Gold Suite & Anytime Message Retract"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Groups Heartbeat Data Saver"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Haptic Feedback Flag"
 ],
 [
 "com.locket.Locket",
@@ -77587,7 +77777,32 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket High Refresh Rate 120Hz"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket High-Quality JPEG Thumbnails"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket History Ads Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket History Cache Window"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket History Catch Up"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket History Friend Cards"
 ],
 [
 "com.locket.Locket",
@@ -77613,6 +77828,26 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket JPEG Quality"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Keep Screen Awake"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Landscape Orientation Lock"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Larger History Pages"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Launcher Settings Shortcut"
 ],
 [
 "com.locket.Locket",
@@ -77643,6 +77878,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Local Streak Number"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Longer Video Recording"
 ],
 [
 "com.locket.Locket",
@@ -77682,7 +77922,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Mute Touch Haptics"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Navigation Bar Pure Black"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Nimbus Startup Control"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Notification Privacy Shield"
 ],
 [
 "com.locket.Locket",
@@ -77693,6 +77948,11 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Offline Caption Phrases"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Paywall V2 Blocker"
 ],
 [
 "com.locket.Locket",
@@ -77727,6 +77987,16 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Pocket Touch Lock"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Privacy Choices Setting"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Private Photo Draft"
 ],
 [
@@ -77742,7 +78012,37 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Profile Cache Stale Limit"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Profile Contact Mask"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Profile Discovery Popups Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Promotional Popups Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket QR Code Scanner"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket QR Discovery Tooltips"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Quick Settings Tile"
 ],
 [
 "com.locket.Locket",
@@ -77752,7 +78052,27 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Raise Friend Limit"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Referral Popups Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Refresh Rate and Keep Awake"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Rollcall & Groups Unlock"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket SSL Pinning Bypass"
 ],
 [
 "com.locket.Locket",
@@ -77763,6 +78083,26 @@
 "com.locket.Locket",
 "k4z3x0r",
 "Locket Screen and Notification Privacy"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Screenshot Privacy"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Seasonal Widget Frame"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Selfie Camera Setting"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Sentry Crash Telemetry Blocker"
 ],
 [
 "com.locket.Locket",
@@ -77782,7 +78122,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Status Bar Pure Black"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Stealth Moment & Chat Ghost"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Store Review Prompts Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Streak Silencer"
 ],
 [
 "com.locket.Locket",
@@ -77817,6 +78172,21 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Upsell Features Blocker"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Username Suggestions"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Username Tip Banner"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Video Upload Size"
 ],
 [
@@ -77832,12 +78202,27 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Volume Down Self-Timer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Volume Key Countdown"
 ],
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Volume Up Self-Timer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Weather Location Override"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Widget Battery Guard"
 ],
 [
 "com.locket.Locket",
@@ -77857,7 +78242,22 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Widget Night Dimmer"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket Widget Refresh & Battery Guard"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Widget Refresh Guard"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket Widget Rounded Corners"
 ],
 [
 "com.locket.Locket",
@@ -77872,7 +78272,17 @@
 [
 "com.locket.Locket",
 "k4z3x0r",
+"Locket Year of the Horse Icon"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
 "Locket custom app name"
+],
+[
+"com.locket.Locket",
+"k4z3x0r",
+"Locket reCAPTCHA Gates Bypass"
 ],
 [
 "com.locket.Locket",
@@ -88450,6 +88860,11 @@
 "Skip ads"
 ],
 [
+"com.pdga.mobile",
+"TedCook94",
+"Pebble support"
+],
+[
 "com.peacocktv.peacockandroid",
 "Cookiemonster75",
 "Clone Peacock"
@@ -95920,6 +96335,11 @@
 "Enable non-One UI ROM support"
 ],
 [
+"com.samsung.android.app.smartcapture",
+"DarkByteProjects",
+"Unlock selfie camera"
+],
+[
 "com.samsung.android.calendar",
 "Bearinmind",
 "Change package name"
@@ -96583,6 +97003,11 @@
 "com.samsung.android.honeyboard",
 "Rocket-Space",
 "Voice input without navigation bar button"
+],
+[
+"com.samsung.android.keyscafe",
+"Bearinmind",
+"Enable non-One UI ROM support"
 ],
 [
 "com.samsung.android.messaging",
@@ -99847,12 +100272,52 @@
 [
 "com.snapchat.android",
 "Gautam",
+"Custom button accent colors"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Hide Snapchat Direct Share suggestions"
+],
+[
+"com.snapchat.android",
+"Gautam",
 "Hide the Quick Cut Lens+ offer"
 ],
 [
 "com.snapchat.android",
 "Gautam",
 "OLED black native backgrounds"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Reduce fixed-slot feed ads"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Remove AdServices attribution permission"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Remove address book permissions"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Remove advertising ID permissions"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Remove background location permission"
+],
+[
+"com.snapchat.android",
+"Gautam",
+"Remove media location permission"
 ],
 [
 "com.snapchat.android",
@@ -107763,6 +108228,11 @@
 "com.tinyco.potter",
 "Asphali0n",
 "Change character gender"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
+"Duel damage and healing multiplier"
 ],
 [
 "com.tinyco.potter",
@@ -119142,6 +119612,11 @@
 [
 "com.waze",
 "Forsigh",
+"Android Auto limit sign size"
+],
+[
+"com.waze",
+"Forsigh",
 "Any audio app as a Waze audio partner"
 ],
 [
@@ -119698,6 +120173,11 @@
 "com.waze",
 "Hfbauman",
 "Traffic meter"
+],
+[
+"com.waze",
+"Hfbauman",
+"Traffic-colored ETA on Android Auto"
 ],
 [
 "com.waze",
@@ -123208,6 +123688,11 @@
 "com.yoosee",
 "Longhangoc",
 "Yoosee Mod Settings"
+],
+[
+"com.yoosee",
+"Wagg13Patch",
+"Yoosee AMOLED Black Theme"
 ],
 [
 "com.yoosee",
@@ -132577,12 +133062,22 @@
 [
 "ginlemon.flowerfree",
 "NotknownnA",
+"Dual light/dark wallpaper"
+],
+[
+"ginlemon.flowerfree",
+"NotknownnA",
 "Enable premium"
 ],
 [
 "ginlemon.flowerfree",
 "NotknownnA",
 "Hide promotions"
+],
+[
+"ginlemon.flowerfree",
+"NotknownnA",
+"No category bar by default"
 ],
 [
 "ginlemon.flowerfree",
@@ -133657,6 +134152,11 @@
 [
 "in.startv.hotstar",
 "aapam",
+"Auto-mute live ads"
+],
+[
+"in.startv.hotstar",
+"aapam",
 "Disable launch sound"
 ],
 [
@@ -133667,7 +134167,17 @@
 [
 "in.startv.hotstar",
 "aapam",
+"Enable logs"
+],
+[
+"in.startv.hotstar",
+"aapam",
 "Hide 4K badge"
+],
+[
+"in.startv.hotstar",
+"aapam",
+"Hide live ad tabs"
 ],
 [
 "in.startv.hotstar",
@@ -137857,6 +138367,11 @@
 [
 "net.apex_designs.pb3",
 "Wagg13Patch",
+"Mod menu"
+],
+[
+"net.apex_designs.pb3",
+"Wagg13Patch",
 "Unlock Purchased"
 ],
 [
@@ -138453,6 +138968,11 @@
 "net.quetta.browser",
 "Brave",
 "Force highest refresh rate"
+],
+[
+"net.quetta.browser",
+"Sabrina-Moonlight",
+"Disable default tracking"
 ],
 [
 "net.quetta.browser",
@@ -145783,6 +146303,36 @@
 "pt.iol.tviplayer.androidtv",
 "70ny0",
 "Unlock web app"
+],
+[
+"pt.observador.mobile.android",
+"70ny0",
+"Local access"
+],
+[
+"pt.observador.mobile.android",
+"70ny0",
+"Local profile"
+],
+[
+"pt.observador.mobile.android",
+"70ny0",
+"Remove Firebase and analytics"
+],
+[
+"pt.observador.mobile.android",
+"70ny0",
+"Remove ads"
+],
+[
+"pt.observador.mobile.android",
+"70ny0",
+"Remove consent prompt"
+],
+[
+"pt.observador.mobile.android",
+"70ny0",
+"Remove tracking"
 ],
 [
 "pt.publico.android",
