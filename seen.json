@@ -381,6 +381,11 @@
 ],
 [
 "__universal__",
+"Doom",
+"MicroG support (universal)"
+],
+[
+"__universal__",
 "HaiGH-Space",
 "Bypass PairIP Integrity"
 ],
@@ -5133,6 +5138,11 @@
 "ai.sider.ChatGPT.android",
 "Madushas",
 "Suppress upgrade prompts"
+],
+[
+"ai.starvia.theme.widget.icon.customize",
+"Sabrina-Moonlight",
+"Unlock premium"
 ],
 [
 "ai.x.grok",
@@ -10871,6 +10881,16 @@
 ],
 [
 "com.alphainventor.filemanager",
+"Akkay-Dev",
+"Disable Telemetry"
+],
+[
+"com.alphainventor.filemanager",
+"Akkay-Dev",
+"Unlock Premium"
+],
+[
+"com.alphainventor.filemanager",
 "Dieroboter",
 "Disable analytics and telemetry"
 ],
@@ -14992,6 +15012,11 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Custom & system font"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Dynamic smart caching"
 ],
 [
@@ -15022,7 +15047,22 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Feature flags & telemetry blocker"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "In-app patch settings"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Jam session (Shared Queue)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Last.fm & ListenBrainz scrobbling"
 ],
 [
 "com.aspiro.tidal",
@@ -15087,7 +15127,17 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Seamless track transitions (Crossfade \u00b7 Legacy)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Seamless track transitions (Crossfade)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Smart DJ transitions (AutoMix)"
 ],
 [
 "com.aspiro.tidal",
@@ -16738,6 +16788,11 @@
 "com.benimaru.official",
 "Christianzz4603",
 "Unlock ad-gated settings"
+],
+[
+"com.bereal.ft",
+"CharlesAttend",
+"Save posts to gallery"
 ],
 [
 "com.bereal.ft",
@@ -18612,12 +18667,27 @@
 [
 "com.brave.browser",
 "Kveld9",
+"Close Tab in Group Order"
+],
+[
+"com.brave.browser",
+"Kveld9",
+"Custom Brave Theme"
+],
+[
+"com.brave.browser",
+"Kveld9",
 "Custom Brave theme"
 ],
 [
 "com.brave.browser",
 "Kveld9",
 "Custom NTP wallpaper"
+],
+[
+"com.brave.browser",
+"Kveld9",
+"Custom New Tab Wallpaper"
 ],
 [
 "com.brave.browser",
@@ -18632,7 +18702,17 @@
 [
 "com.brave.browser",
 "Kveld9",
+"Disable Inactivity Screen"
+],
+[
+"com.brave.browser",
+"Kveld9",
 "Disable Opening Screen"
+],
+[
+"com.brave.browser",
+"Kveld9",
+"Disable System Text Capture"
 ],
 [
 "com.brave.browser",
@@ -18658,6 +18738,11 @@
 "com.brave.browser",
 "Kveld9",
 "Force Refresh Rate"
+],
+[
+"com.brave.browser",
+"Kveld9",
+"Four-Column New Tab Tiles"
 ],
 [
 "com.brave.browser",
@@ -18693,6 +18778,11 @@
 "com.brave.browser",
 "Kveld9",
 "Remove Extra Interface Languages"
+],
+[
+"com.brave.browser",
+"Kveld9",
+"Remove Extra Language Packs"
 ],
 [
 "com.brave.browser",
@@ -25448,6 +25538,11 @@
 "com.deepseek.chat",
 "Madushas",
 "Morphe settings entry"
+],
+[
+"com.deepseek.chat",
+"Madushas",
+"Multi-account switching"
 ],
 [
 "com.deepseek.chat",
@@ -52852,6 +52947,11 @@
 [
 "com.google.android.gm",
 "Bearinmind",
+"Block tracking pixels"
+],
+[
+"com.google.android.gm",
+"Bearinmind",
 "Change app name"
 ],
 [
@@ -63062,6 +63162,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"Hide accounts from the switcher"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Hide activity bubbles"
 ],
 [
@@ -63357,6 +63462,11 @@
 [
 "com.instagram.android",
 "HushGram",
+"Keyboard GIFs and stickers in chats"
+],
+[
+"com.instagram.android",
+"HushGram",
 "Let the screen sleep when a reel stops"
 ],
 [
@@ -63433,6 +63543,11 @@
 "com.instagram.android",
 "HushGram",
 "Pinch to zoom on Reels"
+],
+[
+"com.instagram.android",
+"HushGram",
+"Post priority"
 ],
 [
 "com.instagram.android",
@@ -105367,6 +105482,11 @@
 [
 "com.ss.android.ttmd.video",
 "HushPine",
+"UI scale"
+],
+[
+"com.ss.android.ttmd.video",
+"HushPine",
 "Use non-personalized search"
 ],
 [
@@ -109462,6 +109582,11 @@
 [
 "com.tinyco.potter",
 "Asphali0n",
+"60 FPS"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
 "Allow any name"
 ],
 [
@@ -109518,6 +109643,11 @@
 "com.tinyco.potter",
 "Asphali0n",
 "Full health in duels"
+],
+[
+"com.tinyco.potter",
+"Asphali0n",
+"Gems at launch"
 ],
 [
 "com.tinyco.potter",
@@ -111567,6 +111697,11 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
+"Debug: export mod screens for ADB"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
 "Disable cloud sign-in prompt"
 ],
 [
@@ -111647,6 +111782,11 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
+"Keyboard height limit"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
 "Keys Cafe effects"
 ],
 [
@@ -111687,6 +111827,11 @@
 [
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
+"SwiftKey Reborn branding"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
 "Text editing panel"
 ],
 [
@@ -111703,6 +111848,11 @@
 "com.touchtype.swiftkey",
 "ElectroUndead SwiftKey",
 "Two-finger input"
+],
+[
+"com.touchtype.swiftkey",
+"ElectroUndead SwiftKey",
+"iOS emoji"
 ],
 [
 "com.touchtype.swiftkey",
@@ -113522,6 +113672,11 @@
 [
 "com.tumblr",
 "HushTumblr",
+"Footer buttons on the right"
+],
+[
+"com.tumblr",
+"HushTumblr",
 "Full screen stays on the blog"
 ],
 [
@@ -113558,6 +113713,11 @@
 "com.tumblr",
 "HushTumblr",
 "Hide advertising ID"
+],
+[
+"com.tumblr",
+"HushTumblr",
+"Hide asks"
 ],
 [
 "com.tumblr",
@@ -115818,6 +115978,11 @@
 "com.twitter.android",
 "RicHomeless X",
 "Drawer swipe guard"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
+"Duck Spaces for video"
 ],
 [
 "com.twitter.android",
@@ -125750,6 +125915,11 @@
 "Zen Pinball Free IAP"
 ],
 [
+"com.zenstudios.alienpinball",
+"Legendsciber",
+"Zen Pinball Free IAP"
+],
+[
 "com.zerch.widget",
 "GitGitro",
 "Bypass license check"
@@ -125883,6 +126053,26 @@
 "com.zhiliaoapp.musically",
 "BDCrusher",
 "Sound button actions"
+],
+[
+"com.zhiliaoapp.musically",
+"Bearinmind",
+"Change app icon"
+],
+[
+"com.zhiliaoapp.musically",
+"Bearinmind",
+"Change app name"
+],
+[
+"com.zhiliaoapp.musically",
+"Bearinmind",
+"Change package name"
+],
+[
+"com.zhiliaoapp.musically",
+"Bearinmind",
+"For You grid"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -135057,6 +135247,11 @@
 [
 "ginlemon.flowerfree",
 "MrCool-888",
+"App page background"
+],
+[
+"ginlemon.flowerfree",
+"MrCool-888",
 "Auto-lock home screen editing"
 ],
 [
@@ -135068,6 +135263,11 @@
 "ginlemon.flowerfree",
 "MrCool-888",
 "Fix Galaxy Buds3 Pro widget"
+],
+[
+"ginlemon.flowerfree",
+"MrCool-888",
+"Select multiple apps"
 ],
 [
 "ginlemon.flowerfree",
@@ -140992,6 +141192,11 @@
 [
 "net.oqee.androidmobile",
 "Garnajee",
+"Disable forced update"
+],
+[
+"net.oqee.androidmobile",
+"Garnajee",
 "Disable video ads"
 ],
 [
@@ -141048,6 +141253,11 @@
 "net.quetta.browser",
 "Brave",
 "Force highest refresh rate"
+],
+[
+"net.quetta.browser",
+"Sabrina-Moonlight",
+"Custom setup"
 ],
 [
 "net.quetta.browser",
@@ -147512,6 +147722,21 @@
 [
 "pdb.app",
 "Madushas",
+"Disable first-party analytics"
+],
+[
+"pdb.app",
+"Madushas",
+"Disable local install & signature gate"
+],
+[
+"pdb.app",
+"Madushas",
+"Disable third-party trackers"
+],
+[
+"pdb.app",
+"Madushas",
 "Disable trackers"
 ],
 [
@@ -147527,7 +147752,17 @@
 [
 "pdb.app",
 "Madushas",
+"Google Sign-In support"
+],
+[
+"pdb.app",
+"Madushas",
 "Mock Pro (client-side)"
+],
+[
+"pdb.app",
+"Madushas",
+"Morphe settings"
 ],
 [
 "pdb.app",
