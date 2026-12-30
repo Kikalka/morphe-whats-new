@@ -1,0 +1,48 @@
+name: Exclude an app
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  exclude:
+    # the repo is public: only act on issues opened by you
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Exclude ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Add the app to excluded.txt
+        env:
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          pkg="${TITLE#Exclude }"
+          if ! [[ "$pkg" =~ ^[A-Za-z0-9_.-]+$ ]]; then
+            echo "Not a package id: $pkg"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # retry, so that tapping several links in a row doesn't lose any
+          for try in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin "${{ github.ref_name }}"
+            git reset -q --hard FETCH_HEAD
+            touch excluded.txt
+            if grep -qixF -- "$pkg" excluded.txt; then exit 0; fi
+            [ -z "$(tail -c1 excluded.txt)" ] || echo >> excluded.txt
+            echo "$pkg" >> excluded.txt
+            git add excluded.txt
+            git commit -qm "Exclude $pkg"
+            git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep $((RANDOM % 8 + 2))
+          done
+          exit 1
+
+      - name: Close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue close ${{ github.event.issue.number }} --repo "${{ github.repository }}" --comment "Excluded. No more mails about this app."
