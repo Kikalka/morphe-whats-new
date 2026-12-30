@@ -15,6 +15,7 @@ import json
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import OrderedDict
 from datetime import datetime, timedelta, timezone
@@ -28,6 +29,26 @@ PENDING_FILE = "pending.json"
 FALLBACK_ICON = "https://raw.githubusercontent.com/Kikalka/morphe-whats-new/main/assets/android-icon.png"
 
 e = html.escape
+
+REPO_URL = "https://github.com/Kikalka/morphe-whats-new"
+EXCLUDE_FILE = "excluded.txt"  # one package id per line, "#" starts a comment
+
+
+def load_excluded():
+    if not os.path.exists(EXCLUDE_FILE):
+        return set()
+    with open(EXCLUDE_FILE, encoding="utf-8") as f:
+        return {line.split("#")[0].strip().lower() for line in f} - {""}
+
+
+def exclude_link(pkg, name):
+    """Prefilled GitHub issue; exclude-app.yml turns it into a line in excluded.txt."""
+    query = urllib.parse.urlencode({
+        "title": f"Exclude {pkg}",
+        "body": f"Tap Create to stop getting mails about {name}.",
+    })
+    return (f'<a href="{e(f"{REPO_URL}/issues/new?{query}")}" '
+            'style="margin-left:10px;font-size:11px;font-weight:400;color:#a1a1aa;">Exclude</a>')
 
 
 # --------------------------------------------------------------------------
@@ -144,6 +165,12 @@ seen_apps = {app for app, _, _ in seen}
 new = sorted(current - seen)
 now = datetime.now(timezone.utc)
 
+# Excluded apps never reach the mail. They are still recorded in seen.json, so
+# removing one from the list later doesn't flood you with its old patches.
+excluded = load_excluded()
+skipped = [k for k in new if k[0].lower() in excluded]
+new = [k for k in new if k[0].lower() not in excluded]
+
 # Hold back patches whose app still has no name or icon (site + Play). Each run
 # re-checks them; after HOLD_HOURS they go out anyway with the Android glyph.
 pending = json.load(open(PENDING_FILE)) if os.path.exists(PENDING_FILE) else {}
@@ -211,13 +238,15 @@ elif new:
                              'style="margin:0 0 4px;"><tr>'
                              f'<td style="padding:0 7px 0 0;vertical-align:middle;">{icon_html(app, name)}</td>'
                              f'<td style="vertical-align:middle;font-size:13px;font-weight:500;color:#52525b;">'
-                             f'{e(name)}{badge}</td></tr></table>')
+                             f'{e(name)}{badge}{exclude_link(app, name)}</td></tr></table>')
                 parts.append('<div style="margin:0 0 10px;">' +
                              "".join(chip.format(e(p)) for p in patches) + '</div>')
             parts.append('</div>')
         parts.append('</div>')
     parts.append(f'<div style="margin:12px 0;font-size:13px;"><a href="{SITE}" style="color:#1e5aa8;">'
-                 "Open What's New on the Morphe site</a></div></div>")
+                 "Open What's New on the Morphe site</a> &nbsp;·&nbsp; "
+                 f'<a href="{REPO_URL}/edit/main/{EXCLUDE_FILE}" style="color:#1e5aa8;">'
+                 "Manage excluded apps</a></div></div>")
     body_html = "".join(parts)
 
     # ---------- plain-text commit message ----------
@@ -233,6 +262,9 @@ elif new:
 
     item = {"title": subject, "html": body_html,
             "pubDate": format_datetime(now), "guid": now.strftime("%Y%m%d%H%M%S")}
+
+if skipped and not msg and not first_run:
+    msg = f"Skipped {len(skipped)} patches from excluded apps\n"
 
 if msg:
     json.dump(sorted(seen | (current - held)), open("seen.json", "w"), indent=0)
