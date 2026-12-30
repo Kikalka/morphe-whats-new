@@ -11,3 +11,4 @@ com.opera.mini.native
 tv.twitch.android.app
 com.zing.zalo
 ru.poas.englishwords
+com.viettel.tv360
