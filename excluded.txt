@@ -10,3 +10,4 @@ com.rockstargames.gtasa
 com.opera.mini.native
 tv.twitch.android.app
 com.zing.zalo
+ru.poas.englishwords
