@@ -7,3 +7,4 @@ com.linkedin.android
 com.Splitwise.SplitwiseMobile
 com.laurencedawson.reddit_sync
 com.rockstargames.gtasa
+com.opera.mini.native
