@@ -1,0 +1,2 @@
+# Apps you don't want mails about, one package id per line.
+# To get mails for an app again, delete its line and commit.
