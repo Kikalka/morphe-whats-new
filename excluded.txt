@@ -2,3 +2,4 @@
 # To get mails for an app again, delete its line and commit.
 com.nll.asr
 com.twitter.android
+com.locket.Locket
