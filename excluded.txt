@@ -3,3 +3,4 @@
 com.nll.asr
 com.twitter.android
 com.locket.Locket
+com.linkedin.android
