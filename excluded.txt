@@ -19,3 +19,4 @@ com.rp.rpdiet
 azt.azt
 com.zzkko
 cdiscount.mobile
+com.brave.browser
