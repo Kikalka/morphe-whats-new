@@ -247,6 +247,11 @@
 [
 "__universal__",
 "Adobo",
+"Bypass VPN detection"
+],
+[
+"__universal__",
+"Adobo",
 "Disable sensors"
 ],
 [
@@ -258,6 +263,11 @@
 "__universal__",
 "Alcostrider",
 "Android Auto audio sync"
+],
+[
+"__universal__",
+"AlexRahvalov",
+"VibeGram Build Check"
 ],
 [
 "__universal__",
@@ -547,6 +557,11 @@
 [
 "__universal__",
 "Kveld9",
+"Block Listed Hosts (Universal)"
+],
+[
+"__universal__",
+"Kveld9",
 "Block Trackers (Universal)"
 ],
 [
@@ -588,6 +603,11 @@
 "__universal__",
 "Kveld9",
 "Disable Root Checks"
+],
+[
+"__universal__",
+"Kveld9",
+"Disable Web Link Handling"
 ],
 [
 "__universal__",
@@ -688,6 +708,11 @@
 "__universal__",
 "Kveld9",
 "Strip Sensitive Permissions (Universal)"
+],
+[
+"__universal__",
+"Kveld9",
+"Strip WebP Metadata"
 ],
 [
 "__universal__",
@@ -4981,6 +5006,11 @@
 ],
 [
 "__universal__",
+"Urroxyz",
+"Physical Activity spoof [RECEIVER]"
+],
+[
+"__universal__",
 "Wagg13Patch",
 "Bypass screenshot restrictions"
 ],
@@ -5643,6 +5673,11 @@
 "app.expressiveisland",
 "HaiGH-Space",
 "Unlock Pro"
+],
+[
+"app.foldy.widgets",
+"Sabrina-Moonlight",
+"Unlock premium and remove ads"
 ],
 [
 "app.foxyfitness.pushups",
@@ -7432,6 +7467,11 @@
 [
 "bitpit.launcher",
 "WunderWungiel",
+"Fix search keyboard"
+],
+[
+"bitpit.launcher",
+"WunderWungiel",
 "Open Breezy Weather"
 ],
 [
@@ -7503,6 +7543,76 @@
 "ca.awesome.travis.crossrope.crossrope",
 "CallMeBeyonder",
 "Unlock Premium"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Allow screen rotation"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Block third-party trackers"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Clean up the home screen"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Custom skip lengths"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Hide Premium promotions"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"No nags"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Picture-in-picture"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Playback speed"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Remember video quality"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Remove \"Are you still watching?\""
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Remove ads"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"True black OLED"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Unlock 1080p and CBC News Network"
+],
+[
+"ca.cbc.android.cbctv",
+"Slyakot",
+"Unlock the developer menu"
 ],
 [
 "ca.cbc.mobile.android.cbcnewsandroidwebview",
@@ -7738,6 +7848,11 @@
 "ch.protonmail.android",
 "Hxreborn",
 "Keep list position"
+],
+[
+"ch.protonmail.android",
+"Hxreborn",
+"Keep text size while writing"
 ],
 [
 "ch.protonmail.android",
@@ -10173,6 +10288,81 @@
 "com.aftership.AfterShip",
 "Aidan",
 "Remove Shipment Sync"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Faster series"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Finish photos on the GPU"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Fix crash in long series"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Install next to AGC"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Load a config at launch"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"No contact with AGC's server"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"No frozen camera after a restart"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"No lost photos in quick series"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Open photos from the lock screen"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Preview of an unfinished photo"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Quick access controls"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Remember an early shutter press"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Save photos as HEIC"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Silent when the phone is silent"
+],
+[
+"com.agc.gcam96",
+"Tyanochkuby",
+"Stock look"
 ],
 [
 "com.agendaplanner.taskmangereventmangercalendar",
@@ -16942,6 +17132,11 @@
 [
 "com.bereal.ft",
 "Hxreborn",
+"Fix camera from notification"
+],
+[
+"com.bereal.ft",
+"Hxreborn",
 "Post from gallery"
 ],
 [
@@ -21873,6 +22068,11 @@
 "com.chess",
 "Salmanbappi",
 "Unlock all bots"
+],
+[
+"com.chess",
+"Showshin",
+"AMOLED Black"
 ],
 [
 "com.chess",
@@ -34672,6 +34872,11 @@
 [
 "com.dubox.drive",
 "Hxreborn",
+"Hide reminders and toolbar"
+],
+[
+"com.dubox.drive",
+"Hxreborn",
 "Hide video recommendations"
 ],
 [
@@ -35548,6 +35753,11 @@
 "com.eclipse.android",
 "JohnInNL",
 "Android Auto templated media app"
+],
+[
+"com.eco.iconchanger.themes",
+"Sabrina-Moonlight",
+"Unlock premium, hide ads and tracking"
 ],
 [
 "com.economist.lamarr",
@@ -43328,6 +43538,11 @@
 "com.fctv77.app",
 "GinDoki19",
 "Fit or stretch video in fullscreen"
+],
+[
+"com.fctv77.app",
+"GinDoki19",
+"Remove forced update"
 ],
 [
 "com.fctv77.app",
@@ -57502,7 +57717,37 @@
 [
 "com.google.android.inputmethod.latin",
 "ZarakiTweaks",
+"Z-Board Fonts & Emoji Packs"
+],
+[
+"com.google.android.inputmethod.latin",
+"ZarakiTweaks",
+"Z-Board Inline Calculator"
+],
+[
+"com.google.android.inputmethod.latin",
+"ZarakiTweaks",
+"Z-Board MicroG RE Support"
+],
+[
+"com.google.android.inputmethod.latin",
+"ZarakiTweaks",
+"Z-Board OnePlus Motion & Haptics"
+],
+[
+"com.google.android.inputmethod.latin",
+"ZarakiTweaks",
+"Z-Board Package Rename"
+],
+[
+"com.google.android.inputmethod.latin",
+"ZarakiTweaks",
 "Z-Board Tweaks & Glass"
+],
+[
+"com.google.android.inputmethod.latin",
+"ZarakiTweaks",
+"Z-Board UI & Glass"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -66387,6 +66632,11 @@
 [
 "com.instagram.android",
 "Melo",
+"Thicker story progress bar"
+],
+[
+"com.instagram.android",
+"Melo",
 "Unlock developer options"
 ],
 [
@@ -74862,6 +75112,11 @@
 [
 "com.lemurbrowser.exts",
 "Heval",
+"Customize menu"
+],
+[
+"com.lemurbrowser.exts",
+"Heval",
 "Disable ads"
 ],
 [
@@ -82202,6 +82457,11 @@
 [
 "com.microsoft.office.outlook",
 "Hxreborn",
+"Keep notifications dismissed"
+],
+[
+"com.microsoft.office.outlook",
+"Hxreborn",
 "Material 3 loading indicator"
 ],
 [
@@ -82802,6 +83062,26 @@
 [
 "com.mobile.legends",
 "VoidPanther0",
+"Block AnalyticsSDK hooks"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block SDK report uploads"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block in-app update manager"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block notification report callbacks"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
 "Disable Firebase Analytics collection"
 ],
 [
@@ -82812,12 +83092,62 @@
 [
 "com.mobile.legends",
 "VoidPanther0",
+"Disable ads and promos"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
 "Disable in-app update prompt"
 ],
 [
 "com.mobile.legends",
 "VoidPanther0",
+"Disable vibration feedback"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Enable SSL pinning bypass toggle"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Enable native profile A (no fog/cull)"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Enable native profile B (120 FPS cap)"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Force 120 FPS profile"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Hide nickname locally"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
 "In-game patch settings"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Keep screen on during matches"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Real-time FPS overlay"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Show FPS overlay"
 ],
 [
 "com.mobile.legends",
@@ -84423,6 +84753,11 @@
 "com.myscript.nebo",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.n0white.n0widgets",
+"Sabrina-Moonlight",
+"Unlock premium and hide ads"
 ],
 [
 "com.naraorganics.nara",
@@ -87608,6 +87943,11 @@
 "com.ninegag.android.app",
 "Resurface 9gag",
 "Disable tracking"
+],
+[
+"com.ninegag.android.app",
+"Resurface 9gag",
+"GIF controls"
 ],
 [
 "com.ninegag.android.app",
@@ -102977,6 +103317,11 @@
 [
 "com.soundcloud.android",
 "2kshoka",
+"Player queue controls"
+],
+[
+"com.soundcloud.android",
+"2kshoka",
 "Realtime miniplayer audio visualizer"
 ],
 [
@@ -117252,6 +117597,11 @@
 [
 "com.twitter.android",
 "RicHomeless X",
+"Quiet Space, video unmuted"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
 "Smooth Spaces movement"
 ],
 [
@@ -127307,6 +127657,11 @@
 [
 "com.zhiliaoapp.musically",
 "BlueDragon4251",
+"Account guard"
+],
+[
+"com.zhiliaoapp.musically",
+"BlueDragon4251",
 "Advanced feed filter"
 ],
 [
@@ -127322,7 +127677,17 @@
 [
 "com.zhiliaoapp.musically",
 "BlueDragon4251",
+"Automatic part finder"
+],
+[
+"com.zhiliaoapp.musically",
+"BlueDragon4251",
 "BlueIT Service"
+],
+[
+"com.zhiliaoapp.musically",
+"BlueDragon4251",
+"Comment update tracker"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -127432,6 +127797,16 @@
 [
 "com.zhiliaoapp.musically",
 "BlueDragon4251",
+"In-video search"
+],
+[
+"com.zhiliaoapp.musically",
+"BlueDragon4251",
+"Interactive theme editor"
+],
+[
+"com.zhiliaoapp.musically",
+"BlueDragon4251",
 "Open external links directly"
 ],
 [
@@ -127473,6 +127848,11 @@
 "com.zhiliaoapp.musically",
 "BlueDragon4251",
 "Show seekbar thumbnail"
+],
+[
+"com.zhiliaoapp.musically",
+"BlueDragon4251",
+"Smart share history"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -127818,6 +128198,11 @@
 "com.zhiliaoapp.musically",
 "Hushfeed",
 "Skip passkey sign-in"
+],
+[
+"com.zhiliaoapp.musically",
+"Hushfeed",
+"Skip sponsor reads"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -129453,6 +129838,11 @@
 "com.zhiliaoapp.musically",
 "Pixkk",
 "pixkk settings row"
+],
+[
+"com.zhiliaoapp.musically",
+"XTapped",
+"Allow transferring stickers to WhatsApp"
 ],
 [
 "com.zhiliaoapp.musically",
@@ -140327,6 +140717,11 @@
 [
 "jp.nicovideo.android",
 "AioiLight",
+"Predictive back gesture for player"
+],
+[
+"jp.nicovideo.android",
+"AioiLight",
 "Show toast on startup"
 ],
 [
@@ -141903,6 +142298,11 @@
 "moe.rukamori.archivetune",
 "Timtkdb",
 "Disable gatekeeper"
+],
+[
+"moe.rukamori.archivetune",
+"Timtkdb",
+"Log playback token redirects"
 ],
 [
 "moe.rukamori.archivetune",
@@ -144842,6 +145242,11 @@
 [
 "org.mozilla.fenix",
 "Eziscar",
+"Material You messages"
+],
+[
+"org.mozilla.fenix",
+"Eziscar",
 "Option to remove menu labels"
 ],
 [
@@ -145073,6 +145478,11 @@
 "org.mozilla.firefox",
 "Eziscar",
 "Load shortcut icons"
+],
+[
+"org.mozilla.firefox",
+"Eziscar",
+"Material You messages"
 ],
 [
 "org.mozilla.firefox",
