@@ -37,3 +37,4 @@ com.mobilexsoft.ezanvakti
 com.sparkine.widgets
 com.zhiliaoapp.musically
 com.zhiliaoapp.musically.go
+jp.naver.line.android
