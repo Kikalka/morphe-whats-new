@@ -22,3 +22,4 @@ cdiscount.mobile
 com.brave.browser
 dev.redact.app
 com.tudorspan.recipekeeper
+com.suntv.sunnxt
