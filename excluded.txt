@@ -20,3 +20,4 @@ azt.azt
 com.zzkko
 cdiscount.mobile
 com.brave.browser
+dev.redact.app
