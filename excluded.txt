@@ -48,3 +48,4 @@ com.nytimes.android
 com.Meteosolutions.Meteo3b
 com.vrem.wifianalyzer
 com.discovery.discoveryplus.mobile
+com.xumo.xumo.tv
