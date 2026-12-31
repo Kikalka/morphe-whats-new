@@ -40,3 +40,4 @@ com.zhiliaoapp.musically.go
 jp.naver.line.android
 com.ricoh.smartdeviceconnector
 com.google.android.inputmethod.latin
+ml.docilealligator.infinityforreddit.plus
