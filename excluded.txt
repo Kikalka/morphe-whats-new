@@ -53,3 +53,4 @@ com.future.moviesByFawesomeAndroidTV
 com.mc.xiaomi1
 com.brave.browser_nightly
 com.brave.browser_beta
+com.apple.android.music
