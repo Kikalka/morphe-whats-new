@@ -55,3 +55,4 @@ com.brave.browser_nightly
 com.brave.browser_beta
 com.apple.android.music
 com.touchtype.swiftkey.beta
+org.telegram.plus
