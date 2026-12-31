@@ -27,3 +27,4 @@ com.pelmorex.WeatherEyeAndroid
 com.expedia.bookings
 com.aspiro.tidal
 com.vsco.cam
+com.opera.browser.beta
