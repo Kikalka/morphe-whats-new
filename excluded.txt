@@ -31,3 +31,4 @@ com.opera.browser.beta
 pl.tvp.tvp_sport
 com.mobile.legends
 com.playz.tv
+com.baidu.tieba
