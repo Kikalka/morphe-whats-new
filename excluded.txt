@@ -33,3 +33,4 @@ com.mobile.legends
 com.playz.tv
 com.baidu.tieba
 com.kokteyl.mackolik
+com.mobilexsoft.ezanvakti
