@@ -44,3 +44,4 @@ ml.docilealligator.infinityforreddit.plus
 com.JindoBlu.TwoPlayerGamesChallenge
 com.sec.android.app.sbrowser
 com.rockstargames.gtavc
+com.nytimes.android
