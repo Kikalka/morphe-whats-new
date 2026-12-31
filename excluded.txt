@@ -46,3 +46,4 @@ com.sec.android.app.sbrowser
 com.rockstargames.gtavc
 com.nytimes.android
 com.Meteosolutions.Meteo3b
+com.vrem.wifianalyzer
