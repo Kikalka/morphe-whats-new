@@ -35,3 +35,4 @@ com.baidu.tieba
 com.kokteyl.mackolik
 com.mobilexsoft.ezanvakti
 com.sparkine.widgets
+com.zhiliaoapp.musically
