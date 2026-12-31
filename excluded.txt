@@ -29,3 +29,4 @@ com.aspiro.tidal
 com.vsco.cam
 com.opera.browser.beta
 pl.tvp.tvp_sport
+com.mobile.legends
