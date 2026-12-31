@@ -34,3 +34,4 @@ com.playz.tv
 com.baidu.tieba
 com.kokteyl.mackolik
 com.mobilexsoft.ezanvakti
+com.sparkine.widgets
