@@ -15462,7 +15462,27 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Compact scrolling dock (Apple Music style)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Crossfade (classic)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Custom & system font"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Custom & system fonts"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Developer flags & telemetry blocker"
 ],
 [
 "com.aspiro.tidal",
@@ -15512,7 +15532,17 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Jam sessions (shared queue)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Last.fm & ListenBrainz scrobbling"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Linn DSM Wi-Fi playback"
 ],
 [
 "com.aspiro.tidal",
@@ -15537,6 +15567,16 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"M3 home screen"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"M3 home screen widgets"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "M3 homepage"
 ],
 [
@@ -15552,12 +15592,27 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"M3 playlist"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "M3 playlist screen"
 ],
 [
 "com.aspiro.tidal",
 "Ninocss",
 "M3 search"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"M3 search & explore"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"M3 sheets & menus"
 ],
 [
 "com.aspiro.tidal",
@@ -15577,6 +15632,16 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Material You theme"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"MaterialTidal settings"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Seamless track transitions (Crossfade \u00b7 Legacy)"
 ],
 [
@@ -15587,12 +15652,27 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Smart DJ (AutoMix)"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Smart DJ transitions (AutoMix)"
 ],
 [
 "com.aspiro.tidal",
 "Ninocss",
+"Smart caching"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Song waveform seekbar"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Syllable karaoke lyrics"
 ],
 [
 "com.aspiro.tidal",
@@ -15607,7 +15687,17 @@
 [
 "com.aspiro.tidal",
 "Ninocss",
+"System light & dark theme"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
 "Track swipe gestures"
+],
+[
+"com.aspiro.tidal",
+"Ninocss",
+"Waveform seekbar"
 ],
 [
 "com.astech.forscanlite",
@@ -16635,6 +16725,286 @@
 "Hide Walking Floating Ad"
 ],
 [
+"com.baidu.tieba",
+"Sjshb57",
+"Copy Video Link"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Ad Preloading"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Ad Statistics"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Clipboard Commands"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable DSP Ad Requests"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Feed Ad Requests"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Live Keep Alive"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Personalized Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Search Ad Tracking"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Disable Usage Statistics"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Fix Signature Compatibility"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Comment Emoji Promotions"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Discussion Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Easter Egg Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Forum Banner Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Forum Entry Bubbles"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Forum Feed Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Forum Feedback Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Forum Promotion Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Forum Topic Bubble"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Game Promotion Bars"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Home Feed Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Home Floating Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Home Game Entry"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Home Interstitial Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Horizontal Recommendations"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Hot Topic Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Image Viewer Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Live Recommendations"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Native Ad Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Navigation Promotions"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post App Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Banner Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Comment Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Falling Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Floating Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Game Popups"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Novel Recommendations"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Post Product Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Profile Banners"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Profile Games"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Profile Task Cards"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Profile Wallet"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Promotional Dialogs"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Promotional Red Dots"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Recommended Forums"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Search Promotions"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Sidebar Promotions"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Splash Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Store Tab"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Update Dialogs"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Video Feed Ads"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Hide Video Posts"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Restore Native One-Click Sign-In"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Save Original Images"
+],
+[
+"com.baidu.tieba",
+"Sjshb57",
+"Show Original Image Button"
+],
+[
 "com.bambuna.podcastaddict",
 "Hoodles",
 "Enable Premium"
@@ -17066,6 +17436,11 @@
 ],
 [
 "com.beeper.android",
+"Ch4s3r",
+"Unlock merged chats"
+],
+[
+"com.beeper.android",
 "CharlesAttend",
 "Hide transcribe button"
 ],
@@ -17093,6 +17468,11 @@
 "com.beeper.android",
 "Markgyoni",
 "App icon"
+],
+[
+"com.beeper.android",
+"Markgyoni",
+"Clean links"
 ],
 [
 "com.beeper.android",
@@ -17168,6 +17548,11 @@
 "com.beeper.android",
 "Markgyoni",
 "Morphe settings"
+],
+[
+"com.beeper.android",
+"Markgyoni",
+"Transcription service"
 ],
 [
 "com.beeper.android",
@@ -35295,6 +35680,11 @@
 "Unlock Premium Plus"
 ],
 [
+"com.dubox.drive",
+"aapam",
+"Bypass save limit"
+],
+[
 "com.dundunstudio.autoplay",
 "Amfakh",
 "Disable analytics"
@@ -37212,6 +37602,11 @@
 [
 "com.expedia.bookings",
 "JC3901",
+"Block Expedia analytics"
+],
+[
+"com.expedia.bookings",
+"JC3901",
 "Block tracking"
 ],
 [
@@ -37222,12 +37617,22 @@
 [
 "com.expedia.bookings",
 "JC3901",
+"Disable Live Updates"
+],
+[
+"com.expedia.bookings",
+"JC3901",
 "Disable prompts"
 ],
 [
 "com.expedia.bookings",
 "JC3901",
 "Fewer start-up nags"
+],
+[
+"com.expedia.bookings",
+"JC3901",
+"Hide AI assistant"
 ],
 [
 "com.expedia.bookings",
@@ -40652,6 +41057,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Hide the keyboard after you send"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Hide the new message button"
 ],
 [
@@ -40767,6 +41177,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Mark all as read"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Mark as read button"
 ],
 [
@@ -40798,6 +41213,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Offer View once in every chat"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Only your own story and note"
 ],
 [
 "com.facebook.orca",
@@ -40952,6 +41372,11 @@
 [
 "com.facebook.orca",
 "HushMessenger",
+"Send every message with an effect"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
 "Send photos at original quality"
 ],
 [
@@ -40983,6 +41408,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Show Remove contact"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Show Search tab"
 ],
 [
 "com.facebook.orca",
@@ -41088,6 +41518,11 @@
 "com.facebook.orca",
 "HushMessenger",
 "Swipe between tabs"
+],
+[
+"com.facebook.orca",
+"HushMessenger",
+"Thicker cursor in the message box"
 ],
 [
 "com.facebook.orca",
@@ -50562,6 +50997,11 @@
 [
 "com.google.android.apps.maps",
 "v1rtu0s",
+"Android Auto Car App Library"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
 "Any media app"
 ],
 [
@@ -50612,7 +51052,22 @@
 [
 "com.google.android.apps.maps",
 "v1rtu0s",
+"Current locality"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
 "Customization screen"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Don't duck media for voice guidance"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Drive with Waze"
 ],
 [
 "com.google.android.apps.maps",
@@ -50628,6 +51083,11 @@
 "com.google.android.apps.maps",
 "v1rtu0s",
 "Hide ads and clutter"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"Hide reviews"
 ],
 [
 "com.google.android.apps.maps",
@@ -50712,12 +51172,22 @@
 [
 "com.google.android.apps.maps",
 "v1rtu0s",
+"Swipe to switch media app"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
 "Trim account menu"
 ],
 [
 "com.google.android.apps.maps",
 "v1rtu0s",
 "Waze alerts"
+],
+[
+"com.google.android.apps.maps",
+"v1rtu0s",
+"WhatsApp button"
 ],
 [
 "com.google.android.apps.maps",
@@ -54297,6 +54767,11 @@
 [
 "com.google.android.inputmethod.latin",
 "Abotmaker",
+"Rambler Offline Dictation"
+],
+[
+"com.google.android.inputmethod.latin",
+"Abotmaker",
 "Rambler Personal Dictionary"
 ],
 [
@@ -54827,6 +55302,11 @@
 [
 "com.google.android.inputmethod.latin",
 "ElectroUndead Gboard",
+"AMOLED Black"
+],
+[
+"com.google.android.inputmethod.latin",
+"ElectroUndead Gboard",
 "Add Gboard Signature Bypass"
 ],
 [
@@ -54918,6 +55398,11 @@
 "com.google.android.inputmethod.latin",
 "ElectroUndead Gboard",
 "Emoji Kitchen Browse"
+],
+[
+"com.google.android.inputmethod.latin",
+"ElectroUndead Gboard",
+"Emojis, stickers & GIFs Panel"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -68007,12 +68492,32 @@
 [
 "com.instagram.android",
 "Vetra",
+"Ask before a call"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Ask before a follow"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Change app icon"
 ],
 [
 "com.instagram.android",
 "Vetra",
 "Change like animation"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Chat history tools"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Clear the media cache"
 ],
 [
 "com.instagram.android",
@@ -68058,6 +68563,11 @@
 "com.instagram.android",
 "Vetra",
 "Customize navigation bar"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Data saver"
 ],
 [
 "com.instagram.android",
@@ -68147,6 +68657,11 @@
 [
 "com.instagram.android",
 "Vetra",
+"Double tap to skip on Reels"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Download media"
 ],
 [
@@ -68197,6 +68712,11 @@
 [
 "com.instagram.android",
 "Vetra",
+"Hide AI-labeled reels"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Hide Instants"
 ],
 [
@@ -68238,6 +68758,26 @@
 "com.instagram.android",
 "Vetra",
 "Hide notes tray"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Hide paid partnership Reels"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Hide reels by caption words"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Hide reels with few views"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Hide reels you've seen"
 ],
 [
 "com.instagram.android",
@@ -68292,6 +68832,16 @@
 [
 "com.instagram.android",
 "Vetra",
+"Keep playing in the background"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Keep the reel speed"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Limit feed to following profiles"
 ],
 [
@@ -68333,6 +68883,11 @@
 "com.instagram.android",
 "Vetra",
 "Pause Reels watch history"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Pinch to zoom on Reels"
 ],
 [
 "com.instagram.android",
@@ -68387,7 +68942,52 @@
 [
 "com.instagram.android",
 "Vetra",
+"Search comments"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Seek bar on feed videos"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Seek bar on stories"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Send keyboard GIFs"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Sent follow requests"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Show a post's exact time"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Show a reel's exact time"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Show hidden like counts"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Speed button on stories"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Spoof location"
 ],
 [
 "com.instagram.android",
@@ -68402,12 +69002,27 @@
 [
 "com.instagram.android",
 "Vetra",
+"Tap a feed video to pause it"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Theme"
 ],
 [
 "com.instagram.android",
 "Vetra",
+"Translate comments automatically"
+],
+[
+"com.instagram.android",
+"Vetra",
 "Unlock developer options"
+],
+[
+"com.instagram.android",
+"Vetra",
+"Upload stories at full quality"
 ],
 [
 "com.instagram.android",
@@ -83797,7 +84412,27 @@
 [
 "com.mobile.legends",
 "VoidPanther0",
+"Block CPU and memory telemetry"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block Fabric/Crashlytics SDK"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block Java exception and crash handlers"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
 "Block SDK report uploads"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block file observer registration"
 ],
 [
 "com.mobile.legends",
@@ -83807,7 +84442,32 @@
 [
 "com.mobile.legends",
 "VoidPanther0",
+"Block location collection"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block logcat collection"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
 "Block notification report callbacks"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Block screenshot listener"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Bypass emulator and root detection"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Bypass native library verification"
 ],
 [
 "com.mobile.legends",
@@ -83878,6 +84538,11 @@
 "com.mobile.legends",
 "VoidPanther0",
 "Show FPS overlay"
+],
+[
+"com.mobile.legends",
+"VoidPanther0",
+"Spoof device identifiers"
 ],
 [
 "com.mobile.legends",
@@ -90557,6 +91222,11 @@
 [
 "com.opera.browser.beta",
 "Vogelkop",
+"Recover Beta 104 engine"
+],
+[
+"com.opera.browser.beta",
+"Vogelkop",
 "Remove ad & tracking permissions"
 ],
 [
@@ -91872,7 +92542,32 @@
 [
 "com.pelmorex.WeatherEyeAndroid",
 "Slyakot",
+"Disable telemetry & tracking"
+],
+[
+"com.pelmorex.WeatherEyeAndroid",
+"Slyakot",
+"Hide subscription & paywall"
+],
+[
+"com.pelmorex.WeatherEyeAndroid",
+"Slyakot",
+"No nags"
+],
+[
+"com.pelmorex.WeatherEyeAndroid",
+"Slyakot",
+"Patch settings"
+],
+[
+"com.pelmorex.WeatherEyeAndroid",
+"Slyakot",
 "Remove ads"
+],
+[
+"com.pelmorex.WeatherEyeAndroid",
+"Slyakot",
+"Skip privacy consent prompt"
 ],
 [
 "com.pengyou.cloneapp",
@@ -93378,6 +94073,21 @@
 "com.playstack.balatro.android",
 "Smtgpm",
 "Skip intro animation"
+],
+[
+"com.playz.tv",
+"Anonimos7528",
+"Clear search on navigation"
+],
+[
+"com.playz.tv",
+"Anonimos7528",
+"Hide playback controls at stream open"
+],
+[
+"com.playz.tv",
+"Anonimos7528",
+"Pin favourite categories to the top"
 ],
 [
 "com.playz.tv",
@@ -108645,6 +109355,16 @@
 "Logs"
 ],
 [
+"com.suntv.sunnxt",
+"aapam",
+"Auto-mute live ads"
+],
+[
+"com.suntv.sunnxt",
+"aapam",
+"Auto-skip ad breaks"
+],
+[
 "com.superchinese",
 "Hoodles",
 "Block launch upsell"
@@ -115550,6 +116270,11 @@
 "Spoof carrier"
 ],
 [
+"com.tudorspan.recipekeeper",
+"Ch4s3r",
+"Unlock Recipe Keeper Pro"
+],
+[
 "com.tumblr",
 "HushTumblr",
 "App font"
@@ -117828,6 +118553,11 @@
 "com.twitter.android",
 "Piko",
 "NewX: Customize timeline tabs"
+],
+[
+"com.twitter.android",
+"Piko",
+"NewX: Disable auto-return to Home"
 ],
 [
 "com.twitter.android",
@@ -122557,7 +123287,87 @@
 [
 "com.vsco.cam",
 "Rov3r",
+"Always unmute videos"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Block marketing attribution"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Block usage analytics"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Copy media link"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Disable video autoplay"
+],
+[
+"com.vsco.cam",
+"Rov3r",
 "Download posts"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide Favorite action"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide Message action"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide Repost action"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide membership badge"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide membership promotions"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide profile Follow button"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide profile Message button"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide promotional cards"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Hide suggested users"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Profile photo viewer"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Share media link"
 ],
 [
 "com.vvv.velvetreel.treel",
@@ -127112,6 +127922,16 @@
 [
 "com.wowsoftware.hidemyandroid",
 "Arsylk",
+"Unlock premium"
+],
+[
+"com.wowsoftware.hidemyandroid",
+"Ilker Binzet",
+"Keep original signature"
+],
+[
+"com.wowsoftware.hidemyandroid",
+"Ilker Binzet",
 "Unlock premium"
 ],
 [
@@ -136915,6 +137735,31 @@
 "Orca font and bot pictures"
 ],
 [
+"dev.redact.app",
+"Taee0",
+"Bundled local runtime and modules"
+],
+[
+"dev.redact.app",
+"Taee0",
+"Discord Leave servers"
+],
+[
+"dev.redact.app",
+"Taee0",
+"Local helper classes"
+],
+[
+"dev.redact.app",
+"Taee0",
+"Local premium and Play license"
+],
+[
+"dev.redact.app",
+"Taee0",
+"Local profile and startup"
+],
+[
 "dev.sasikanth.rss.reader",
 "Mandy54994",
 "Unlock Premium"
@@ -138107,7 +138952,42 @@
 [
 "gboardsamsung.com.google.android.inputmethod.latin",
 "ElectroUndead Voice",
+"Disable telemetry & federated learning"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
+"External YDIC Dictionary"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
 "GigaAM-Dev & Cloud Voice"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
+"Per-app keyboard language"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
+"Remove promotional banners"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
+"Voice Spacebar Trigger"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
+"iOS Emoji"
+],
+[
+"gboardsamsung.com.google.android.inputmethod.latin",
+"ElectroUndead Voice",
+"iOS Keyboard Sounds"
 ],
 [
 "gg.sunday.hamsterescape",
@@ -146552,6 +147432,11 @@
 [
 "org.mozilla.fenix",
 "Eziscar",
+"Shortcuts page"
+],
+[
+"org.mozilla.fenix",
+"Eziscar",
 "Smooth motion and suggestion cards"
 ],
 [
@@ -146788,6 +147673,11 @@
 "org.mozilla.firefox",
 "Eziscar",
 "Remove divider lines"
+],
+[
+"org.mozilla.firefox",
+"Eziscar",
+"Shortcuts page"
 ],
 [
 "org.mozilla.firefox",
@@ -151596,6 +152486,21 @@
 ],
 [
 "pl.tvp.sport.tv",
+"Resurface TVP",
+"Install next to the original"
+],
+[
+"pl.tvp.tvp_sport",
+"Resurface TVP",
+"Disable image ads"
+],
+[
+"pl.tvp.tvp_sport",
+"Resurface TVP",
+"Disable video ads"
+],
+[
+"pl.tvp.tvp_sport",
 "Resurface TVP",
 "Install next to the original"
 ],
