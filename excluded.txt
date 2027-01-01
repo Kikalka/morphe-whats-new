@@ -97,3 +97,4 @@ com.chimbori.hermitcrab
 com.yahoo.mobile.client.android.finance
 app.lawnchair.nightly
 app.lawnchair.play
+app.lawnchair.debug
