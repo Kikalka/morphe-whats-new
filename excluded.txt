@@ -92,3 +92,4 @@ com.community.mbox.tv
 org.thunderdog.challegram
 io.github.sds100.keymapper
 com.beemdevelopment.aegis
+com.pandavpn.androidproxy
