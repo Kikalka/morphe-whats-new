@@ -90,3 +90,4 @@ com.v2.itumobil
 com.grinch.rivo4
 com.community.mbox.tv
 org.thunderdog.challegram
+io.github.sds100.keymapper
