@@ -391,6 +391,11 @@
 ],
 [
 "__universal__",
+"Dhananjaipai",
+"Change installer source"
+],
+[
+"__universal__",
 "Doom",
 "MicroG support (universal)"
 ],
@@ -5117,6 +5122,11 @@
 [
 "advanced.scientific.calculator.calc991.plus",
 "Toidicakhia",
+"Trust user certificates"
+],
+[
+"advanced.scientific.calculator.calc991.plus",
+"Toidicakhia",
 "Unlock Premium"
 ],
 [
@@ -5895,6 +5905,36 @@
 "Keep local manga in exclusion searches"
 ],
 [
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Add app drawer folders to home screen"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Allow Discover activity starts (Android 14-17 QPR1)"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Fix search bar mic for Gemini"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Open web search in Google App or Custom Tabs"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Put web search before Play Store search"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Add app drawer apps to folder"
+],
+[
 "app.lawnchair.nightly",
 "Kartikbillimoria",
 "Add app drawer folders to home screen"
@@ -5912,12 +5952,27 @@
 [
 "app.lawnchair.nightly",
 "Kartikbillimoria",
+"Hide Play Store search row"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Hide app from app drawer"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
 "Open web search in Google App or Custom Tabs"
 ],
 [
 "app.lawnchair.nightly",
 "Kartikbillimoria",
 "Put web search before Play Store search"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Rename and delete drawer folders inline"
 ],
 [
 "app.lawnchair.nightly",
@@ -5947,6 +6002,11 @@
 [
 "app.lawnchair.play",
 "Kartikbillimoria",
+"Add app drawer apps to folder"
+],
+[
+"app.lawnchair.play",
+"Kartikbillimoria",
 "Add app drawer folders to home screen"
 ],
 [
@@ -5962,12 +6022,27 @@
 [
 "app.lawnchair.play",
 "Kartikbillimoria",
+"Hide Play Store search row"
+],
+[
+"app.lawnchair.play",
+"Kartikbillimoria",
+"Hide app from app drawer"
+],
+[
+"app.lawnchair.play",
+"Kartikbillimoria",
 "Open web search in Google App or Custom Tabs"
 ],
 [
 "app.lawnchair.play",
 "Kartikbillimoria",
 "Put web search before Play Store search"
+],
+[
+"app.lawnchair.play",
+"Kartikbillimoria",
+"Rename and delete drawer folders inline"
 ],
 [
 "app.mantispro.gamepad",
@@ -6312,6 +6387,11 @@
 [
 "app.seb3thehacker.gearslip",
 "DutchPharaoh",
+"Fixed colors"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
 "Keep music player entries"
 ],
 [
@@ -6323,6 +6403,11 @@
 "app.seb3thehacker.gearslip",
 "DutchPharaoh",
 "Nav bar pin limit"
+],
+[
+"app.seb3thehacker.gearslip",
+"DutchPharaoh",
+"No autoplay from the car"
 ],
 [
 "app.seb3thehacker.gearslip",
@@ -6628,6 +6713,21 @@
 "apps.ijp.coverscreenos",
 "Amfakh",
 "Premium unlock"
+],
+[
+"at.bitfire.davdroid",
+"KoenHHH",
+"AMOLED Black Theme"
+],
+[
+"at.bitfire.davdroid",
+"KoenHHH",
+"Accent Color"
+],
+[
+"at.bitfire.davdroid",
+"KoenHHH",
+"Skip Setup Screens"
 ],
 [
 "at.libmatti.netflixed",
@@ -12977,7 +13077,22 @@
 [
 "com.andrewshu.android.reddit",
 "MojiRS",
+"Reduce API calls"
+],
+[
+"com.andrewshu.android.reddit",
+"MojiRS",
 "Repair broken gallery images"
+],
+[
+"com.andrewshu.android.reddit",
+"MojiRS",
+"Subreddit description fallback"
+],
+[
+"com.andrewshu.android.reddit",
+"MojiRS",
+"Video download date"
 ],
 [
 "com.andrewshu.android.reddit",
@@ -13258,6 +13373,16 @@
 "com.android.chrome",
 "Matthewclso",
 "Separate Chrome Morphe installation"
+],
+[
+"com.android.chrome",
+"Southstar21dev",
+"Liquid Glass navigation bar"
+],
+[
+"com.android.chrome",
+"Southstar21dev",
+"Sign in with MicroG"
 ],
 [
 "com.android.contacts",
@@ -13898,6 +14023,11 @@
 "com.anthropic.claude",
 "Toidicakhia",
 "Trust user certificates"
+],
+[
+"com.anthropic.claude",
+"Toidicakhia",
+"Web sign-in"
 ],
 [
 "com.anthropic.claude",
@@ -15602,6 +15732,11 @@
 [
 "com.arlosoft.macrodroid",
 "AJcubes",
+"Block house ads"
+],
+[
+"com.arlosoft.macrodroid",
+"AJcubes",
 "MacroDroid Pro"
 ],
 [
@@ -15743,6 +15878,11 @@
 "com.aspiro.tidal",
 "JohnInNL",
 "Allow custom Android Auto hosts"
+],
+[
+"com.aspiro.tidal",
+"Kelsios",
+"Artist Fix"
 ],
 [
 "com.aspiro.tidal",
@@ -17723,6 +17863,11 @@
 "com.beatxp.dafit",
 "0xBaselessProjects",
 "Unlock Offline Guest Mode"
+],
+[
+"com.beemdevelopment.aegis",
+"KoenHHH",
+"Accent Color"
 ],
 [
 "com.beeper.android",
@@ -23340,6 +23485,11 @@
 "Enable Premium"
 ],
 [
+"com.chimbori.hermitcrab",
+"Sabrina-Moonlight",
+"Unlock premium"
+],
+[
 "com.chineseskill",
 "HaiGH-Space",
 "MicroG Auth & Play Services Bypass"
@@ -24463,6 +24613,11 @@
 "com.community.mbox.tv",
 "Hxreborn",
 "Disable update prompts"
+],
+[
+"com.community.mbox.tv",
+"Hxreborn",
+"Fix empty search results"
 ],
 [
 "com.community.mbox.tv",
@@ -37080,6 +37235,11 @@
 "Unlock Premium"
 ],
 [
+"com.endel.endel",
+"HaiGH-Space",
+"Unlock Premium"
+],
+[
 "com.enflick.android.TextNow",
 "Madushas",
 "Disable ad SDK"
@@ -47431,6 +47591,36 @@
 ],
 [
 "com.github.android",
+"Roaham",
+"Browser Features Bridge"
+],
+[
+"com.github.android",
+"Roaham",
+"Catppuccin Mocha Theme"
+],
+[
+"com.github.android",
+"Roaham",
+"Remove tracking permissions"
+],
+[
+"com.github.android",
+"Roaham",
+"TUI Quick Dock"
+],
+[
+"com.github.android",
+"Roaham",
+"Trending & Discovery Feed"
+],
+[
+"com.github.android",
+"Roaham",
+"Unlock developer settings shortcut"
+],
+[
+"com.github.android",
 "Ryan-C-Official",
 "Translate READMEs"
 ],
@@ -47848,6 +48038,11 @@
 "com.gnavigation.mobile",
 "Toidicakhia",
 "Offline maps without Premium"
+],
+[
+"com.gnavigation.mobile",
+"Toidicakhia",
+"Trust user certificates"
 ],
 [
 "com.gnavigation.mobile",
@@ -48488,6 +48683,16 @@
 "com.google.android.GoogleCameraEng",
 "SofianeO1",
 "Use logical camera results"
+],
+[
+"com.google.android.apps.antigravity",
+"Roaham",
+"Android 11 compatibility"
+],
+[
+"com.google.android.apps.antigravity",
+"Roaham",
+"MicroG support"
 ],
 [
 "com.google.android.apps.antigravity",
@@ -49528,6 +49733,11 @@
 "com.google.android.apps.maps",
 "Darkfakinaway69",
 "Saved Home and Work"
+],
+[
+"com.google.android.apps.maps",
+"DutchPharaoh",
+"Globe when zoomed out"
 ],
 [
 "com.google.android.apps.maps",
@@ -52532,6 +52742,11 @@
 [
 "com.google.android.apps.photos",
 "Loki",
+"Editor tools (Google Photos)"
+],
+[
+"com.google.android.apps.photos",
+"Loki",
 "GmsCore support (Google Photos)"
 ],
 [
@@ -53838,6 +54053,11 @@
 "com.google.android.apps.youtube.music",
 "JibrilFr",
 "Playlist search button"
+],
+[
+"com.google.android.apps.youtube.music",
+"JibrilFr",
+"Playlist shortcut"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -55203,6 +55423,11 @@
 "com.google.android.googlequicksearchbox",
 "Shaaaafin",
 "Hide launcher icon"
+],
+[
+"com.google.android.googlequicksearchbox",
+"Shaaaafin",
+"Refresh stalled chats"
 ],
 [
 "com.google.android.googlequicksearchbox",
@@ -62117,6 +62342,11 @@
 [
 "com.grinch.rivo4",
 "MobilKincst\u00e1r",
+"T9 accent-insensitive contact search"
+],
+[
+"com.grinch.rivo4",
+"MobilKincst\u00e1r",
 "Unlock Pro"
 ],
 [
@@ -62763,6 +62993,31 @@
 "com.guochao.faceshow",
 "Wagg13Patch",
 "Unlock SVIP"
+],
+[
+"com.guppir.swipr",
+"Taee0",
+"Bypass PairIP license check"
+],
+[
+"com.guppir.swipr",
+"Taee0",
+"Hide online status and read receipts"
+],
+[
+"com.guppir.swipr",
+"Taee0",
+"MicroG support"
+],
+[
+"com.guppir.swipr",
+"Taee0",
+"Unlock BeFriend+ and BeFriendX"
+],
+[
+"com.guppir.swipr",
+"Taee0",
+"Upload photo for pose verification"
 ],
 [
 "com.gustavcaves.notizenwidget",
@@ -63948,6 +64203,16 @@
 "com.huawei.maps.app",
 "PetalMaps",
 "Skip HMS Core checks"
+],
+[
+"com.hubolabs.hubo",
+"Taee0",
+"Bypass face verification"
+],
+[
+"com.hubolabs.hubo",
+"Taee0",
+"MicroG support"
 ],
 [
 "com.hulu.livingroomplus",
@@ -76292,6 +76557,11 @@
 [
 "com.laurencedawson.reddit_sync",
 "RashKash103",
+"Profile tabs"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
 "Read Instagram posts in Sync"
 ],
 [
@@ -76448,6 +76718,11 @@
 "com.laurencedawson.reddit_sync",
 "RashKash103",
 "Tidy interactive posts"
+],
+[
+"com.laurencedawson.reddit_sync",
+"RashKash103",
+"Tidy the profile page"
 ],
 [
 "com.laurencedawson.reddit_sync",
@@ -78656,6 +78931,11 @@
 ],
 [
 "com.lmr.lfm",
+"Farm911 Tech",
+"Unlock Premium"
+],
+[
+"com.lmr.lfm",
 "Legendsciber",
 "Premium"
 ],
@@ -80252,6 +80532,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"Dynamic caption tags"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Enable unsend message"
 ],
 [
@@ -80332,6 +80617,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"GIF to video"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "Ghost mode for Lockets"
 ],
 [
@@ -80397,6 +80687,11 @@
 [
 "com.locket.Locket",
 "Toidicakhia",
+"History photo pan & zoom"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
 "History search, filters & bookmarks"
 ],
 [
@@ -80438,6 +80733,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Landscape Mode Unlock"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Large photo uploads (4K/8K)"
 ],
 [
 "com.locket.Locket",
@@ -80503,6 +80803,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Notification privacy shield"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Now Playing from any app"
 ],
 [
 "com.locket.Locket",
@@ -80768,6 +81073,11 @@
 "com.locket.Locket",
 "Toidicakhia",
 "Year of the Horse icon"
+],
+[
+"com.locket.Locket",
+"Toidicakhia",
+"Zoom while recording video"
 ],
 [
 "com.locket.Locket",
@@ -92670,6 +92980,11 @@
 "Unlock Pro (2.2.52)"
 ],
 [
+"com.p1t.app",
+"Mohammeddtariq",
+"Unlock Pro"
+],
+[
 "com.paget96.batteryguru",
 "Akkay-Dev",
 "Unlock Premium"
@@ -92863,6 +93178,31 @@
 "com.panasonic.in.miraie",
 "Sarvottam99",
 "Spoof signature"
+],
+[
+"com.pandavpn.androidproxy",
+"PatchLab",
+"PandaVPN: AMOLED black resources"
+],
+[
+"com.pandavpn.androidproxy",
+"PatchLab",
+"PandaVPN: AMOLED dark mode"
+],
+[
+"com.pandavpn.androidproxy",
+"PatchLab",
+"PandaVPN: VIP home layout"
+],
+[
+"com.pandavpn.androidproxy",
+"PatchLab",
+"PandaVPN: VIP interface without promotions"
+],
+[
+"com.pandavpn.androidproxy",
+"PatchLab",
+"PandaVPN: VIP/Premium (no VIP+/Premium+ nativo)"
 ],
 [
 "com.pandora.android",
@@ -94782,6 +95122,11 @@
 [
 "com.pioneerdj.WeDJ",
 "Toidicakhia",
+"Trust user certificates"
+],
+[
+"com.pioneerdj.WeDJ",
+"Toidicakhia",
 "Unlock Unlimited Playback"
 ],
 [
@@ -94817,6 +95162,11 @@
 [
 "com.pittvandewitt.wavelet",
 "o0b",
+"Unlock Pro"
+],
+[
+"com.pitwallf1.app",
+"Mohammeddtariq",
 "Unlock Pro"
 ],
 [
@@ -94993,6 +95343,11 @@
 "com.piyush.pie",
 "AsrOfficialDev",
 "Sensu Pro"
+],
+[
+"com.piyush.pie",
+"Mohammeddtariq",
+"Unlock Pro"
 ],
 [
 "com.playakor.clashofcolor",
@@ -98391,6 +98746,11 @@
 ],
 [
 "com.reddit.frontpage",
+"Warleysr Reddit",
+"Remove search bar"
+],
+[
+"com.reddit.frontpage",
 "k4z3x0r",
 "Reddit Clean Share Links & Screenshot Popup Silencer"
 ],
@@ -98483,6 +98843,21 @@
 "com.redsoft.zerocleaner",
 "Hxreborn",
 "Unlock premium"
+],
+[
+"com.redteamobile.roaming",
+"Franticg33k",
+"Remove Ads"
+],
+[
+"com.redteamobile.roaming",
+"Franticg33k",
+"Remove Analytics / Tracking"
+],
+[
+"com.redteamobile.roaming",
+"Franticg33k",
+"Unlimited / Free Data (Client-Side)"
 ],
 [
 "com.regasoftware.udisc",
@@ -98693,6 +99068,11 @@
 "com.rhmsoft.edit",
 "Toidicakhia",
 "Remove ads"
+],
+[
+"com.rhmsoft.edit",
+"Toidicakhia",
+"Trust user certificates"
 ],
 [
 "com.rhmsoft.edit",
@@ -99112,6 +99492,11 @@
 [
 "com.rockstargames.gtasa",
 "RAZORRZR0",
+"Free Roam Subtitled"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
 "Improve traffic AI"
 ],
 [
@@ -99168,6 +99553,11 @@
 "com.rockstargames.gtasa",
 "RAZORRZR0",
 "Project2DFX"
+],
+[
+"com.rockstargames.gtasa",
+"RAZORRZR0",
+"Proper Vehicle Damage"
 ],
 [
 "com.rockstargames.gtasa",
@@ -120107,6 +120497,11 @@
 [
 "com.twitter.android",
 "Piko",
+"NewX: Show Screenshot first in share sheet"
+],
+[
+"com.twitter.android",
+"Piko",
 "NewX: Show poll results"
 ],
 [
@@ -120453,6 +120848,11 @@
 "com.twitter.android",
 "RicHomeless X",
 "Clean share links"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
+"Disable swipe to profile"
 ],
 [
 "com.twitter.android",
@@ -122632,6 +123032,11 @@
 [
 "com.v2.itumobil",
 "Makroselo",
+"Ninova Calendar Due Date Only"
+],
+[
+"com.v2.itumobil",
+"Makroselo",
 "WebView Session Persistence & KampusKart Redirect"
 ],
 [
@@ -123597,7 +124002,17 @@
 [
 "com.viettel.tv360",
 "Toidicakhia",
+"Fix Facebook login"
+],
+[
+"com.viettel.tv360",
+"Toidicakhia",
 "Keep screen awake"
+],
+[
+"com.viettel.tv360",
+"Toidicakhia",
+"MicroG-RE support"
 ],
 [
 "com.viettel.tv360",
@@ -124765,6 +125180,16 @@
 "Unlock PRO"
 ],
 [
+"com.volvmedia.volvapp",
+"Mohammeddtariq",
+"Fix Notifications"
+],
+[
+"com.volvmedia.volvapp",
+"Mohammeddtariq",
+"Unlock Pro"
+],
+[
 "com.vooy.mobile",
 "Aaron",
 "Add contact save button"
@@ -124918,6 +125343,11 @@
 "com.vsco.cam",
 "Rov3r",
 "Download posts"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Force full-resolution photos"
 ],
 [
 "com.vsco.cam",
@@ -125423,6 +125853,11 @@
 "com.w3schools.app.prod",
 "Toidicakhia",
 "Skip onboarding tours"
+],
+[
+"com.w3schools.app.prod",
+"Toidicakhia",
+"Trust user certificates"
 ],
 [
 "com.w3schools.app.prod",
@@ -126437,6 +126872,11 @@
 [
 "com.waze",
 "Forsigh",
+"Full reporting menu"
+],
+[
+"com.waze",
+"Forsigh",
 "Google Maps traffic"
 ],
 [
@@ -126553,6 +126993,11 @@
 "com.waze",
 "Forsigh",
 "Rename app"
+],
+[
+"com.waze",
+"Forsigh",
+"Repeat overspeed alert"
 ],
 [
 "com.waze",
@@ -127373,6 +127818,11 @@
 "com.waze",
 "Poissonmauve",
 "Rename app"
+],
+[
+"com.waze",
+"Poissonmauve",
+"Repeat overspeed alert"
 ],
 [
 "com.waze",
@@ -129047,6 +129497,11 @@
 [
 "com.whatsapp",
 "MightyMich",
+"Fix registration / OTP version block"
+],
+[
+"com.whatsapp",
+"MightyMich",
 "Freeze last seen (Experimental)"
 ],
 [
@@ -130378,6 +130833,46 @@
 "com.yahoo.mobile.client.android.finance",
 "Edoardo9708",
 "Yahoo Finance - microG login A5"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Block Yahoo Finance analytics & tracking"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Disable AI"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Disable default watchlist"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"GmsCore support"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Hide Plus upsells"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Hide prompts and pop-ups"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Route traffic through a proxy"
+],
+[
+"com.yahoo.mobile.client.android.finance",
+"Hyzor",
+"Skip ads"
 ],
 [
 "com.yahoo.mobile.client.android.finance",
@@ -134967,6 +135462,11 @@
 [
 "com.zing.zalo",
 "Nezumi-2711",
+"Collapse composer buttons"
+],
+[
+"com.zing.zalo",
+"Nezumi-2711",
 "Confirm before calling"
 ],
 [
@@ -135463,6 +135963,31 @@
 "com.zing.zalo",
 "Segfawlt",
 "Zalo Tweaks settings"
+],
+[
+"com.zing.zalo",
+"Toidicakhia",
+"Bypass signature check"
+],
+[
+"com.zing.zalo",
+"Toidicakhia",
+"Disable analytics / telemetry"
+],
+[
+"com.zing.zalo",
+"Toidicakhia",
+"Disable force update"
+],
+[
+"com.zing.zalo",
+"Toidicakhia",
+"Disable root detection"
+],
+[
+"com.zing.zalo",
+"Toidicakhia",
+"Remove ad ID permissions"
 ],
 [
 "com.zing.zalo",
@@ -138317,6 +138842,11 @@
 [
 "cz.mroczis.netmonster",
 "Toidicakhia",
+"Trust user certificates"
+],
+[
+"cz.mroczis.netmonster",
+"Toidicakhia",
 "Unlock Premium"
 ],
 [
@@ -139343,6 +139873,16 @@
 "demigos.com.mobilism",
 "FTL",
 "Skip splash screen"
+],
+[
+"dev.chungjungsoo.gptmobile",
+"KoenHHH",
+"AMOLED Black Theme"
+],
+[
+"dev.chungjungsoo.gptmobile",
+"KoenHHH",
+"Accent Color"
 ],
 [
 "dev.goodwy.gallery",
@@ -141262,6 +141802,11 @@
 [
 "hesoft.T2S",
 "Toidicakhia",
+"Number rules"
+],
+[
+"hesoft.T2S",
+"Toidicakhia",
 "Remove ad ID permissions"
 ],
 [
@@ -141333,6 +141878,11 @@
 "ht.nct",
 "Toidicakhia",
 "Save downloads to internal storage"
+],
+[
+"ht.nct",
+"Toidicakhia",
+"Trust user certificates"
 ],
 [
 "ht.nct",
@@ -142278,6 +142828,16 @@
 "io.github.sds100.keymapper",
 "Duy-D3v",
 "Premium"
+],
+[
+"io.github.sds100.keymapper",
+"KoenHHH",
+"AMOLED Black Theme"
+],
+[
+"io.github.sds100.keymapper",
+"KoenHHH",
+"Accent Color"
 ],
 [
 "io.github.sds100.keymapper",
@@ -145218,6 +145778,11 @@
 "ma.inwi.win",
 "Mben25",
 "Hide Promotions"
+],
+[
+"ma.inwi.win",
+"Mben25",
+"Hide Rate App Popup"
 ],
 [
 "ma.inwi.win",
@@ -153367,12 +153932,152 @@
 [
 "org.thunderdog.challegram",
 "Shahriar-0",
+"Ask before sending"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Auto archive"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Custom channel names"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Disable haptic feedback"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Disable update checks"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Ghost mode"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide \"Send as\" button"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide archive"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide birthday suggestion"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide channel button"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide folder counters"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide people and messages"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide phone number"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide pinned messages"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide reaction effects"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Hide similar channels and bots"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Ignore mentions in muted chats"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Install as a separate app"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Keep deleted messages"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Message times with seconds"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
 "Monet accent theme"
 ],
 [
 "org.thunderdog.challegram",
 "Shahriar-0",
+"My messages"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Play voice messages one at a time"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Reliable file saving"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
 "Remove Telegram X sponsored messages"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Remove link tracking"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Repeat message"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Reveal spoilers"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Sticker size and time"
+],
+[
+"org.thunderdog.challegram",
+"Shahriar-0",
+"Unlock restricted content"
 ],
 [
 "org.torproject.torbrowser",
@@ -157432,7 +158137,27 @@
 [
 "tunein.player",
 "Slyakot",
+"Hide Home rows"
+],
+[
+"tunein.player",
+"Slyakot",
+"Keep screen on in player"
+],
+[
+"tunein.player",
+"Slyakot",
 "Skip walls & prompts"
+],
+[
+"tunein.player",
+"Slyakot",
+"Sleep timer options"
+],
+[
+"tunein.player",
+"Slyakot",
+"Start tab"
 ],
 [
 "tunein.player",
