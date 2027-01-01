@@ -93,3 +93,4 @@ org.thunderdog.challegram
 io.github.sds100.keymapper
 com.beemdevelopment.aegis
 com.pandavpn.androidproxy
+com.chimbori.hermitcrab
