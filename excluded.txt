@@ -57,3 +57,4 @@ com.apple.android.music
 com.touchtype.swiftkey.beta
 org.telegram.plus
 com.playstack.balatro.android
+com.bloomberg.android.plus
