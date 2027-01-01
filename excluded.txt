@@ -94,3 +94,4 @@ io.github.sds100.keymapper
 com.beemdevelopment.aegis
 com.pandavpn.androidproxy
 com.chimbori.hermitcrab
+com.yahoo.mobile.client.android.finance
