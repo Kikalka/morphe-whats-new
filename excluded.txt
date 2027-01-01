@@ -99,3 +99,4 @@ app.lawnchair.nightly
 app.lawnchair.play
 app.lawnchair.debug
 tunein.player
+com.andrewshu.android.reddit
