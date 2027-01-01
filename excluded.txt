@@ -67,3 +67,4 @@ ma.inwi.win
 dev.hemanths.paisa
 com.vkontakte.android
 com.community.oneroom
+com.imo.android.imoim
