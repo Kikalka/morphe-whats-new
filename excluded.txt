@@ -69,3 +69,4 @@ com.vkontakte.android
 com.community.oneroom
 com.imo.android.imoim
 com.imo.android.imoimhd
+com.t3tools.t3code
