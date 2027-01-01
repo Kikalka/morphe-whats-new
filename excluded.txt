@@ -66,3 +66,4 @@ com.washingtonpost.android
 ma.inwi.win
 dev.hemanths.paisa
 com.vkontakte.android
+com.community.oneroom
