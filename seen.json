@@ -5896,6 +5896,31 @@
 ],
 [
 "app.lawnchair.nightly",
+"Kartikbillimoria",
+"Add app drawer folders to home screen"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Allow Discover activity starts (Android 14-17 QPR1)"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Fix search bar mic for Gemini"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Open web search in Google App or Custom Tabs"
+],
+[
+"app.lawnchair.nightly",
+"Kartikbillimoria",
+"Put web search before Play Store search"
+],
+[
+"app.lawnchair.nightly",
 "Latanvillegas",
 "Pure black and white color options"
 ],
@@ -8202,6 +8227,11 @@
 [
 "ch.protonvpn.android",
 "Hxreborn",
+"Sort servers by latency"
+],
+[
+"ch.protonvpn.android",
+"Hxreborn",
 "Split tunneling rules"
 ],
 [
@@ -8433,6 +8463,11 @@
 "ch.protonvpn.android.reproducible",
 "Hxreborn",
 "Show free server locations"
+],
+[
+"ch.protonvpn.android.reproducible",
+"Hxreborn",
+"Sort servers by latency"
 ],
 [
 "ch.protonvpn.android.reproducible",
@@ -11463,6 +11498,11 @@
 "com.alticelabs.meo.androidtv",
 "Santodan",
 "MEO - Spoof supported device"
+],
+[
+"com.amaze.filemanager",
+"KoenHHH",
+"AMOLED Black Theme"
 ],
 [
 "com.amazon.amazonvideo.livingroom",
@@ -18725,6 +18765,11 @@
 "Strip permissions"
 ],
 [
+"com.bloomberg.android.plus",
+"PilaScat",
+"Block data collection"
+],
+[
 "com.blued.international",
 "Cloud69-straight",
 "Remove Discover Voice Rooms"
@@ -24557,7 +24602,17 @@
 [
 "com.community.oneroom",
 "Hxreborn",
+"Choose subtitle search languages"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
 "Copy debug info"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
+"Default subtitle language"
 ],
 [
 "com.community.oneroom",
@@ -24583,6 +24638,11 @@
 "com.community.oneroom",
 "Hxreborn",
 "Hide permanent notification"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
+"Open subtitle files"
 ],
 [
 "com.community.oneroom",
@@ -40437,6 +40497,11 @@
 [
 "com.facebook.lite",
 "Hushfacebook",
+"Hide the Reels tab and tab badges in Lite"
+],
+[
+"com.facebook.lite",
+"Hushfacebook",
 "Open links in external browser in Lite"
 ],
 [
@@ -46058,6 +46123,16 @@
 "com.frontrow.vlog",
 "Riky",
 "Unlock Premium"
+],
+[
+"com.ft.news",
+"PilaScat",
+"Block data collection"
+],
+[
+"com.ft.news",
+"PilaScat",
+"Skip login check"
 ],
 [
 "com.fueled.afterlight",
@@ -53752,7 +53827,17 @@
 [
 "com.google.android.apps.youtube.music",
 "JibrilFr",
+"Keep keyboard in playlist search"
+],
+[
+"com.google.android.apps.youtube.music",
+"JibrilFr",
 "Personal queue"
+],
+[
+"com.google.android.apps.youtube.music",
+"JibrilFr",
+"Playlist search button"
 ],
 [
 "com.google.android.apps.youtube.music",
@@ -59002,6 +59087,11 @@
 [
 "com.google.android.inputmethod.latin",
 "Rambler Bangla",
+"Rambler Live Themes & Effects"
+],
+[
+"com.google.android.inputmethod.latin",
+"Rambler Bangla",
 "Rambler Personal Dictionary"
 ],
 [
@@ -62555,6 +62645,26 @@
 "Spoof signature"
 ],
 [
+"com.guardian",
+"PilaScat",
+"Block data collection"
+],
+[
+"com.guardian",
+"PilaScat",
+"Bypass consent"
+],
+[
+"com.guardian",
+"PilaScat",
+"Remove ads"
+],
+[
+"com.guardian",
+"PilaScat",
+"Unlock premium"
+],
+[
 "com.guochao.faceshow",
 "Wagg13Patch",
 "Block app open reports"
@@ -64457,6 +64567,11 @@
 [
 "com.imo.android.imoim",
 "Hxreborn",
+"Download view-once media"
+],
+[
+"com.imo.android.imoim",
+"Hxreborn",
 "Enable burn-after-read messages"
 ],
 [
@@ -64498,6 +64613,11 @@
 "com.imo.android.imoim",
 "Hxreborn",
 "Hide invite prompts"
+],
+[
+"com.imo.android.imoim",
+"Hxreborn",
+"Keep deleted messages"
 ],
 [
 "com.imo.android.imoim",
@@ -64622,6 +64742,11 @@
 [
 "com.imo.android.imoimhd",
 "Hxreborn",
+"Download view-once media"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
 "Enable burn-after-read messages"
 ],
 [
@@ -64663,6 +64788,11 @@
 "com.imo.android.imoimhd",
 "Hxreborn",
 "Hide invite prompts"
+],
+[
+"com.imo.android.imoimhd",
+"Hxreborn",
+"Keep deleted messages"
 ],
 [
 "com.imo.android.imoimhd",
@@ -85637,6 +85767,11 @@
 [
 "com.mobilexsoft.ezanvakti",
 "Farm911 Tech",
+"Disable PairIP check"
+],
+[
+"com.mobilexsoft.ezanvakti",
+"Farm911 Tech",
 "Remove Ads"
 ],
 [
@@ -91895,6 +92030,11 @@
 "Wear companion bridge"
 ],
 [
+"com.openlumen",
+"Sircoderin",
+"Clean screenshots"
+],
+[
 "com.openrice.android",
 "GhostKnow",
 "Disable ads"
@@ -98053,6 +98193,31 @@
 "com.reddit.frontpage",
 "Kryptobolt07",
 "View posts signed out"
+],
+[
+"com.reddit.frontpage",
+"Mmukhil",
+"Fix swiping between Popular posts"
+],
+[
+"com.reddit.frontpage",
+"Mmukhil",
+"Following feed sort options"
+],
+[
+"com.reddit.frontpage",
+"Mmukhil",
+"Keep swiping between posts"
+],
+[
+"com.reddit.frontpage",
+"Mmukhil",
+"Load more posts while swiping"
+],
+[
+"com.reddit.frontpage",
+"Mmukhil",
+"Preload comments of the next post"
 ],
 [
 "com.reddit.frontpage",
@@ -110685,6 +110850,16 @@
 "Skip app promotions"
 ],
 [
+"com.t3tools.t3code",
+"DomCogan",
+"MaxProUltraUnicorn"
+],
+[
+"com.t3tools.t3code",
+"DomCogan",
+"Rainbow app icon"
+],
+[
 "com.talabat",
 "AltF4G0x",
 "Allow screenshots"
@@ -112197,6 +112372,21 @@
 [
 "com.thinkdirty.thinkdirtyapp",
 "Dowjames",
+"Unlock premium"
+],
+[
+"com.thomsonreuters.reuters",
+"PilaScat",
+"Block data collection"
+],
+[
+"com.thomsonreuters.reuters",
+"PilaScat",
+"Bypass consent manager"
+],
+[
+"com.thomsonreuters.reuters",
+"PilaScat",
 "Unlock premium"
 ],
 [
@@ -120367,6 +120557,11 @@
 [
 "com.twitter.android",
 "RicHomeless X",
+"Smooth show more"
+],
+[
+"com.twitter.android",
+"RicHomeless X",
 "Smooth video seek bar"
 ],
 [
@@ -124272,6 +124467,11 @@
 [
 "com.vkontakte.android",
 "PerfLite VK-Zen",
+"Privacy (no read / typing / stories)"
+],
+[
+"com.vkontakte.android",
+"PerfLite VK-Zen",
 "Unlock background music playback"
 ],
 [
@@ -125503,6 +125703,16 @@
 "com.wangzan101.mika2",
 "Razor573",
 "Mika 2 installer"
+],
+[
+"com.washingtonpost.android",
+"PilaScat",
+"Block data collection"
+],
+[
+"com.washingtonpost.android",
+"PilaScat",
+"Bypass consent"
 ],
 [
 "com.washingtonpost.android",
@@ -133577,6 +133787,11 @@
 [
 "com.zhiliaoapp.musically.go",
 "Hushfeed",
+"Hide feed LIVE button"
+],
+[
+"com.zhiliaoapp.musically.go",
+"Hushfeed",
 "Hide inbox stories"
 ],
 [
@@ -139138,6 +139353,11 @@
 "dev.goodwy.rphone",
 "GitGitro",
 "Unlock premium"
+],
+[
+"dev.hemanths.paisa",
+"XTapped",
+"GmsCore Support"
 ],
 [
 "dev.leonlatsch.photok",
@@ -144985,6 +145205,36 @@
 "Unlock Pro"
 ],
 [
+"ma.inwi.win",
+"Mben25",
+"Disable All Telemetry"
+],
+[
+"ma.inwi.win",
+"Mben25",
+"Disable Google Telemetry"
+],
+[
+"ma.inwi.win",
+"Mben25",
+"Hide Promotions"
+],
+[
+"ma.inwi.win",
+"Mben25",
+"Mben Patches Settings"
+],
+[
+"ma.inwi.win",
+"Mben25",
+"Remove Social Login"
+],
+[
+"ma.inwi.win",
+"Mben25",
+"Skip Update & Maintenance Screens"
+],
+[
 "maa.vaporwave_editor_glitch_vhs_trippy",
 "Gautam",
 "Choose startup tab"
@@ -146388,6 +146638,11 @@
 "net.hexage.redcon",
 "CrispyToken",
 "Fort mod loader (JSON mods)"
+],
+[
+"net.hexage.redcon",
+"CrispyToken",
+"Free weapon placement"
 ],
 [
 "net.hexage.redcon",
@@ -148345,6 +148600,16 @@
 "Unlock Pro"
 ],
 [
+"org.adaway",
+"KoenHHH",
+"AMOLED Black Theme"
+],
+[
+"org.adaway",
+"KoenHHH",
+"Accent Color"
+],
+[
 "org.barebrowser",
 "Blankspace",
 "Disable toolbar swipe up"
@@ -149052,6 +149317,11 @@
 [
 "org.mozilla.fenix",
 "Eziscar",
+"Private mode on reopen"
+],
+[
+"org.mozilla.fenix",
+"Eziscar",
 "Regular Firefox name and icon"
 ],
 [
@@ -149298,6 +149568,11 @@
 "org.mozilla.firefox",
 "Eziscar",
 "Option to remove menu labels"
+],
+[
+"org.mozilla.firefox",
+"Eziscar",
+"Private mode on reopen"
 ],
 [
 "org.mozilla.firefox",
@@ -152237,6 +152512,11 @@
 [
 "org.telegram.plus",
 "Gomelbelarus Messenger",
+"12 No-forwards off"
+],
+[
+"org.telegram.plus",
+"Gomelbelarus Messenger",
 "12 Premium (local)"
 ],
 [
@@ -154768,6 +155048,11 @@
 "reddit.news",
 "DrBushyTop",
 "Open Reddit images in the image viewer"
+],
+[
+"reddit.news",
+"DrBushyTop",
+"Open Reddit video links in the player"
 ],
 [
 "reddit.news",
@@ -160183,6 +160468,26 @@
 "wsj.reader_sp",
 "Heval",
 "Incognito reading"
+],
+[
+"wsj.reader_sp",
+"PilaScat",
+"Block data collection"
+],
+[
+"wsj.reader_sp",
+"PilaScat",
+"Bypass consent manager"
+],
+[
+"wsj.reader_sp",
+"PilaScat",
+"Remove ads"
+],
+[
+"wsj.reader_sp",
+"PilaScat",
+"Unlock premium"
 ],
 [
 "wsj.reader_sp",

@@ -1,26 +1,14 @@
 {
- "[\"com.openlumen\", \"Sircoderin\", \"Clean screenshots\"]": "2026-12-31T02:23:06.311757+00:00",
- "[\"org.adaway\", \"KoenHHH\", \"AMOLED Black Theme\"]": "2026-12-31T02:23:06.311757+00:00",
- "[\"org.adaway\", \"KoenHHH\", \"Accent Color\"]": "2026-12-31T02:23:06.311757+00:00",
  "[\"__universal__\", \"Dhananjaipai\", \"Change installer source\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair\", \"Kartikbillimoria\", \"Add app drawer folders to home screen\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair\", \"Kartikbillimoria\", \"Allow Discover activity starts (Android 14-17 QPR1)\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair\", \"Kartikbillimoria\", \"Fix search bar mic for Gemini\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair\", \"Kartikbillimoria\", \"Open web search in Google App or Custom Tabs\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair\", \"Kartikbillimoria\", \"Put web search before Play Store search\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.lawnchair.debug\", \"Kartikbillimoria\", \"Add app drawer folders to home screen\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.lawnchair.debug\", \"Kartikbillimoria\", \"Allow Discover activity starts (Android 14-17 QPR1)\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.lawnchair.debug\", \"Kartikbillimoria\", \"Fix search bar mic for Gemini\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.lawnchair.debug\", \"Kartikbillimoria\", \"Open web search in Google App or Custom Tabs\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.lawnchair.debug\", \"Kartikbillimoria\", \"Put web search before Play Store search\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair.nightly\", \"Kartikbillimoria\", \"Add app drawer folders to home screen\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair.nightly\", \"Kartikbillimoria\", \"Allow Discover activity starts (Android 14-17 QPR1)\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair.nightly\", \"Kartikbillimoria\", \"Fix search bar mic for Gemini\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair.nightly\", \"Kartikbillimoria\", \"Open web search in Google App or Custom Tabs\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"app.lawnchair.nightly\", \"Kartikbillimoria\", \"Put web search before Play Store search\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.seb3thehacker.gearslip\", \"DutchPharaoh\", \"Fixed colors\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"app.seb3thehacker.gearslip\", \"DutchPharaoh\", \"No autoplay from the car\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"com.redteamobile.roaming\", \"Franticg33k\", \"Remove Ads\"]": "2026-12-31T17:47:24.377907+00:00",
  "[\"com.redteamobile.roaming\", \"Franticg33k\", \"Remove Analytics / Tracking\"]": "2026-12-31T17:47:24.377907+00:00",
- "[\"com.redteamobile.roaming\", \"Franticg33k\", \"Unlimited / Free Data (Client-Side)\"]": "2026-12-31T17:47:24.377907+00:00"
+ "[\"com.redteamobile.roaming\", \"Franticg33k\", \"Unlimited / Free Data (Client-Side)\"]": "2026-12-31T17:47:24.377907+00:00",
+ "[\"moe.rukamori.archivetune\", \"Timtkdb\", \"Keep playback token cookies\"]": "2027-01-01T02:34:56.438834+00:00"
 }
