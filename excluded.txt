@@ -75,3 +75,4 @@ net.hexage.redcon
 reddit.news
 com.openlumen
 org.adaway
+com.volvmedia.volvapp
