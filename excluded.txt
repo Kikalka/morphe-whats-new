@@ -83,3 +83,4 @@ com.hubolabs.hubo
 hesoft.T2S
 advanced.scientific.calculator.calc991.plus
 com.gnavigation.mobile
+ht.nct
