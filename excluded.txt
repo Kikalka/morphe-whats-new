@@ -77,3 +77,4 @@ com.openlumen
 org.adaway
 com.volvmedia.volvapp
 com.piyush.pie
+at.bitfire.davdroid
