@@ -62,3 +62,4 @@ com.ft.news
 com.guardian
 com.thomsonreuters.reuters
 wsj.reader_sp
+com.washingtonpost.android
