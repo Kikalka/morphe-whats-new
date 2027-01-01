@@ -88,3 +88,4 @@ com.rhmsoft.edit
 com.pioneerdj.WeDJ
 com.v2.itumobil
 com.grinch.rivo4
+com.community.mbox.tv
