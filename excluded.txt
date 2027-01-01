@@ -74,3 +74,4 @@ com.amaze.filemanager
 net.hexage.redcon
 reddit.news
 com.openlumen
+org.adaway
