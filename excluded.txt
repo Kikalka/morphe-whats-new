@@ -102,3 +102,4 @@ tunein.player
 com.andrewshu.android.reddit
 com.arlosoft.macrodroid
 __universal__
+com.redteamobile.roaming
