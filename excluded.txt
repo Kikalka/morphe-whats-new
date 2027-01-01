@@ -80,3 +80,4 @@ com.piyush.pie
 at.bitfire.davdroid
 com.guppir.swipr
 com.hubolabs.hubo
+hesoft.T2S
