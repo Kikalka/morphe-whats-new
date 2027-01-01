@@ -101,3 +101,4 @@ app.lawnchair.debug
 tunein.player
 com.andrewshu.android.reddit
 com.arlosoft.macrodroid
+__universal__
