@@ -85,3 +85,4 @@ advanced.scientific.calculator.calc991.plus
 com.gnavigation.mobile
 ht.nct
 com.rhmsoft.edit
+com.pioneerdj.WeDJ
