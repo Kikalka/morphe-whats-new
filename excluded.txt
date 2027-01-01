@@ -100,3 +100,4 @@ app.lawnchair.play
 app.lawnchair.debug
 tunein.player
 com.andrewshu.android.reddit
+com.arlosoft.macrodroid
