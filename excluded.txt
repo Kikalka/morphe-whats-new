@@ -64,3 +64,4 @@ com.thomsonreuters.reuters
 wsj.reader_sp
 com.washingtonpost.android
 ma.inwi.win
+dev.hemanths.paisa
