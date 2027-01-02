@@ -104,3 +104,4 @@ com.arlosoft.macrodroid
 __universal__
 com.redteamobile.roaming
 com.king.candycrushsaga
+com.vk.vkvideo
