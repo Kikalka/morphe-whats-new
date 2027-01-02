@@ -167,6 +167,11 @@
 [
 "__universal__",
 "AJcubes",
+"Enable debuggable"
+],
+[
+"__universal__",
+"AJcubes",
 "GmsCore support (MicroG)"
 ],
 [
@@ -5075,6 +5080,11 @@
 "Disable PairIP license check"
 ],
 [
+"__universal__",
+"Z-drgon",
+"Satellite Data Optimization"
+],
+[
 "abdelrahman.wifianalyzerpro",
 "BlazeFTL",
 "Unlock Pro & Disable Rate Dialog"
@@ -5907,6 +5917,11 @@
 [
 "app.lawnchair.debug",
 "Kartikbillimoria",
+"Add app drawer apps to folder"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
 "Add app drawer folders to home screen"
 ],
 [
@@ -5922,12 +5937,27 @@
 [
 "app.lawnchair.debug",
 "Kartikbillimoria",
+"Hide Play Store search row"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Hide app from app drawer"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
 "Open web search in Google App or Custom Tabs"
 ],
 [
 "app.lawnchair.debug",
 "Kartikbillimoria",
 "Put web search before Play Store search"
+],
+[
+"app.lawnchair.debug",
+"Kartikbillimoria",
+"Rename and delete drawer folders inline"
 ],
 [
 "app.lawnchair.nightly",
@@ -8058,6 +8088,11 @@
 "callfilter.app",
 "MightyMich",
 "Unlock Premium (Experimental)"
+],
+[
+"capsule.wigebox.widgets",
+"Sabrina-Moonlight",
+"Unlock premium"
 ],
 [
 "cc.dreamspark.intervaltimer",
@@ -24602,6 +24637,11 @@
 [
 "com.community.mbox.tv",
 "Hxreborn",
+"AMOLED dark theme"
+],
+[
+"com.community.mbox.tv",
+"Hxreborn",
 "All-In-One"
 ],
 [
@@ -24613,6 +24653,11 @@
 "com.community.mbox.tv",
 "Hxreborn",
 "Disable update prompts"
+],
+[
+"com.community.mbox.tv",
+"Hxreborn",
+"Download videos"
 ],
 [
 "com.community.mbox.tv",
@@ -24753,6 +24798,11 @@
 "com.community.oneroom",
 "FyfixCOM FYFIX",
 "Unlock premium"
+],
+[
+"com.community.oneroom",
+"Hxreborn",
+"AMOLED dark theme"
 ],
 [
 "com.community.oneroom",
@@ -27473,6 +27523,11 @@
 "com.digivive.platform8",
 "Media",
 "Anonymous user"
+],
+[
+"com.digivive.platform8",
+"Media",
+"Disable update"
 ],
 [
 "com.digivive.platform8",
@@ -57172,6 +57227,11 @@
 [
 "com.google.android.inputmethod.latin",
 "ImNoammm",
+"Currencies of your other keyboards"
+],
+[
+"com.google.android.inputmethod.latin",
+"ImNoammm",
 "Dictionary downloads"
 ],
 [
@@ -57288,6 +57348,11 @@
 "com.google.android.inputmethod.latin",
 "ImNoammm",
 "Space bar row height"
+],
+[
+"com.google.android.inputmethod.latin",
+"ImNoammm",
+"Spell check in all languages"
 ],
 [
 "com.google.android.inputmethod.latin",
@@ -62158,6 +62223,11 @@
 "com.grailr.carrotweather",
 "Semicoloncolonel Mobile",
 "Hide ads"
+],
+[
+"com.grammarly.android.keyboard",
+"Hxreborn",
+"Unlock Pro suggestions"
 ],
 [
 "com.grandgames.catblockjam",
@@ -74327,6 +74397,11 @@
 [
 "com.kick.mobile",
 "Hxreborn",
+"Download videos"
+],
+[
+"com.kick.mobile",
+"Hxreborn",
 "Keep playing over other apps"
 ],
 [
@@ -74953,6 +75028,11 @@
 "com.king.candycrushsaga",
 "Hxreborn",
 "Add extra moves"
+],
+[
+"com.king.candycrushsaga",
+"Hxreborn",
+"Close game with Back"
 ],
 [
 "com.king.candycrushsaga",
@@ -90605,6 +90685,51 @@
 "Nikkei Asia premium reading"
 ],
 [
+"com.niksoftware.snapseed",
+"Hxreborn",
+"Disable analytics"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"Disable prompts"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"Export folder"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"File browser"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"More crop ratios"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"More export sizes"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"Plain font"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"Restore missing features"
+],
+[
+"com.niksoftware.snapseed",
+"Hxreborn",
+"Unlock hidden features"
+],
+[
 "com.ninegag.android.app",
 "Adobo",
 "Disable forced update dialog"
@@ -98847,6 +98972,11 @@
 [
 "com.redteamobile.roaming",
 "Franticg33k",
+"Non-ColorOS Launch Compatibility"
+],
+[
+"com.redteamobile.roaming",
+"Franticg33k",
 "Remove Ads"
 ],
 [
@@ -103673,6 +103803,11 @@
 "com.shallwaystudio.nodemotion",
 "HaiGH-Space",
 "Unlock NodeMotion Membership"
+],
+[
+"com.shapely.widgets",
+"Sabrina-Moonlight",
+"Unlock premium"
 ],
 [
 "com.sharkninja.shark",
@@ -124632,6 +124767,11 @@
 [
 "com.vk.vkvideo",
 "PerfLite VK-Video",
+"Blur downscale (2x)"
+],
+[
+"com.vk.vkvideo",
+"PerfLite VK-Video",
 "Bypass VPN detection"
 ],
 [
@@ -124643,6 +124783,11 @@
 "com.vk.vkvideo",
 "PerfLite VK-Video",
 "Clone app"
+],
+[
+"com.vk.vkvideo",
+"PerfLite VK-Video",
+"Disable modal blur"
 ],
 [
 "com.vk.vkvideo",
@@ -124823,6 +124968,11 @@
 "com.vkontakte.android",
 "PerfLite VK-Zen",
 "App icon colors"
+],
+[
+"com.vkontakte.android",
+"PerfLite VK-Zen",
+"Blur control (disable modal blur / downscale)"
 ],
 [
 "com.vkontakte.android",
@@ -125398,6 +125548,11 @@
 "com.vsco.cam",
 "Rov3r",
 "Profile photo viewer"
+],
+[
+"com.vsco.cam",
+"Rov3r",
+"Recently viewed profiles"
 ],
 [
 "com.vsco.cam",
@@ -127728,6 +127883,11 @@
 "com.waze",
 "Poissonmauve",
 "Forsigh Waze Settings"
+],
+[
+"com.waze",
+"Poissonmauve",
+"Full reporting menu"
 ],
 [
 "com.waze",
